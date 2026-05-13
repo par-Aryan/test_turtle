@@ -1,0 +1,143 @@
+.paginationContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+  //   background-color: #202124;
+  color: #fff;
+  border-radius: 8px;
+  margin: 2rem auto;
+  margin-top: 100px;
+  //   max-width: 800px;
+
+  @media (max-width: 768px) {
+    padding: 1.5rem 0.75rem;
+    max-width: 100%;
+    margin: 1.5rem auto;
+  }
+}
+
+.googleLogo {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  letter-spacing: 2px;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  color: black;
+  display: flex;
+  align-items: center;
+
+  @media (max-width: 768px) {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+    margin-bottom: 0.75rem;
+  }
+
+  .logoChar {
+    transition: all 0.3s ease;
+    cursor: pointer;
+
+    &:hover:not(.active) {
+      color: #1a73e8;
+    }
+
+    &.active {
+      font-weight: 700;
+      transform: scale(1.1);
+    }
+  }
+}
+
+.navButton1 {
+  font-size: 24px;
+  padding: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    color: #1a73e8;
+  }
+}
+
+.paginationControls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+
+  @media (max-width: 768px) {
+    gap: 0.3rem;
+  }
+}
+
+.navButton {
+  padding: 0.5rem 1rem;
+  background-color: transparent;
+  color: #000000;
+  font-weight: 600;
+  font-family: "Euclid Circular A";
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+
+  &:hover {
+    background-color: #303134;
+    color: #fff;
+  }
+
+  @media (max-width: 768px) {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.85rem;
+  }
+}
+
+.pageButton {
+  padding: 0px 4px;
+  background-color: transparent;
+  color: #000000;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 400;
+  transition: all 0.3s ease;
+  //   min-width: 36px;
+
+  &:hover:not(.activePage) {
+    // background-color: #303134;
+    color: #1a73e8;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  &.activePage {
+    // background-color: #8ab4f8;
+    color: #ef6122;
+    text-decoration: underline;
+    font-weight: 600;
+    text-underline-offset: 4px;
+    // transform: scale(1.05);
+  }
+
+  @media (max-width: 768px) {
+    padding: 0.4rem 0.6rem;
+    font-size: 0.85rem;
+    min-width: 32px;
+  }
+}
+
+.separator {
+  color: #5f6368;
+  margin: 0 0.25rem;
+
+  @media (max-width: 768px) {
+    margin: 0 0.15rem;
+    font-size: 0.85rem;
+  }
+}

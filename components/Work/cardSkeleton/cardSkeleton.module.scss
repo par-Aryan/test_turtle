@@ -1,0 +1,113 @@
+.container {
+  width: 100%;
+  display: flex;
+  justify-content: center; // Center the cards
+  margin-top: 20px;
+}
+
+.projectsDiv {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 20px; // Spacing between cards
+  justify-content: center;
+  padding: 20px;
+}
+
+.projectSkeleton {
+  width: 100%;
+  max-width: 100%; // Control max width for each card
+  padding: 16px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.loading{
+  height: 100%;
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 280px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.des {
+  margin-top: 8px;
+}
+
+
+
+@media only screen and (max-width: 1599px) {
+  /* Check 1367px and add css here */
+
+  .imageWrapper {
+    height: 240px;
+  }
+}
+ 
+
+
+@media only screen and (max-width: 1366px) {
+  /* Check 1200px and add css here */
+
+  .imageWrapper {
+    height: 200px;
+  }
+ 
+}
+
+@media only screen and (max-width: 1199px) {
+  /* Check 1025px and add css here */
+
+  .imageWrapper {
+    height: 170px;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  /* Check 768px and add css here */
+
+  .imageWrapper {
+    height: 150px;
+  }
+ 
+}
+
+@media only screen and (max-width: 767px) {
+  /* Check 480px and add css here */
+
+  .imageWrapper {
+    height: 170px;
+  }
+
+  .projectsDiv {
+    grid-template-columns: repeat(2, 1fr); 
+    padding: 0px;
+  }
+ 
+}
+
+@media only screen and (max-width: 479px) {
+  /* Check 375px and add css here */
+
+  .imageWrapper {
+    height: 220px;
+  }
+
+  .projectsDiv {
+    grid-template-columns: repeat(1, 1fr); 
+  }
+ 
+     
+}
+
+@media only screen and (max-width: 374px) {
+  /* Check 320px and add css here */
+
+  .imageWrapper {
+    height: 200px;
+  }
+}

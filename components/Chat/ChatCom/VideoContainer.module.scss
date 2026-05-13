@@ -1,0 +1,103 @@
+// video
+
+.videomessageFile {
+  position: relative;
+  // img {
+  //   width: 55px;
+  // }
+
+  .videofileContainer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    // margin-top: 10px;
+    position: relative;
+
+    .videoPlayer {
+      width: 150px;
+      object-fit: cover;
+      height: 150px;
+      border-radius: 8px;
+      color: #fff;
+      display: block;
+      cursor: pointer;
+    }
+  }
+
+  .playBtn {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    // left: 67%;
+    transform: translate(-50%, -50%);
+    background: transparent;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+
+    img {
+      max-width: 40px;
+    }
+  }
+
+  .filedownlaodIcon {
+    position: absolute;
+    top: 35px;
+    right: -5px;
+    padding: 4px;
+    font-size: 24px;
+    border-radius: 5px;
+    color: #fff;
+    background: #30383f;
+  }
+
+  .downloadBtn {
+    border: none;
+    cursor: pointer;
+    background: none;
+  }
+  .videofiledownlaodIcon {
+    position: absolute;
+    top: 3px;
+    right: 3px;
+    padding: 4px;
+    font-size: 24px;
+    border-radius: 5px;
+    color: #fff;
+    background: #30383f;
+  }
+}
+
+.customModalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: #000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+.customModalContent {
+  position: relative;
+  background: #000;
+  width: 80%;
+  max-width: 900px;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.modalCloseButton {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 10;
+  background: transparent;
+  border: none;
+  font-size: 24px;
+  color: #fff;
+  cursor: pointer;
+}

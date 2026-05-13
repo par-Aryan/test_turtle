@@ -1,0 +1,453 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding-bottom: 70px;
+  font-family: "Euclid Circular A";
+}
+
+.typographySubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.typographyHead {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.typographyHeadText {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0px;
+}
+
+.typographyNum {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  text-transform: capitalize;
+}
+
+.typographyHeading {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 58px;
+  text-transform: uppercase;
+}
+
+.typographyHeadBtns {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.typographyBtn {
+  width: fit-content;
+  padding: 8px 20px;
+  border-radius: 10px;
+  background: #f5f5f5;
+  color: var(--Gray-09, #212121);
+  font-family: "TT Interphases Pro Trl";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  text-transform: uppercase;
+  border: none;
+}
+
+.typographyBtmDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 30px;
+}
+
+.typographyPoppinsDiv {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.typographyPoppins {
+  color: #16071d;
+  text-align: center;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 30px;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.typographyLine {
+  width: 100%;
+  height: 1px;
+  background: #16071d;
+  opacity: 0.1;
+}
+
+.typographyPopcontent {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.typographyPopLeft {
+  width: 65%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.typographyABC {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  p {
+    padding: 0px 62px;
+    border-right: 1px solid #e7e6e8;
+    color: #6e6259;
+    font-family: "Euclid Circular A";
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 60px;
+
+    &:first-child {
+      padding-left: 0px;
+    }
+
+    &:last-child {
+      border-right: none;
+      padding-right: 0px;
+    }
+  }
+}
+
+.typographyText {
+  color: #616161;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 36px;
+}
+
+.typographyPopRight {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 80px;
+  margin-right: 40px;
+}
+
+.typographyTextNormal,
+.typographyTextItalic {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 31px;
+
+  p {
+    color: #16071d;
+    font-size: 26px;
+    font-style: normal;
+    line-height: 28px;
+  }
+}
+
+.typographyTextItalic {
+  p {
+    font-style: italic;
+  }
+}
+
+.light,
+.reg {
+  font-weight: 400;
+}
+
+.medium {
+  font-weight: 500;
+}
+
+.bold,
+.blackBold {
+  font-weight: 700;
+}
+
+@media screen and (max-width: 1600px) {
+  .typographySubDiv {
+    gap: 45px;
+  }
+
+  .typographyHeading {
+    font-size: 70px;
+  }
+
+  .overviewImageDiv {
+    gap: 50px;
+  }
+
+  .typographyABC {
+    p {
+      font-size: 50px;
+    }
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .typographyHeading {
+    font-size: 60px;
+  }
+
+  .typographyText {
+    font-size: 22px;
+  }
+
+  .typographyPoppins {
+    font-size: 28px;
+  }
+
+  .typographyPopRight {
+    margin-right: 0px;
+    gap: 50px;
+  }
+
+  .typographyTextNormal,
+  .typographyTextItalic {
+    gap: 26px;
+
+    p {
+      font-size: 24px;
+    }
+  }
+
+  .typographyABC {
+    p {
+      font-size: 40px;
+      padding: 0px 50px;
+    }
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .typographySubDiv {
+    gap: 35px;
+  }
+
+  .typographyHeading {
+    font-size: 50px;
+    margin-bottom: 10px;
+  }
+
+  .typographyBtn {
+    padding: 10px 24px;
+    font-size: 18px;
+  }
+
+  .typographyPopLeft {
+    gap: 30px;
+  }
+
+  .typographyPopRight {
+    margin-right: 0px;
+    gap: 30px;
+  }
+
+  .typographyTextNormal,
+  .typographyTextItalic {
+    gap: 22px;
+
+    p {
+      font-size: 22px;
+    }
+  }
+
+  .typographyABC {
+    p {
+      font-size: 30px;
+      padding: 0px 40px;
+    }
+  }
+
+  .typographyPoppins {
+    font-size: 26px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .typographyHeading {
+    font-size: 42px;
+    margin-bottom: 10px;
+  }
+
+  .typographyText {
+    font-size: 20px;
+  }
+
+  .typographySubDiv {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .typographyHead {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .typographyHeadText,
+  .typographyHeadBtns {
+    width: 100%;
+  }
+
+  .typographyHeading {
+    font-size: 36px;
+  }
+
+  .typographyBtn {
+    padding: 8px 24px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .typographyHeadBtns {
+    justify-content: flex-start;
+  }
+
+  .typographyPopcontent {
+    flex-direction: column;
+  }
+
+  .typographyPopLeft,
+  .typographyPopRight {
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .typographyHeading {
+    font-size: 30px;
+  }
+
+  .typographyText {
+    font-size: 18px;
+  }
+
+  .typographyBtmDiv {
+    gap: 14px;
+  }
+
+  .typographyABC {
+    p {
+      font-size: 28px;
+      padding: 0px 40px;
+    }
+  }
+
+  .typographyPopLeft {
+    gap: 16px;
+  }
+
+  .typographyPoppins {
+    font-size: 22px;
+  }
+
+  .typographyPopRight {
+    margin-right: 0px;
+    gap: 50px;
+  }
+
+  .typographyTextNormal,
+  .typographyTextItalic {
+    gap: 18px;
+
+    p {
+      font-size: 20px;
+    }
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .typographyPoppins {
+    font-size: 18px;
+  }
+
+  .typographyBtmDiv {
+    gap: 12px;
+  }
+
+  .typographyHeading {
+    font-size: 24px;
+  }
+
+  .typographyText {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .typographyBtn {
+    padding: 8px 22px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .typographyABC {
+    p {
+      font-size: 20px;
+      line-height: 1.5;
+      padding: 0px 30px;
+    }
+  }
+
+  .typographyPopLeft {
+    gap: 16px;
+  }
+
+  .typographyPopRight {
+    gap: 70px;
+  }
+
+  .typographyTextNormal,
+  .typographyTextItalic {
+    gap: 14px;
+
+    p {
+      font-size: 20px;
+    }
+  }
+}

@@ -1,0 +1,639 @@
+.formMain {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.formContainer {
+  width: 100%;
+  margin: 0 auto;
+  padding: 50px;
+  box-sizing: border-box;
+  margin: 150px 0;
+  background: #fff;
+  max-width: 1163px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.formHeader {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  h3 {
+    color: #000;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: uppercase;
+  }
+
+  p {
+    color: #616161;
+    font-family: "Euclid Circular A";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: 29px;
+    max-width: 924px;
+  }
+}
+
+.formFields {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  // overflow: hidden;
+}
+
+.imageField {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+}
+
+.img {
+  max-width: 100px;
+  max-height: 100px;
+  border-radius: 10px;
+
+  img {
+    border-radius: 10px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+}
+
+.imgUpload {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  p {
+    color: #000;
+    font-family: "Euclid Circular A";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+  }
+}
+
+.uploadButtons {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  max-width: 400px;
+  border-radius: 10px;
+  background: #fafafa;
+
+  input[type="file"] {
+    width: 100%;
+    font-family: "Euclid Circular A", sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 22px;
+    letter-spacing: -0.32px;
+    cursor: pointer;
+
+    /* Custom file input styling */
+    &::file-selector-button {
+      padding: 12px 24px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background: #ffffff;
+      color: #333;
+      font-family: "Euclid Circular A", sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      margin-right: 15px;
+      transition: all 0.2s ease;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    }
+
+    &::file-selector-button:hover {
+      border-color: #999;
+      background: #f8f8f8;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    }
+
+    /* For Firefox */
+    &::-moz-file-input-button {
+      padding: 12px 24px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      background: #ffffff;
+      color: #333;
+      font-family: "Euclid Circular A", sans-serif;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      margin-right: 15px;
+    }
+  }
+}
+
+.fields {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  row-gap: 22px;
+}
+
+.fieldGroup {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  label {
+    color: var(--Black, #191919);
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+  }
+
+  input {
+    width: 100%;
+
+    padding: 19px 20px;
+    border-radius: 10px;
+    border: 1px solid rgba(238, 238, 238, 0.1);
+    background: #fafafa;
+
+    color: #757575;
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    outline: none;
+  }
+
+  // select {
+  //   padding: 19px 20px;
+  //   border-radius: 10px;
+  //   border: 1px solid rgba(238, 238, 238, 0.1);
+  //   background: #fafafa;
+
+  //   color: #757575;
+  //   font-family: "Euclid Circular A";
+  //   font-size: 16px;
+  //   font-style: normal;
+  //   font-weight: 400;
+  //   line-height: normal;
+  //   size: 5;
+  //   outline: none;
+  // }
+}
+
+.formFooter {
+  padding-top: 40px;
+  button {
+    padding: 20px 36px;
+    border-radius: 7.916px;
+    background: #191919;
+
+    color: var(--White, #fff);
+    text-align: center;
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.36px;
+  }
+}
+
+.datePickerInput {
+  width: 100%;
+}
+
+.otpField {
+  max-width: 50%;
+}
+
+.error {
+  color: red;
+  font-family: "Euclid Circular A";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.inputWrapper input {
+  width: 100%;
+  padding-right: 40px; /* Space for loader/icons */
+}
+
+/* Spinning loader */
+.loader {
+  position: absolute;
+  right: 12px;
+  width: 16px;
+  height: 16px;
+  border: 2px solid #f3f3f3;
+  border-top: 2px solid #3498db;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@media screen and (max-width: 1599px) {
+  .formContainer {
+    padding: 40px;
+    margin: 120px 0;
+    max-width: 1163px;
+    gap: 36px;
+  }
+
+  .formHeader {
+    gap: 14px;
+
+    h3 {
+      font-size: 42px;
+    }
+
+    p {
+      font-size: 20px;
+      max-width: 824px;
+      line-height: 24px;
+    }
+  }
+
+  .formFields {
+    width: 100%;
+    gap: 24px;
+  }
+
+  .imageField {
+    gap: 20px;
+  }
+
+  .img {
+    max-width: 90px;
+    max-height: 90px;
+  }
+
+  .imgUpload {
+    gap: 10px;
+
+    p {
+      font-size: 14px;
+    }
+  }
+
+  .uploadButtons {
+    padding: 10px;
+    // max-width: 250px;
+
+    input {
+      padding: 10px 18px;
+      font-size: 16px;
+    }
+  }
+
+  .formFooter {
+    padding-top: 36px;
+    button {
+      padding: 18px 28px;
+      font-size: 18px;
+    }
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .formContainer {
+    padding: 30px;
+    margin: 100px 0;
+    max-width: 1000px;
+    gap: 32px;
+  }
+
+  .formHeader {
+    gap: 14px;
+
+    h3 {
+      font-size: 36px;
+    }
+
+    p {
+      font-size: 18px;
+      max-width: 724px;
+      line-height: 20px;
+    }
+  }
+
+  .formFields {
+    width: 100%;
+    gap: 20px;
+  }
+
+  .imageField {
+    gap: 18px;
+  }
+
+  .fields {
+    gap: 24px;
+    row-gap: 20px;
+  }
+
+  .uploadButtons {
+    padding: 10px;
+
+    input {
+      padding: 10px 16px;
+      font-size: 15px;
+    }
+  }
+
+  .fieldGroup {
+    label {
+      font-size: 15px;
+    }
+
+    input {
+      padding: 16px 18px;
+      font-size: 15px;
+    }
+
+    select {
+      padding: 16px 18px;
+      font-size: 15px;
+    }
+  }
+
+  .formFooter {
+    padding-top: 32px;
+    button {
+      padding: 16px 24px;
+      font-size: 16px;
+    }
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .formContainer {
+    padding: 30px;
+    margin: 100px 0;
+    width: 85%;
+    gap: 28px;
+  }
+
+  .formHeader {
+    gap: 14px;
+
+    h3 {
+      font-size: 32px;
+    }
+
+    p {
+      font-size: 16px;
+      max-width: 600px;
+      line-height: 18px;
+    }
+  }
+
+  .formFields {
+    width: 100%;
+    gap: 20px;
+  }
+
+  .imageField {
+    gap: 18px;
+  }
+
+  .fields {
+    gap: 24px;
+    row-gap: 20px;
+  }
+
+  .uploadButtons {
+    padding: 10px;
+
+    input {
+      padding: 8px 10px;
+      font-size: 15px;
+    }
+  }
+
+  .fieldGroup {
+    label {
+      font-size: 14px;
+    }
+
+    input {
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+
+    select {
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+  }
+
+  .formFooter {
+    padding-top: 28px;
+    button {
+      padding: 14px 20px;
+      font-size: 15px;
+    }
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .formContainer {
+    padding: 30px;
+    margin: 80px 0;
+    gap: 25px;
+  }
+
+  .formHeader {
+    gap: 8px;
+
+    h3 {
+      font-size: 28px;
+    }
+
+    p {
+      font-size: 15px;
+      max-width: 500px;
+      line-height: normal;
+    }
+  }
+
+  .formFields {
+    width: 100%;
+    gap: 20px;
+  }
+
+  .imageField {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .fields {
+    gap: 24px;
+    row-gap: 20px;
+  }
+
+  .uploadButtons {
+    padding: 8px;
+
+    input {
+      padding: 6px 8px;
+      font-size: 14px;
+    }
+  }
+
+  .fieldGroup {
+    label {
+      font-size: 14px;
+    }
+
+    input {
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+
+    select {
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+  }
+
+  .formFooter {
+    padding-top: 25px;
+    button {
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .formHeader {
+    gap: 8px;
+
+    h3 {
+      font-size: 24px;
+    }
+
+    p {
+      font-size: 15px;
+      max-width: 500px;
+      line-height: normal;
+    }
+  }
+
+  .img {
+    max-width: 80px;
+    max-height: 80px;
+  }
+
+  .fields {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .uploadButtons {
+    padding: 8px;
+
+    input {
+      padding: 4px 4px;
+      font-size: 14px;
+    }
+  }
+
+  .fieldGroup {
+    label {
+      font-size: 14px;
+    }
+
+    input {
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+
+    select {
+      padding: 12px 16px;
+      font-size: 14px;
+    }
+  }
+
+  .formFooter {
+    padding-top: 25px;
+    button {
+      padding: 10px 12px;
+      font-size: 14px;
+    }
+  }
+
+  .otpField {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+@media screen and (max-width: 479px) {
+  .imageField {
+    flex-direction: column;
+  }
+
+  .uploadButtons {
+    max-width: 100%;
+  }
+
+  .formContainer {
+    padding: 15px;
+  }
+
+  .formHeader {
+    gap: 8px;
+
+    h3 {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+  }
+
+  .formFooter {
+    button {
+      padding: 8px 10px;
+    }
+  }
+}

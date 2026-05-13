@@ -1,0 +1,87 @@
+.markdownCustom {
+  color: #011627;
+  background: transparent;
+
+  > p {
+    margin-bottom: 4px;
+    color: #011627;
+    word-break: break-all;
+    // background-color: #252525;
+    background: transparent;
+    // color: #212121;
+    // font-family: "Product Sans Medium";
+    // font-size: 14px;
+    // font-style: normal;
+    // font-weight: 500;
+    // line-height: normal;
+    // line-height: 1.5;
+  }
+
+  > .markdown-body .highlight pre,
+  .markdown-body pre {
+    padding: 0px !important;
+  }
+
+  > ul,
+  ol {
+    list-style: disc;
+    padding-left: 1em;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #011627;
+  }
+
+  & li p {
+    margin-top: 5px;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #011627;
+  }
+
+  & pre {
+    padding: 0;
+    margin-top: 10px;
+    margin-bottom: 10px;
+  }
+
+  & pre code {
+    white-space: pre-wrap;
+    padding: 10px;
+  }
+
+  & img {
+    max-width: min(80%, 300px);
+    margin-top: 5px;
+  }
+
+  & a:not(:has(sup)) {
+    color: mediumslateblue;
+    text-decoration: underline;
+  }
+}
+
+.mainCon {
+  display: flex;
+  flex-direction: column;
+  background-color: #011627;
+  // width: fit-content;
+  border-radius: 15px;
+  width: 100%;
+}
+
+.subCon {
+  background-color: #e6e7e8;
+  padding: 8px;
+  color: black;
+  border-radius: 10px 10px 0 0;
+}
+
+.head {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  width: fit-content;
+  margin-left: 3px;
+}

@@ -1,0 +1,99 @@
+/* YourStyles.module.css */
+
+.testinomialMain {
+  width: 100%;
+  height: auto;
+  background: #fbfbfb;
+}
+
+.testinomialContainer {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 150px 0;
+}
+
+.testinomialSub {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative; /* To position buttons */
+}
+
+.testinomialCardsDiv {
+  width: 100%; /* Adjusted to take full width */
+}
+
+.testinomialcard {
+  padding: 0 15px; /* Add some padding for better spacing */
+  box-sizing: border-box;
+}
+
+.cardImg {
+  width: fit-content;
+}
+
+.cardImg img {
+  display: block;
+  max-height: 42px;
+}
+
+.testinomialdesc {
+  margin-top: 13px;
+}
+
+.testinomialdesc p {
+  color: #222;
+  font-family: "Euclid Circular A", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 32px;
+  letter-spacing: 0.24px;
+}
+
+.cardUserDetail {
+  margin-top: 30px;
+}
+
+.cardUserDetail h4 {
+  color: #000;
+  font-family: "Euclid Circular A", sans-serif;
+  font-size: 20px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.cardUserDetail p {
+  margin-top: 4px;
+  color: #757575;
+  font-family: "Euclid Circular A", sans-serif;
+  font-size: 18px;
+  font-weight: 300;
+  letter-spacing: 0.18px;
+}
+
+/* Custom Next and Prev Buttons */
+.prevButton,
+.nextButton {
+  background-color: #000; /* Customize as needed */
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+.prevButton {
+  left: 0;
+}
+
+.nextButton {
+  right: 0;
+}

@@ -1,0 +1,136 @@
+.wrapper {
+  width: 100%;
+  height: 700px;
+  // height: 100vh;
+  margin-top: 50px;
+  background: #cdc5bb
+    url("https://cdn.shopify.com/s/files/1/0951/3130/4218/files/apps-bg-image.png?v=1763934791&width=1200&height=521&crop=center")
+    center / cover no-repeat;
+}
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 32px;
+}
+
+.cardWrapper {
+  position: absolute;
+  transition: transform 0.3s ease;
+  will-change: transform;
+}
+
+.card {
+  position: relative;
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.cardHover {
+  background: linear-gradient(135deg, #faf5ff, #ffffff);
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+}
+
+.text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #78716c;
+  transition: color 0.3s ease;
+}
+
+.textHover {
+  color: #1c1917;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f5f5f4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.iconLeftHover {
+  background: #ede9fe;
+}
+
+.iconRight {
+  cursor: pointer;
+}
+
+.iconRightHover {
+  background: #7c3aed;
+  color: white;
+  transform: scale(1.1);
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(124, 58, 237, 0.05), transparent);
+  pointer-events: none;
+}
+
+.cursor {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #a78bfa;
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  opacity: 0.4;
+  mix-blend-mode: multiply;
+}
+
+.blobPurple {
+  position: absolute;
+  top: 25%;
+  left: 33%;
+  width: 380px;
+  height: 380px;
+  background: rgba(196, 181, 253, 0.25);
+  filter: blur(120px);
+  border-radius: 50%;
+}
+
+.blobBlue {
+  position: absolute;
+  bottom: 25%;
+  right: 33%;
+  width: 380px;
+  height: 380px;
+  background: rgba(147, 197, 253, 0.25);
+  filter: blur(120px);
+  border-radius: 50%;
+}
+
+.instructions {
+  position: absolute;
+  bottom: 32px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(10px);
+  padding: 12px 24px;
+  border-radius: 999px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  font-size: 14px;
+  color: #44403c;
+}

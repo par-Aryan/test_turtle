@@ -1,0 +1,238 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  // padding-bottom: 70px;
+  font-family: "Euclid Circular A";
+}
+
+.sliderSubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+.sliderHead {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.sliderHeadText {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0px;
+}
+
+.sliderNum {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  text-transform: capitalize;
+  margin-bottom: 12px;
+}
+
+.sliderHeading {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 58px; /* 111.538% */
+  letter-spacing: 1.04px;
+  text-transform: uppercase;
+}
+
+.sliderHeadBtns {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.sliderBtn {
+  width: fit-content;
+  padding: 8px 20px;
+  border-radius: 10px;
+  background: #f5f5f5;
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 36px; /* 180% */
+  text-transform: capitalize;
+  border: none;
+}
+
+.slidingBodyDiv {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 0;
+
+  :global(.slick-slider) {
+    width: 100%;
+    position: relative;
+    border: none !important;
+  }
+}
+
+.slidingBtmDiv {
+  width: 100%;
+}
+
+// Style for the slide items
+.slideItem {
+  padding: 0 10px;
+  border: none !important;
+  outline: none !important;
+  img {
+    width: 100%;
+    max-height: 640px;
+    object-fit: cover;
+    border-radius: 30px;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .sliderSubDiv {
+    gap: 45px;
+  }
+
+  .sliderHeading {
+    font-size: 48px;
+  }
+
+  .slideItem {
+    img {
+      max-height: 600px;
+    }
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .sliderHeading {
+    font-size: 40px;
+  }
+
+  .slideItem {
+    img {
+      max-height: 540px;
+    }
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .sliderSubDiv {
+    gap: 35px;
+  }
+
+  .sliderHeading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .sliderBtn {
+    padding: 10px 24px;
+    font-size: 18px;
+  }
+
+  .slideItem {
+    img {
+      max-height: 440px;
+      border-radius: 20px;
+    }
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .sliderHeading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .sliderSubDiv {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .sliderHead {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .sliderHeadText,
+  .sliderHeadBtns {
+    width: 100%;
+  }
+
+  .sliderHeading {
+    font-size: 36px;
+  }
+
+  .sliderBtn {
+    padding: 8px 24px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .sliderHeadBtns {
+    justify-content: flex-start;
+  }
+
+  .slideItem {
+    img {
+      max-height: 350px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .sliderHeading {
+    font-size: 30px;
+    margin-top: 0px;
+    line-height: 30px;
+  }
+
+  .slideItem {
+    img {
+      max-height: 400px;
+      line-height: 10px;
+    }
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .sliderHeading {
+    font-size: 24px;
+    line-height: normal;
+    margin-top: 0px;
+  }
+
+  .sliderBtn {
+    padding: 8px 22px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+}

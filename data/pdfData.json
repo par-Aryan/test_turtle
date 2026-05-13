@@ -1,0 +1,62 @@
+{
+    "data": [
+        {
+            "id": "finnwaispresentation",
+            "name": "Finnwais Presentation",
+            "img": "/pdf/FinnwaisPresentation.jpg",
+            "url": "/pdf/pdf/FinnwaisPresentation.pdf"
+        },
+        {
+            "id": "askgpt",
+            "name": "Ask Gpt",
+            "img": "/pdf/AskGpt.jpg",
+            "url": "/pdf/pdf/AskGpt.pdf"
+        },
+        {
+            "id": "moodsandcare",
+            "name": "Moods and Care",
+            "img": "/pdf/MoodsandCare.jpg",
+            "url": "/pdf/pdf/MoodsandCare.pdf"
+        },
+        {
+            "id": "blissybrand",
+            "name": "Blissy Brand ",
+            "img": "/pdf/BlissyBrand.jpg",
+            "url": "/pdf/pdf/BlissyBrand.pdf"
+        },
+        {
+            "id": "dalle",
+            "name": "Dalle",
+            "img": "/pdf/Dalle.jpg",
+            "url": "/pdf/pdf/Dalle.pdf"
+        },
+        {
+            "id": "onyxluxurycars",
+            "name": "Onyx Luxury Cars ",
+            "img": "/pdf/OnyxluxuryCars.jpg",
+            "url": "/pdf/pdf/OnyxluxuryCars.pdf"
+        },
+        {
+            "id": "botanicabrand",
+            "name": "Botanica Brand ",
+            "img": "/pdf/BotanicaBrand.jpg",
+            "url": "/pdf/pdf/BotanicaBrand.pdf"
+        },
+       
+        
+        {
+            "id": "logoai",
+            "name": "Logo Ai",
+            "img": "/pdf/LogoAi.jpg",
+            "url": "/pdf/pdf/LogoAi.pdf"
+        },
+      
+        {
+            "id": "nahile",
+            "name": "Nhài Lê Thị",
+            "img": "/pdf/Nahile.jpg",
+            "url": "/pdf/pdf/Nahile.pdf"
+        }
+       
+    ]
+}

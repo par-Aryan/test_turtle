@@ -1,0 +1,338 @@
+.testimonialsSection {
+  width: 100%;
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  color: #0a0a0a;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin: 0 0 12px 0;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 18px;
+  color: #888;
+  font-weight: 400;
+  margin: 0;
+}
+
+.sliderWrapper {
+  margin-bottom: 40px;
+
+  // Slick slider overrides
+  :global {
+    .slick-slider {
+      position: relative;
+    }
+
+    .slick-list {
+      margin: 0 -12px;
+    }
+
+    .slick-slide {
+      padding: 0 12px;
+    }
+
+    .slick-track {
+      display: flex;
+      align-items: stretch;
+    }
+  }
+}
+
+.slideItem {
+  height: 100%;
+  outline: none;
+}
+
+.card {
+  height: 100%;
+  border-radius: 24px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  padding: 32px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+
+  // Avatar colors based on data-index
+  &[data-avatar="0"] .avatar {
+    background-color: #6b7fd7;
+  }
+
+  &[data-avatar="1"] .avatar {
+    background-color: #9b7fd7;
+  }
+
+  &[data-avatar="2"] .avatar {
+    background-color: #4ebfb3;
+  }
+}
+
+.stars {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.star {
+  font-size: 20px;
+}
+
+.quote {
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+  font-style: italic;
+  margin: 0 0 24px 0;
+  flex-grow: 1;
+  z-index: 1;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.avatar {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 600;
+  color: #fff;
+  flex-shrink: 0;
+}
+
+.authorInfo {
+  flex-grow: 1;
+}
+
+.authorName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 4px 0;
+}
+
+.authorRole {
+  font-size: 13px;
+  color: #666;
+  margin: 0;
+}
+
+.quoteNumber {
+  position: absolute;
+  top: 32px;
+  right: 32px;
+  font-size: 80px;
+  font-weight: 700;
+  color: #f5f5f5;
+  line-height: 1;
+  user-select: none;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.navButton {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  color: #333;
+
+  &:hover {
+    background-color: #1a1a1a;
+    border-color: #1a1a1a;
+    color: #fff;
+  }
+
+  svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+// Responsive design
+@media screen and (max-width: 1600px) {
+  .container {
+    padding: 0 30px;
+  }
+
+  .title {
+    font-size: 38px;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .testimonialsSection {
+    padding: 60px 0;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .header {
+    margin-bottom: 50px;
+  }
+
+  .card {
+    padding: 28px;
+  }
+
+  .quote {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .title {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .quote {
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .testimonialsSection {
+    padding: 50px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .card {
+    padding: 24px;
+  }
+
+  .quote {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  .quoteNumber {
+    font-size: 60px;
+  }
+
+  .navButton {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .testimonialsSection {
+    padding: 40px 0;
+  }
+
+  .title {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .header {
+    margin-bottom: 30px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .stars {
+    margin-bottom: 16px;
+  }
+
+  .star {
+    font-size: 18px;
+  }
+
+  .quote {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+  }
+
+  .avatar {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .authorName {
+    font-size: 14px;
+  }
+
+  .authorRole {
+    font-size: 12px;
+  }
+
+  .quoteNumber {
+    font-size: 50px;
+    top: 20px;
+    right: 20px;
+  }
+
+  .navButton {
+    width: 40px;
+    height: 40px;
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}

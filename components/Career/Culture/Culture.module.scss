@@ -1,0 +1,392 @@
+.workEnvironmentSection {
+  width: 100%;
+  background: rgba(67, 85, 162, 0.05);
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 85%;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  color: #0a0a0a;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #616161c4;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+.imageWrapper {
+  width: 100%;
+  height: 270px;
+}
+
+.cardImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+
+  .card:hover & {
+    transform: scale(1.05);
+  }
+}
+
+.cardContent {
+  padding: 24px;
+  display: flex;
+  gap: 20px;
+}
+
+.iconWrapper {
+  width: 48px;
+  height: 48px;
+
+  margin-bottom: 16px;
+}
+
+.cardTitle {
+  color: #191919;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 10px;
+}
+
+.cardDescription {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 27px; /* 150% */
+}
+
+.ctaBox {
+  max-width: 800px;
+  margin: 0 auto;
+  margin-top: 50px;
+  border-radius: 24px;
+  background: #4355a2;
+  padding: 42px 70px;
+}
+
+.ctaTitle {
+  color: #fff;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.ctaDescription {
+  color: #e0e7ff;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.ctaDiv {
+  text-align: center;
+}
+
+.ctaButton {
+  border-radius: 10px;
+  background: #fff;
+  padding: 16px 34px;
+  color: #4355a2;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-top: 30px;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: scale(1.02);
+  }
+}
+
+// Responsive design
+@media screen and (max-width: 1600px) {
+  .container {
+    // padding: 0 30px;
+    width: 88%;
+  }
+
+  .title {
+    font-size: 40px;
+  }
+  .subtitle {
+    font-size: 18px;
+  }
+  .cardTitle {
+    font-size: 22px;
+  }
+  .cardDescription {
+    font-size: 16px;
+    line-height: 20px;
+  }
+  .imageWrapper {
+    height: 250px;
+  }
+  .iconWrapper {
+    width: 44px;
+    height: 44px;
+
+    img {
+      width: 42px;
+      height: 42px;
+    }
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .workEnvironmentSection {
+    padding: 60px 0;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+  .subtitle {
+    font-size: 16px;
+  }
+  .header {
+    margin-bottom: 50px;
+  }
+
+  .grid {
+    gap: 20px;
+  }
+
+  .imageWrapper {
+    height: 180px;
+  }
+
+  .cardContent {
+    padding: 20px;
+  }
+
+  .cardTitle {
+    font-size: 17px;
+  }
+
+  .cardDescription {
+    font-size: 13px;
+  }
+  .ctaTitle {
+    font-size: 26px;
+  }
+  .ctaDescription {
+    font-size: 16px;
+  }
+  .ctaButton {
+    font-size: 14px;
+    padding: 12px 24px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .title {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .imageWrapper {
+    height: 170px;
+  }
+
+  .iconWrapper {
+    width: 44px;
+    height: 44px;
+
+    svg {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  .cardTitle {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .workEnvironmentSection {
+    padding: 50px 0;
+  }
+
+  // .container {
+  //   padding: 0 20px;
+  // }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .imageWrapper {
+    height: 200px;
+  }
+
+  .cardContent {
+    padding: 20px;
+  }
+
+  .iconWrapper {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 12px;
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  .cardTitle {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .cardDescription {
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 490px) {
+  .workEnvironmentSection {
+    padding: 40px 0;
+  }
+
+  .title {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .header {
+    margin-bottom: 30px;
+  }
+
+  .grid {
+    gap: 14px;
+  }
+
+  .imageWrapper {
+    height: 180px;
+  }
+
+  .cardContent {
+    padding: 18px;
+  }
+
+  .iconWrapper {
+    width: 36px;
+    height: 36px;
+
+    svg {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  .cardTitle {
+    font-size: 15px;
+  }
+
+  .cardDescription {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+  .ctaBox {
+    margin-top: 30px;
+    padding: 30px;
+  }
+  .ctaTitle {
+    font-size: 20px;
+  }
+  .ctaDescription {
+    font-size: 14px;
+  }
+  .ctaButton {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}

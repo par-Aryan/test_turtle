@@ -1,0 +1,188 @@
+.footer {
+  color: #fff;
+  padding: 2.5rem 0; // Use rem for scalability
+
+  .footerContainer {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem; // Consistent scalable gap
+    padding: 0 1rem; // Add side padding for small screens
+  }
+
+  .footerLeft {
+    flex: 1;
+    min-width: 18rem; // Slightly larger min-width for readability
+
+    .logo {
+      img {
+        max-width: 12rem; // Scalable logo size
+        width: 100%; // Ensures responsiveness
+      }
+    }
+
+    p {
+      color: #bdbdbd;
+      font-family: "Euclid Circular A";
+      font-size: clamp(1rem, 2.5vw, 1.125rem); // Dynamic font size
+      font-weight: 400;
+      line-height: 1.5;
+      margin: 1rem 0;
+    }
+
+    .socialIcons {
+      display: flex;
+      gap: 0.625rem; // Scalable gap
+      margin-bottom: 1.25rem;
+
+      a {
+        img {
+          width: 1.875rem; // Scalable icon size
+          height: 1.875rem;
+          transition: transform 0.3s ease;
+        }
+        &:hover img {
+          transform: scale(1.1); // Hover effect
+        }
+      }
+    }
+
+    .buttons {
+      display: flex;
+      gap: 0.625rem;
+
+      .subscribeBtn,
+      .bookBtn {
+        padding: 0.75rem 1.5rem;
+        font-size: 1rem;
+        font-family: "Euclid Circular A";
+        font-weight: 500;
+        border-radius: 0.625rem;
+        cursor: pointer;
+        transition: all 0.5s ease;
+        width: auto; // Default width
+      }
+
+      .subscribeBtn {
+        border: 1px solid #fff;
+        background: transparent;
+        color: #fff;
+        &:hover {
+          transform: scale(1.05);
+        }
+      }
+
+      .bookBtn {
+        background: #fff;
+        color: #191919;
+        &:hover {
+          background: #f1f1f1;
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+
+  .footerRight {
+    flex: 3;
+    display: grid;
+    grid-template-columns: repeat(
+      auto-fit,
+      minmax(9rem, 1fr)
+    ); // Dynamic columns
+    gap: 1.25rem;
+    row-gap: 2.5rem;
+
+    .navColumn {
+      min-width: 0; // Prevent overflow
+
+      h3 {
+        color: #fafafa;
+        font-family: "Heuvel Grotesk DEMO";
+        font-size: clamp(1.125rem, 3vw, 1.25rem); // Dynamic heading size
+        font-weight: 600;
+        margin-bottom: 0.9375rem;
+      }
+
+      ul {
+        list-style: none;
+        padding: 0;
+
+        li {
+          margin-bottom: 0.5rem;
+          color: #bdbdbd;
+          font-family: "Euclid Circular A";
+          font-size: clamp(0.875rem, 2vw, 1rem); // Dynamic font size
+          line-height: 1.5;
+
+          a {
+            color: #ccc;
+            text-decoration: none;
+            &:hover {
+              color: #fff;
+              text-decoration: underline;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  // Responsive Design
+  @media (max-width: 1024px) {
+    .footerRight {
+      grid-template-columns: repeat(
+        auto-fit,
+        minmax(8rem, 1fr)
+      ); // Adjust column width
+    }
+  }
+
+  @media (max-width: 768px) {
+    .footerContainer {
+      flex-direction: column;
+      padding: 0 1.5rem;
+    }
+
+    .footerLeft,
+    .footerRight {
+      width: 100%;
+    }
+
+    .footerLeft {
+      min-width: 0; // Allow full flexibility
+    }
+  }
+
+  @media (max-width: 480px) {
+    .footer {
+      padding: 1.5rem 0; // Reduce padding
+    }
+
+    .footerLeft {
+      .logo {
+        img {
+          max-width: 10rem; // Scalable logo size
+          width: 100%; // Ensures responsiveness
+        }
+      }
+      .buttons {
+        flex-direction: column;
+        gap: 0.625rem;
+
+        .subscribeBtn,
+        .bookBtn {
+          width: 100%; // Full-width buttons
+          padding: 0.625rem;
+        }
+      }
+
+      .socialIcons {
+        justify-content: center; // Center icons on small screens
+      }
+    }
+
+    .footerRight {
+      grid-template-columns: 1fr 1fr; // Single column for very small screens
+    }
+  }
+}

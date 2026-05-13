@@ -1,0 +1,212 @@
+// styles/PremiumDesign.module.scss
+
+.bg {
+  background-color: #f4f4f4;
+  padding: 50px 0;
+}
+
+.container {
+  width: 85%;
+  max-width: 1600px;
+  border-radius: 20px;
+  background: rgba(82, 192, 187, 0.1);
+  margin: 0 auto;
+  padding: 60px;
+}
+
+.hero {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 4rem;
+
+  &__content {
+    width: 55%;
+  }
+
+  &__image {
+    width: 45%;
+
+    img {
+      width: 100%;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+  }
+
+  &__title {
+    color: #000;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 44px;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 0.96px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    span {
+      color: #52c0bb;
+    }
+  }
+
+  &__description {
+    color: #939494;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin-bottom: 30px;
+  }
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.feature {
+  // display: flex;
+  // background-color: #fff;
+  // border-radius: 10px;
+  // padding: 20px;
+  // box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+
+  &__icon {
+    width: 40px;
+    height: 40px;
+    margin-bottom: 15px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+
+  &__content {
+    flex: 1;
+  }
+
+  &__title {
+    color: #191919;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+
+  &__description {
+    color: #939494;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.6;
+  }
+}
+
+.ctaButton {
+  background-color: #191919;
+  color: #fff;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 16px;
+  font-weight: 500;
+  padding: 14px 28px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease-in-out;
+  }
+}
+
+@media screen and (max-width: 1599px) {
+  .container {
+    width: 90%;
+    padding: 40px;
+  }
+  .hero {
+    &__title {
+      font-size: 40px;
+    }
+    &__description {
+      font-size: 16px;
+    }
+  }
+  .ctaButton {
+    padding: 12px 24px;
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 90%;
+    padding: 30px;
+  }
+  .hero {
+    flex-direction: column;
+    gap: 3rem;
+
+    &__content {
+      width: 100%;
+    }
+
+    &__image {
+      width: 100%;
+    }
+
+    &__title {
+      font-size: 32px;
+    }
+
+    &__description {
+      font-size: 14px;
+    }
+  }
+
+  .features {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .container {
+    width: 90%;
+    padding: 20px;
+  }
+  .hero {
+    &__title {
+      font-size: 26px;
+    }
+
+    &__description {
+      font-size: 12px;
+    }
+  }
+
+  .feature {
+    &__icon {
+      width: 40px;
+      height: 40px;
+    }
+
+    &__title {
+      font-size: 16px;
+    }
+
+    &__description {
+      font-size: 12px;
+    }
+  }
+  .ctaButton {
+    padding: 10px 22px;
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 568px) {
+  .bg {
+    padding-top: 0px;
+  }
+}

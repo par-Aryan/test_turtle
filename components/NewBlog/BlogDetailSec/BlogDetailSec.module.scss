@@ -1,0 +1,927 @@
+.blogMainDiv {
+  width: 100%;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  //   padding-top: 100px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+.ttl {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-transform: capitalize;
+  margin: 20px 0;
+}
+
+.blogContainer {
+  // max-width: 1340px;
+  width: 100%;
+  padding: 0px 20px;
+  margin: 0 auto;
+  // display: flex;
+  justify-content: center;
+  gap: 30px;
+}
+
+.editorCons {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  h1,
+  h2 {
+    background: #fff !important;
+    color: #000;
+    font-size: 34px !important;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 50px !important;
+    letter-spacing: 1px;
+    font-family: "Heuvel Grotesk DEMO" !important;
+    span {
+      background: #fff !important;
+      color: #000;
+      font-size: 34px !important;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 50px !important;
+      letter-spacing: 1px;
+      font-family: "Heuvel Grotesk DEMO" !important;
+    }
+  }
+
+  h3,
+  h4,
+  h5 {
+    color: #000;
+    font-family: "Heuvel Grotesk DEMO" !important;
+    font-size: 32px !important;
+    font-style: normal;
+    font-weight: 500 !important;
+    line-height: 50px !important;
+    letter-spacing: 1px;
+
+    span {
+      color: #000;
+      font-family: "Heuvel Grotesk DEMO" !important;
+      font-size: 32px !important;
+      font-style: normal;
+      font-weight: 500 !important;
+      line-height: 50px !important;
+      letter-spacing: 1px;
+    }
+  }
+  p,
+  ul li,
+  ol li {
+    color: rgba(0, 0, 0, 0.8);
+    font-size: 20px !important;
+    line-height: 30px !important;
+    font-family: "Euclid Circular A" !important;
+    background: #fff !important;
+    letter-spacing: 0.01mm;
+    margin: 0px !important;
+
+    span {
+      color: rgba(0, 0, 0, 0.8);
+      font-size: 20px !important;
+      line-height: 30px !important;
+      font-family: "Euclid Circular A" !important;
+      background: #fff !important;
+      letter-spacing: 0.01mm;
+      margin: 0px !important;
+    }
+  }
+
+  div {
+    width: auto !important;
+    background: #fff !important;
+    gap: 0px !important;
+  }
+
+  ul,
+  ol {
+    padding-left: 30px !important;
+    list-style: disc !important;
+  }
+  ul li,
+  ol li {
+    // font-size: 24px !important;
+    list-style: disc !important;
+  }
+
+  // NewsDetail_pointDesc__XCiau" {
+  //   margin: 50px 0 0 0  !important;
+  // }
+  img {
+    // max-height: 825px;
+    // max-width: 1600px;
+
+    width: 100%;
+    object-fit: cover;
+    border-radius: 24px;
+    margin-top: 20px;
+  }
+}
+
+.timeMainDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  width: 100%;
+}
+
+.timeDiv {
+  color: #212121;
+  font-family: "Euclid Circular A";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.timeDivBtn {
+  color: #212121;
+  font-family: "Euclid Circular A";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background-color: #fff;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  padding: 6px 14px;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+
+  &:hover {
+    border: 1px solid #000;
+  }
+}
+.contentSubDiv {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 30px;
+  padding: 50px 0px 60px 0px;
+}
+
+.contentSubDivh1 {
+  color: #000;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 48px !important;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.detailsImageDiv {
+  width: 100%;
+  // max-height: 825px;
+  // max-width: 1600px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 24px;
+  }
+}
+
+.contentSubDivp {
+  color: rgba(0, 0, 0, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 136.364% */
+}
+
+.relatedBlogDiv {
+  margin: 50px 0;
+  margin-bottom: 80px;
+}
+
+.relatedBlogTitle {
+  color: #000;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 36px !important;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.blogGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+
+  .blogCard {
+    // border-radius: 8px;
+    overflow: hidden;
+    // box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    // transition: transform 0.3s ease;
+
+    // &:hover {
+    //   transform: translateY(-5px);
+    // }
+
+    .blogImageContainer {
+      width: 100%;
+      height: 200px;
+      border-radius: 8px;
+      position: relative;
+      overflow: hidden;
+
+      .blogImage {
+        width: 100%;
+        height: 100%;
+        border-radius: 8px;
+        object-fit: cover;
+
+        &:hover {
+          transform: scale(1.05);
+          transition: all 0.2s ease-in-out;
+        }
+      }
+    }
+
+    .blogInfo {
+      padding: 15px;
+
+      .blogDate {
+        font-size: 12px;
+        color: #777;
+      }
+
+      .blogTitle {
+        margin-top: 8px;
+        color: var(--Gray-09, #212121);
+        font-family: "Euclid Circular A";
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 24px; /* 155.556% */
+        display: -webkit-box;
+        -webkit-line-clamp: 2;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+    }
+  }
+}
+
+.timeViewDiv {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.viewDiv {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #666;
+  font-size: 14px;
+}
+
+.viewIcon {
+  display: flex;
+  align-items: center;
+  color: #666;
+}
+
+.viewCount {
+  font-weight: 400;
+}
+
+@media only screen and (max-width: 1599px) {
+  .contentSubDiv {
+    padding: 20px 0px 60px 0px;
+    position: relative;
+  }
+  .blogContainer {
+    width: 100%;
+  }
+  .ttl {
+    font-size: 16px;
+  }
+
+  .editorCons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    h1,
+    h2 {
+      font-size: 32px !important;
+      line-height: 42px !important;
+
+      span {
+        font-size: 32px !important;
+        line-height: 42px !important;
+      }
+    }
+
+    h3 {
+      font-size: 30px !important;
+      line-height: 42px !important;
+
+      span {
+        font-size: 30px !important;
+        line-height: 40px !important;
+      }
+    }
+    p,
+    ul li,
+    ol li {
+      font-size: 18px !important;
+      line-height: 30px !important;
+      font-family: "Euclid Circular A" !important;
+      span {
+        font-size: 18px !important;
+        line-height: 30px !important;
+        font-family: "Euclid Circular A" !important;
+      }
+    }
+
+    img {
+      margin-top: 18px;
+    }
+  }
+
+  .detailsImageDiv {
+    width: 100%;
+    // max-height: 825px;
+    // max-width: 1300px;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 22px;
+    }
+  }
+  .contentSubDivh1 {
+    font-size: 38px !important;
+  }
+  .contentSubDivp {
+    font-size: 18px !important;
+  }
+  .relatedBlogTitle {
+    font-size: 30px !important;
+  }
+}
+
+@media only screen and (max-width: 1366px) {
+  .contentSubDiv {
+    padding: 10px 0px 50px 0px;
+  }
+
+  .editorCons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    h1,
+    h2 {
+      font-size: 32px !important;
+      line-height: 40px !important;
+
+      span {
+        font-size: 32px !important;
+        line-height: 40px !important;
+      }
+    }
+
+    h3 {
+      font-size: 30px !important;
+      line-height: 40px !important;
+
+      span {
+        font-size: 30px !important;
+        line-height: 40px !important;
+      }
+    }
+    p,
+    ul li,
+    ol li {
+      font-size: 18px !important;
+      line-height: 20px !important;
+
+      span {
+        font-size: 18px !important;
+        line-height: 20px !important;
+      }
+    }
+
+    img {
+      margin-top: 16px;
+    }
+  }
+  .blogGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .blogCard {
+    .blogImageContainer {
+      height: 180px;
+    }
+  }
+  .relatedBlogTitle {
+    font-size: 26px !important;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .contentSubDiv {
+    padding: 0px 0px 50px 0px;
+  }
+  .ttl {
+    font-size: 16px;
+  }
+
+  .editorCons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    h1,
+    h2 {
+      font-size: 30px !important;
+      line-height: 38px !important;
+
+      span {
+        font-size: 30px !important;
+        line-height: 38px !important;
+      }
+    }
+
+    h3 {
+      font-size: 28px !important;
+      line-height: 38px !important;
+
+      span {
+        font-size: 28px !important;
+        line-height: 38px !important;
+      }
+    }
+    p,
+    ul li,
+    ol li {
+      font-size: 17px !important;
+      line-height: 20px !important;
+
+      span {
+        font-size: 17px !important;
+        line-height: 20px !important;
+      }
+    }
+
+    img {
+      margin-top: 15px;
+    }
+  }
+  .blogGrid {
+    grid-template-columns: repeat(2, 1fr);
+    .blogCard {
+      .blogImageContainer {
+        height: 234px;
+      }
+    }
+  }
+  .relatedBlogTitle {
+    font-size: 24px !important;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  //   .blogMainDiv {
+  //     padding-top: 80px;
+  //   }
+
+  .contentSubDiv {
+    padding: 0px 0px 50px 0px;
+  }
+
+  .editorCons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    h1,
+    h2 {
+      font-size: 26px !important;
+      line-height: 30px !important;
+
+      span {
+        font-size: 26px !important;
+        line-height: 30px !important;
+      }
+    }
+
+    h3 {
+      font-size: 24px !important;
+      line-height: 30px !important;
+
+      span {
+        font-size: 24px !important;
+        line-height: 30px !important;
+      }
+    }
+    p,
+    ul li,
+    ol li {
+      font-size: 16px !important;
+      line-height: 25px !important;
+
+      span {
+        font-size: 16px !important;
+        line-height: 25px !important;
+      }
+    }
+
+    img {
+      margin-top: 14px;
+    }
+    ul,
+    ol {
+      padding-left: 20px !important;
+      list-style: disc !important;
+      font-size: 14px !important;
+    }
+    ul li,
+    ol li {
+      // font-size: 24px !important;
+      list-style: disc !important;
+      font-size: 14px !important;
+    }
+  }
+  .contentSubDivh1 {
+    font-size: 26px !important;
+  }
+  .contentSubDivp {
+    font-size: 16px !important;
+    line-height: 25px;
+  }
+  .ttl {
+    font-size: 14px;
+  }
+  .blogGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .relatedBlogTitle {
+    font-size: 20px !important;
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .blogMainDiv {
+    padding-top: 15px;
+  }
+  .blogContainer {
+    padding: 0px 10px;
+    overflow: auto;
+  }
+
+  .contentSubDiv {
+    padding: 0px 0px 50px 0px;
+  }
+
+  .editorCons {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+    h1,
+    h2 {
+      font-size: 22px !important;
+      line-height: normal !important;
+
+      span {
+        font-size: 22px !important;
+        line-height: normal !important;
+      }
+    }
+
+    h3 {
+      font-size: 20px !important;
+      line-height: normal !important;
+
+      span {
+        font-size: 20px !important;
+        line-height: normal !important;
+      }
+    }
+    p,
+    ul li,
+    ol li {
+      font-size: 16px !important;
+      line-height: 25px !important;
+      letter-spacing: 0.1mm;
+
+      span {
+        font-size: 16px !important;
+        line-height: 25px !important;
+        letter-spacing: 0.1mm;
+      }
+    }
+
+    img {
+      margin-top: 14px;
+    }
+  }
+  .contentSubDivh1 {
+    font-size: 24px !important;
+  }
+  .contentSubDivp {
+    font-size: 16px !important;
+    line-height: 25px;
+  }
+  .relatedBlogTitle {
+    font-size: 20px !important;
+  }
+  .timeDivBtn {
+    font-size: 12px !important;
+    padding: 4px 10px;
+  }
+  .blogGrid {
+    grid-template-columns: 1fr !important;
+    .blogCard {
+      .blogImageContainer {
+        height: 202px !important;
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 374px) {
+  .contentSubDiv {
+    padding: 0px 0px 50px 0px;
+  }
+
+  .editorCons {
+    h1,
+    h2 {
+      font-size: 20px !important;
+
+      span {
+        font-size: 20px !important;
+      }
+    }
+
+    h3 {
+      font-size: 18px !important;
+
+      span {
+        font-size: 18px !important;
+      }
+    }
+    p,
+    ul li,
+    ol li {
+      font-size: 14px !important;
+      span {
+        font-size: 14px !important;
+      }
+    }
+
+    img {
+      margin-top: 14px;
+    }
+  }
+}
+
+.actionButtons {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.likeBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background: #f5f5f5;
+  }
+
+  &:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+  }
+
+  &.liked {
+    background: #e8f5e8;
+    border-color: #4caf50;
+    color: #4caf50;
+  }
+
+  &.disliked {
+    border-color: #eee;
+    color: #8d8d8d;
+  }
+}
+
+.likeIcon,
+.dislikeIcon {
+  display: flex;
+  align-items: center;
+}
+
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; // Increased z-index
+  backdrop-filter: blur(2px); // Optional: adds blur effect
+}
+
+// Add this new overlay class
+.popupOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 1;
+}
+
+.popupContent {
+  position: relative; // Important: makes it stack above overlay
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  width: 523px;
+  max-width: 90vw; // Responsive width
+  padding: 24px;
+  border-radius: 20px;
+  z-index: 2; // Higher than overlay
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); // Better shadow
+
+  .popupHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  p {
+    color: #000;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.4px;
+    margin: 0; // Remove default margin
+  }
+}
+
+.closeButton {
+  cursor: pointer;
+  padding: 4px; // Add padding for better click area
+  border-radius: 4px;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: #f5f5f5;
+  }
+}
+
+// Additional styles to prevent content overflow
+.inputContainer {
+  width: 100%;
+  max-width: 600px;
+  padding: 15px 0 0 0;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #f5f5f5;
+  border-radius: 10px;
+  padding: 8px;
+}
+
+.inputField {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 16px;
+  color: #212121;
+}
+
+.copyButton {
+  position: relative;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #212121;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background: #333;
+  }
+}
+
+.socialShareSection {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.shareViaText {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.socialButtons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.socialButton {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  text-decoration: none;
+
+  &:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+@media only screen and (max-width: 768px) {
+  .popupContent {
+    width: 90vw;
+    max-width: 400px;
+    padding: 20px;
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .inputField {
+    font-size: 14px;
+  }
+
+  .copyButton {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}

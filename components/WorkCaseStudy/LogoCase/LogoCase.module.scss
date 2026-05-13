@@ -1,0 +1,350 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding-bottom: 50px;
+  font-family: "Euclid Circular A";
+}
+
+.logoSubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.logoHead {
+  width: 100%;
+}
+.mainVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.logoNum {
+  color: #3a3a3a;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: -0.36px;
+}
+
+.logoHeading {
+  color: #090909;
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.logoText {
+  color: #616161;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 30px;
+  // max-width: 58%;
+}
+
+.logoBtmImgDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 70px;
+}
+
+.logoImgDiv {
+  width: 100%;
+  height: auto;
+
+  video {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+}
+
+.logoBothImageDiv {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  // align-self: stretch;
+}
+
+.logoImgLeftDiv {
+  width: 36%;
+  height: 500px;
+  // height: 350px;
+  // display: flex;
+  // justify-content: center;
+  // align-items: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+  }
+}
+
+.logoImgRightDiv {
+  width: 64%;
+  // width: calc(100% - 574px);
+  height: 500px;
+  // height: 350px;
+  // display: flex;
+  // justify-content: center;
+  // align-items: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+  }
+}
+
+.userFlowBtmImgDiv {
+  width: 100%;
+  height: auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .logoSubDiv {
+    gap: 45px;
+  }
+
+  .logoHeading {
+    font-size: 48px;
+  }
+
+  // .logoText {
+  //     max-width: 70%;
+  // }
+
+  .logoBtmImgDiv {
+    gap: 40px;
+  }
+
+  .logoBothImageDiv {
+    gap: 30px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 450px;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .logoHeading {
+    font-size: 40px;
+  }
+
+  .logoText {
+    font-size: 16px;
+    // max-width: 85%;max-width: 1600px;
+  }
+
+  .logoBtmImgDiv {
+    gap: 30px;
+  }
+
+  .logoBothImageDiv {
+    gap: 20px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 350px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .logoSubDiv {
+    gap: 35px;
+  }
+
+  .logoHeading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .logoText {
+    max-width: 100%;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 300px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .logoHeading {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+
+  .logoText {
+    font-size: 20px;
+  }
+
+  .logoSubDiv {
+    gap: 30px;
+  }
+
+  .logoBtmImgDiv {
+    gap: 20px;
+  }
+
+  .logoBothImageDiv {
+    gap: 16px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 300px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .logoHeading {
+    font-size: 36px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 250px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .logoHeading {
+    font-size: 30px;
+  }
+
+  .logoText {
+    font-size: 18px;
+  }
+
+  .logoBothImageDiv {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 360px;
+  }
+
+  .mainVideo {
+    /* Prevent the video from entering fullscreen */
+    -webkit-touch-callout: none; /* Disable touch callout */
+    -webkit-user-select: none; /* Disable text selection */
+    user-select: none; /* Disable text selection */
+    touch-action: none; /* Prevent touch actions */
+  }
+}
+
+@media only screen and (max-width: 678px) {
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 320px;
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .logoHeading {
+    font-size: 24px;
+  }
+
+  .logoBtmImgDiv {
+    gap: 10px;
+  }
+
+  .logoBothImageDiv {
+    gap: 10px;
+  }
+
+  .logoText {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 240px;
+
+    img {
+      border-radius: 10px;
+    }
+  }
+  .mainVideo {
+    border-radius: 10px;
+  }
+  .logoImgDiv {
+    img {
+      border-radius: 10px;
+    }
+    video {
+      border-radius: 10px;
+    }
+  }
+  .userFlowBtmImgDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+}
+
+@media only screen and (max-width: 425px) {
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 230px;
+  }
+}
+
+@media only screen and (max-width: 376px) {
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 170px;
+  }
+}

@@ -1,0 +1,189 @@
+// Theme Colors
+$primary-green: #52c0bb;
+$primary-orange: #ef6122;
+$primary-purple: #a898e3;
+$primary-blue: #4355a2;
+$primary-black: #191919;
+$text-gray: #64748b;
+
+.introSection {
+  padding: 100px 0;
+  background: white;
+  position: relative;
+
+  @media (max-width: 768px) {
+    padding: 50px 0;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  @media (max-width: 768px) {
+    padding: 0 16px;
+  }
+}
+
+.introContent {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  align-items: center;
+  text-align: center;
+}
+
+.sectionLabel {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: $primary-orange;
+  background: linear-gradient(
+    135deg,
+    rgba(239, 97, 34, 0.1),
+    rgba(168, 152, 227, 0.1)
+  );
+  padding: 8px 20px;
+  border-radius: 50px;
+}
+
+.sectionTitle {
+  font-family: "Heuvel Grotesk DEMO", sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: $primary-black;
+  margin: 0;
+  max-width: 900px;
+
+  @media (max-width: 768px) {
+    font-size: 2.25rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 1.875rem;
+  }
+}
+
+.highlight {
+  background: linear-gradient(135deg, $primary-orange, $primary-purple);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.description {
+  max-width: 900px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  p {
+    font-size: 1.125rem;
+    line-height: 1.8;
+    color: $text-gray;
+    margin: 0;
+
+    @media (max-width: 768px) {
+      font-size: 1rem;
+    }
+  }
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  width: 100%;
+  margin-top: 20px;
+
+  @media (max-width: 968px) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+  }
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.statCard {
+  background: linear-gradient(
+    135deg,
+    rgba(82, 192, 187, 0.05),
+    rgba(67, 85, 162, 0.05)
+  );
+  border: 2px solid rgba(82, 192, 187, 0.15);
+  border-radius: 20px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, $primary-green, $primary-blue);
+    transform: scaleX(0);
+    transition: transform 0.4s ease;
+  }
+
+  &:hover {
+    transform: translateY(-8px);
+    border-color: $primary-green;
+    box-shadow: 0 20px 60px rgba(82, 192, 187, 0.2);
+
+    &::before {
+      transform: scaleX(1);
+    }
+
+    .statIcon {
+      transform: scale(1.2) rotate(10deg);
+    }
+  }
+}
+
+.statIcon {
+  font-size: 2.5rem;
+  transition: transform 0.4s ease;
+}
+
+.statContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.statNumber {
+  font-family: "Heuvel Grotesk DEMO", sans-serif;
+  font-size: 2.25rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, $primary-green, $primary-blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  line-height: 1;
+
+  @media (max-width: 768px) {
+    font-size: 2rem;
+  }
+}
+
+.statLabel {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: $text-gray;
+  text-align: center;
+}

@@ -1,0 +1,114 @@
+.container {
+  width: 100%;
+  // height: auto;
+  // background: url("/homelinebg.png");
+  // background-size: cover;
+  // background-position: top;
+  // background-repeat: no-repeat, no-repeat;
+}
+
+.mainCon {
+  width: 90%;
+  margin: 0 auto;
+  padding: 18px 10px;
+}
+
+.subCon {
+  text-align: center;
+}
+
+.title {
+  color: #f5f6f7;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 63px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 90px; /* 132.353% */
+  margin-top: 160px;
+
+  .red {
+    color: #ef6123;
+  }
+  .blue {
+    color: #a797c9;
+  }
+  .green {
+    color: #51c1bc;
+  }
+}
+
+.des {
+  color: #939494;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 150% */
+  margin-top: 5px;
+}
+
+.subDiv {
+  margin-top: 80px;
+}
+
+@media screen and (max-width: 1600px) {
+  .title {
+    font-size: 51px;
+    line-height: 70px;
+  }
+  .des {
+    font-size: 18px;
+  }
+  .homeSubImg {
+    max-width: 142px;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .title {
+    font-size: 41px;
+    line-height: 60px;
+    margin-top: 120px;
+  }
+  .des {
+    font-size: 17px;
+  }
+  .homeSubImg {
+    max-width: 122px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .title {
+    font-size: 30px;
+    line-height: 45px;
+    margin-top: 100px;
+  }
+  .des {
+    font-size: 17px;
+  }
+  .homeSubImg {
+    max-width: 112px;
+  }
+}
+
+@media screen and (max-width: 780px) {
+  .title {
+    font-size: 24px;
+    line-height: 35px;
+    margin-top: 60px;
+  }
+  .des {
+    font-size: 14px;
+    line-height: 25px;
+  }
+  .homeSubImg {
+    max-width: 112px;
+  }
+  .subImgDiv {
+    text-align: center;
+    margin-top: 5px;
+  }
+}

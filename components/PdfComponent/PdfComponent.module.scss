@@ -1,0 +1,112 @@
+.main {
+  width: 100%;
+  padding: 100px 0;
+}
+
+.pdfDiv {
+  margin-top: 20px;
+  display: grid;
+  gap: 20px;
+  row-gap: 40px;
+  grid-template-columns: repeat(3, 1fr);
+  width: 85vw;
+  margin: 50px auto;
+}
+
+.heightDiv {
+  height: 330px;
+  // max-height: 330px;
+}
+
+.project {
+  cursor: pointer;
+
+  img {
+    // max-height: 320px;
+    height: 100%;
+    width: 100%;
+    // object-fit: cover;
+    cursor: pointer;
+    border-radius: 10px;
+  }
+
+  h3 {
+    color: #090909;
+    font-family: "Euclid Circular A";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 38px; /* 133.333% */
+    letter-spacing: 0.48px;
+    margin-top: 8px;
+  }
+}
+
+
+@media only screen and (max-width: 1600px) {
+  .project {
+    h3 {
+      font-size: 18px;
+    }
+  }
+  .heightDiv {
+    height: 258px;
+  }
+}
+
+@media only screen and (max-width: 1366px) {
+  .heightDiv {
+    height: 240px;
+  }
+}
+
+@media only screen and (max-width: 1199px) {
+  .pdfDiv {
+    gap: 15px;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .project {
+    h3 {
+      font-size: 16px;
+    }
+  }
+  .heightDiv {
+    height: 200px;
+  }
+}
+
+@media only screen and (max-width: 1000px) {
+  .heightDiv {
+    height: 180px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .main {
+    width: 100%;
+    padding: 50px 0;
+  }
+
+  .pdfDiv {
+    gap: 22px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .project {
+    h3 {
+      font-size: 15px;
+    }
+  }
+
+  .heightDiv {
+    height: 220px;
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .pdfDiv {
+    gap: 22px;
+    grid-template-columns: repeat(1, 1fr);
+  }
+}

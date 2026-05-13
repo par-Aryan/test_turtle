@@ -1,0 +1,150 @@
+.header {
+  background-color: transparent;
+  color: white;
+  width: 100%;
+  position: fixed;
+  top: 0;
+  z-index: 2;
+}
+
+.container {
+  //   max-width: 1280px;
+  width: 90%;
+  margin: 0 auto;
+  padding: 18px 10px;
+  background-color: transparent;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.logo {
+  //   max-width: 142px;
+  cursor: pointer;
+}
+
+.nav {
+  display: none;
+  gap: 2rem;
+
+  @media (min-width: 768px) {
+    display: flex;
+  }
+}
+
+.navLink {
+  color: #939494;
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  transition: color 0.2s;
+
+  &:hover {
+    color: white;
+  }
+}
+.active {
+  color: #fff;
+}
+
+.contactBtn {
+  display: none;
+  border-radius: 27px;
+  padding: 13px 46px;
+  background: #121212;
+  color: #939494;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  transition: background-color 0.2s;
+  border: 1px solid #9e9e9e;
+  cursor: pointer;
+
+  &:hover {
+    border: 1px solid #fff;
+  }
+
+  @media (min-width: 768px) {
+    display: block;
+  }
+}
+
+.mobileBtn {
+  display: flex;
+  padding: 0.5rem;
+  color: #cbd5e0;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+
+  @media (min-width: 768px) {
+    display: none;
+  }
+}
+
+.mobileMenu {
+  padding: 0.5rem;
+
+  @media (min-width: 768px) {
+    display: none;
+  }
+}
+
+.mobileLink {
+  display: block;
+  padding: 0.75rem 1rem;
+  color: #cbd5e0;
+  text-decoration: none;
+  transition: color 0.2s;
+
+  &:hover {
+    color: white;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .logo {
+    max-width: 142px;
+  }
+  .container {
+    padding: 16px 10px;
+  }
+  .navLink {
+    font-size: 18px;
+  }
+  .contactBtn {
+    font-size: 17px;
+    padding: 12px 35px;
+  }
+  .nav {
+    gap: 22px;
+  }
+}
+
+@media screen and (max-width: 1100px) {
+  .logo {
+    max-width: 132px;
+  }
+  .container {
+    padding: 14px 10px;
+  }
+  .navLink {
+    font-size: 16px;
+  }
+  .contactBtn {
+    font-size: 16px;
+    padding: 10px 40px;
+  }
+  .nav {
+    gap: 15px;
+  }
+}

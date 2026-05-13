@@ -1,0 +1,360 @@
+@use "sass:color";
+// Theme Colors
+$primary-green: #52c0bb;
+$primary-orange: #ef6122;
+$primary-purple: #a898e3;
+$primary-blue: #4355a2;
+$primary-black: #191919;
+$text-gray: #64748b;
+
+.ctaSection {
+  padding: 100px 0;
+  background: linear-gradient(
+    135deg,
+    rgba(82, 192, 187, 0.05) 0%,
+    rgba(67, 85, 162, 0.05) 100%
+  );
+  position: relative;
+  overflow: hidden;
+
+  @media (max-width: 768px) {
+    padding: 50px 0;
+  }
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(
+        circle at 30% 50%,
+        rgba(82, 192, 187, 0.1) 0%,
+        transparent 50%
+      ),
+      radial-gradient(
+        circle at 70% 50%,
+        rgba(67, 85, 162, 0.1) 0%,
+        transparent 50%
+      );
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+
+  @media (max-width: 768px) {
+    padding: 0 16px;
+  }
+}
+
+.ctaCard {
+  background: white;
+  border-radius: 32px;
+  padding: 80px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+  box-shadow: 0 30px 80px rgba(82, 192, 187, 0.15);
+  border: 2px solid rgba(82, 192, 187, 0.2);
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 6px;
+    background: linear-gradient(
+      90deg,
+      $primary-green,
+      $primary-blue,
+      $primary-purple,
+      $primary-orange
+    );
+  }
+
+  @media (max-width: 968px) {
+    grid-template-columns: 1fr;
+    gap: 50px;
+    padding: 60px 40px;
+  }
+
+  @media (max-width: 480px) {
+    padding: 40px 24px;
+    border-radius: 24px;
+  }
+}
+
+.ctaContent {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+
+  @media (max-width: 968px) {
+    text-align: center;
+    align-items: center;
+  }
+}
+
+.badge {
+  display: inline-flex;
+  align-self: flex-start;
+
+  @media (max-width: 968px) {
+    align-self: center;
+  }
+}
+
+.badgeText {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(
+    135deg,
+    rgba(82, 192, 187, 0.15),
+    rgba(67, 85, 162, 0.15)
+  );
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: $primary-blue;
+  border: 1px solid rgba(82, 192, 187, 0.3);
+}
+
+.ctaTitle {
+  font-family: "Heuvel Grotesk DEMO", sans-serif;
+  font-size: 2.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: $primary-black;
+  margin: 0;
+
+  @media (max-width: 968px) {
+    font-size: 2.25rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 1.875rem;
+  }
+}
+
+.highlight {
+  background: linear-gradient(135deg, $primary-green, $primary-blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.ctaDescription {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: $text-gray;
+  margin: 0;
+
+  @media (max-width: 480px) {
+    font-size: 1rem;
+  }
+}
+
+.ctaActions {
+  display: flex;
+  gap: 16px;
+  margin-top: 8px;
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    width: 100%;
+  }
+}
+
+.primaryBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px 36px;
+  background: linear-gradient(135deg, $primary-green, $primary-blue);
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 30px rgba(82, 192, 187, 0.35);
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(82, 192, 187, 0.5);
+    background: linear-gradient(
+      135deg,
+      color.adjust($primary-green, $lightness: -5%),
+      color.adjust($primary-blue, $lightness: -5%)
+    );
+  }
+
+  @media (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+.secondaryBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 18px 36px;
+  background: white;
+  color: $primary-blue;
+  text-decoration: none;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1.0625rem;
+  border: 2px solid $primary-blue;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: $primary-blue;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 12px 40px rgba(67, 85, 162, 0.35);
+  }
+
+  @media (max-width: 640px) {
+    width: 100%;
+  }
+}
+
+.ctaFeatures {
+  display: flex;
+  gap: 24px;
+  margin-top: 8px;
+
+  @media (max-width: 640px) {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  @media (max-width: 968px) {
+    align-items: center;
+  }
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.featureIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, $primary-green, $primary-blue);
+  color: white;
+  border-radius: 50%;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.featureText {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: $text-gray;
+}
+
+.ctaVisual {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  @media (max-width: 968px) {
+    order: -1;
+  }
+}
+
+.visualWrapper {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+}
+
+.ctaImage {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 20px 60px rgba(82, 192, 187, 0.25));
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.floatingElement1,
+.floatingElement2,
+.floatingElement3 {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  background: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  box-shadow: 0 8px 30px rgba(82, 192, 187, 0.2);
+  border: 2px solid rgba(82, 192, 187, 0.3);
+  animation: floatElement 4s ease-in-out infinite;
+
+  @media (max-width: 768px) {
+    width: 50px;
+    height: 50px;
+    font-size: 1.5rem;
+  }
+}
+
+.floatingElement1 {
+  top: 5%;
+  right: -5%;
+  animation-delay: 0s;
+}
+
+.floatingElement2 {
+  bottom: 15%;
+  left: -8%;
+  animation-delay: 1.5s;
+}
+
+.floatingElement3 {
+  top: 40%;
+  right: -12%;
+  animation-delay: 3s;
+}
+
+@keyframes floatElement {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+}

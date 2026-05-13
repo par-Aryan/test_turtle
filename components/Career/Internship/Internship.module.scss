@@ -1,0 +1,514 @@
+.internshipSection {
+  width: 100%;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 85%;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.mainTitle {
+  color: #0a0a0a;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #ef6122;
+  font-family: "Euclid Circular A";
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.description {
+  color: #616161c4;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #fff;
+  padding: 32px;
+  border-radius: 10px;
+  gap: 40px;
+  max-width: 900px;
+  width: 70%;
+  margin: 0 auto;
+  margin-bottom: 60px;
+}
+
+.benefitsColumn {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.benefitItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.checkIcon {
+  width: 28px;
+  height: 28px;
+  background-color: #10b981;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  padding: 6px;
+
+  svg {
+    width: 100%;
+    height: 100%;
+    stroke: #ffffff;
+  }
+}
+
+.benefitText {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4b5563;
+  margin-top: 2px;
+}
+
+.domainsSection {
+  margin-bottom: 60px;
+}
+
+.domainsTitle {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a1a;
+  text-align: center;
+  margin: 0 0 40px 0;
+  letter-spacing: 0.5px;
+}
+
+.domainsGrid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 24px;
+}
+
+.domainCard {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 32px 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    transform: translateY(-4px);
+  }
+}
+
+.domainIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 16px auto;
+}
+
+.iconText {
+  font-size: 28px;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.domainTitle {
+  color: #191919;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.ctaSection {
+  text-align: center;
+}
+
+.ctaText {
+  font-size: 17px;
+  font-weight: 400;
+  color: #6b7280;
+  margin: 0 0 24px 0;
+}
+
+.applyButton {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  padding: 16px 40px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    transform: scale(1.02);
+  }
+}
+
+// Responsive design
+@media screen and (max-width: 1600px) {
+  .container {
+    // padding: 0 50px;
+    width: 88%;
+  }
+
+  .mainTitle {
+    font-size: 38px;
+  }
+  .subtitle {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+  .description {
+    font-size: 16px;
+  }
+  .checkIcon {
+    width: 24px;
+    height: 24px;
+  }
+  .domainsTitle {
+    font-size: 26px;
+  }
+  .domainIcon {
+    width: 60px;
+    height: 60px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+  .domainTitle {
+    font-size: 22px;
+  }
+  .domainsGrid {
+    gap: 20px;
+  }
+  .applyButton {
+    padding: 14px 36px;
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .container {
+    // padding: 0 40px;
+    width: 90%;
+  }
+
+  .mainTitle {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .benefitsGrid {
+    gap: 32px;
+  }
+
+  .benefitText {
+    font-size: 15px;
+  }
+
+  .domainsTitle {
+    font-size: 26px;
+  }
+
+  .domainsGrid {
+    gap: 18px;
+  }
+
+  .domainCard {
+    padding: 28px 18px;
+  }
+
+  .domainIcon {
+    width: 58px;
+    height: 58px;
+  }
+
+  .iconText {
+    font-size: 26px;
+  }
+
+  .domainTitle {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .internshipSection {
+    padding: 60px 0;
+  }
+
+  .container {
+    // padding: 0 30px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .mainTitle {
+    font-size: 32px;
+    letter-spacing: 1px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .benefitsGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 50px;
+  }
+
+  .domainsSection {
+    margin-bottom: 50px;
+  }
+
+  .domainsTitle {
+    font-size: 24px;
+    margin-bottom: 32px;
+  }
+
+  .domainsGrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+
+  .domainCard {
+    padding: 24px 16px;
+  }
+
+  .domainIcon {
+    width: 54px;
+    height: 54px;
+  }
+
+  .iconText {
+    font-size: 24px;
+  }
+
+  .domainTitle {
+    font-size: 15px;
+  }
+
+  .ctaText {
+    font-size: 16px;
+  }
+
+  .applyButton {
+    padding: 14px 36px;
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .internshipSection {
+    padding: 50px 0;
+  }
+
+  // .container {
+  //   padding: 0 24px;
+  // }
+
+  .mainTitle {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .description {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .benefitsColumn {
+    gap: 16px;
+  }
+
+  .benefitItem {
+    gap: 12px;
+  }
+
+  .checkIcon {
+    width: 26px;
+    height: 26px;
+  }
+
+  .benefitText {
+    font-size: 14px;
+  }
+
+  .domainsTitle {
+    font-size: 22px;
+    margin-bottom: 28px;
+  }
+
+  .domainsGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .ctaText {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .applyButton {
+    padding: 12px 32px;
+  }
+  .benefitsGrid {
+    margin-bottom: 50px;
+    width: 100%;
+  }
+  .domainIcon {
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media screen and (max-width: 490px) {
+  .internshipSection {
+    padding: 40px 0;
+  }
+
+  // .container {
+  //   padding: 0 20px;
+  // }
+
+  .header {
+    margin-bottom: 32px;
+  }
+
+  .mainTitle {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+    letter-spacing: 0.5px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin-bottom: 14px;
+  }
+
+  .description {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .benefitsGrid {
+    margin-bottom: 40px;
+    padding: 20px;
+  }
+
+  .benefitsColumn {
+    gap: 14px;
+  }
+
+  .benefitItem {
+    gap: 10px;
+  }
+
+  .checkIcon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .benefitText {
+    font-size: 13px;
+  }
+
+  .domainsSection {
+    margin-bottom: 40px;
+  }
+
+  .domainsTitle {
+    font-size: 20px;
+    margin-bottom: 24px;
+  }
+
+  .domainsGrid {
+    // grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .domainCard {
+    padding: 20px 16px;
+  }
+
+  .domainIcon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .iconText {
+    font-size: 22px;
+  }
+
+  .domainTitle {
+    font-size: 15px;
+  }
+
+  .ctaText {
+    font-size: 14px;
+    margin-bottom: 18px;
+  }
+
+  .applyButton {
+    padding: 10px 28px;
+    font-size: 14px;
+  }
+}

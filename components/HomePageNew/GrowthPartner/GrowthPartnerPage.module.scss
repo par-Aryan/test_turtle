@@ -1,0 +1,297 @@
+// styles/BusinessPartners.module.scss
+.businessPartners {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 2rem 0px;
+  margin-top: 160px;
+
+  .title {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 44px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.96px;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    text-align: center;
+  }
+  .des {
+    color: #616161;
+    text-align: center;
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 28px; /* 127.273% */
+    width: 70%;
+    margin: 0 auto;
+    margin-bottom: 4rem;
+  }
+
+  .partnerGrid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    gap: 1.5rem;
+    justify-content: center;
+  }
+
+  .partnerCard {
+  }
+
+  .imageWrapper {
+    aspect-ratio: 1 / 1;
+
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative; /* Ensure proper positioning for hover effect */
+    transition: transform 0.3s ease; /* Smooth transition for zoom */
+  }
+
+  .partnerImage {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+    overflow: hidden;
+    // filter: grayscale(100%); /* Start with black and white */
+    transition: filter 0.3s ease, transform 0.3s ease; /* Smooth transition for color and zoom */
+    object-position: top center;
+  }
+
+  .imageWrapper:hover .partnerImage {
+    // filter: grayscale(0%); /* Return to original color on hover */
+    transform: scale(1.1); /* Zoom effect (e.g., 10% increase) */
+  }
+
+  .partnerInfo {
+    padding: 1rem 0px;
+    text-align: center;
+  }
+
+  .partnerName {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    text-transform: capitalize;
+  }
+
+  .countryTag {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    color: #666;
+    font-size: 0.9rem;
+  }
+
+  .flagIcon {
+    width: 1.2rem;
+    height: 0.8rem;
+    object-fit: cover;
+    border-radius: 2px;
+  }
+}
+.position {
+  color: #4355a2;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: 0.16px;
+  margin-bottom: 10px;
+}
+.btndiv {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.btn {
+  color: #fff;
+  padding: 14px 34px;
+  font-family: "Euclid Circular A";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: 0.36px;
+  border-radius: 10px;
+  background: #000;
+  cursor: pointer;
+
+  &:hover {
+    transform: scale(1.05);
+    transition: transform 0.2s ease-in-out;
+  }
+}
+
+.mainNavigation {
+  display: flex;
+  align-items: center;
+  padding: 6px 0px;
+  margin-bottom: 30px;
+  ::-webkit-scrollbar {
+    display: none;
+  }
+
+  .corporateTag {
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    margin-right: 15px;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .categoryList {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    // overflow-x: hidden;
+    // white-space: nowrap;
+  }
+
+  .categoryItem {
+    color: #757575;
+    background-color: #fff;
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    padding: 6px 12px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    border: 1px solid #c7c7c7;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    &:hover,
+    &.active {
+      color: #000;
+      border: 1px solid #000000;
+      // font-weight: 600;
+      //   font-weight: bold;
+    }
+  }
+}
+.scrollContainer {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.categorySelect {
+  display: none;
+}
+
+@media only screen and (max-width: 1600px) {
+  .businessPartners {
+    width: 90%;
+    .title {
+      font-size: 36px;
+    }
+    .des {
+      width: 75%;
+    }
+  }
+  .position {
+    font-size: 14px;
+  }
+  .btndiv {
+    margin-top: 20px;
+  }
+  .btn {
+    padding: 12px 30px;
+    font-size: 16px;
+  }
+}
+
+@media only screen and (max-width: 1300px) {
+  .businessPartners {
+    .title {
+      font-size: 30px;
+    }
+    .des {
+      width: 80%;
+      font-size: 16px;
+    }
+
+    .partnerGrid {
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+    }
+  }
+  .btn {
+    padding: 10px 26px;
+    font-size: 14px;
+  }
+  .mainNavigation {
+    .corporateTag {
+      font-size: 12px;
+      padding: 4px 8px;
+      margin-right: 10px;
+    }
+    .categoryItem {
+      font-size: 14px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1100px) {
+  .businessPartners {
+    .title {
+      font-size: 26px;
+    }
+    .partnerGrid {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+  .btn {
+    padding: 8px 22px;
+    font-size: 14px;
+  }
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .businessPartners {
+    margin-top: 80px;
+    .partnerGrid {
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+    }
+
+    .title {
+      font-size: 1.5rem;
+    }
+    .des {
+      font-size: 14px;
+      line-height: 22px;
+      width: 90%;
+      margin-bottom: 2rem;
+    }
+    .partnerName {
+      font-size: 14px;
+    }
+  }
+  .btn {
+    padding: 6px 18px;
+    font-size: 14px;
+  }
+  .mainNavigation {
+    .corporateTag {
+      font-size: 12px;
+      padding: 4px 8px;
+      margin-right: 10px;
+    }
+    .categoryItem {
+      font-size: 12px;
+      border-radius: 4px;
+    }
+  }
+}

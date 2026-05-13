@@ -1,0 +1,1154 @@
+.priceMainDiv {
+  width: 100%;
+  height: auto;
+  background: #f4f4f4;
+}
+
+.priceContainer {
+  // max-width: 1500px;
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.priceSubDiv {
+  width: 100%;
+  height: auto;
+  padding: 147px 0 120px 0;
+}
+
+.priceHead {
+  width: 100%;
+  text-align: center;
+  padding: 0px 0px 40px 0px;
+
+  h1 {
+    color: #000;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  p {
+    color: #616161;
+    text-align: center;
+    font-family: "Euclid Circular A";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 31px; /* 140.909% */
+  }
+}
+
+.priceToggleDiv {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  justify-content: center;
+}
+
+.pricetextDiv {
+  p {
+    color: #757575;
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.36px;
+  }
+  transition: color 0.2s ease;
+}
+
+.activeText {
+  color: #000 !important;
+  font-weight: 500 !important;
+}
+
+.toggleButton {
+  position: relative;
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  padding: 0;
+  background: #ffffff;
+}
+
+.toggleKnob {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  background-color: #000;
+  border-radius: 50%;
+  transition: transform 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.cardSectionDiv {
+  margin-top: 30px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.priceCardDiv {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: repeat(1, 1fr);
+  width: 65%;
+  align-self: stretch;
+}
+
+.priceCard {
+  background: #fff;
+  box-shadow: 0px 4px 32px 0px rgba(0, 0, 0, 0.04);
+  padding: 24px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 40px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+  border-radius: 10px;
+}
+
+// .selectedCard {
+//   border: 1px solid #000;
+// }
+
+.priceCard:hover,
+.selectedCard:hover {
+  border: 1px solid #000;
+}
+
+.priceCard:hover .getStartBtnDiv button {
+  background: #212121;
+  color: #ffffff;
+}
+
+.getStartedDiv {
+  width: 30%;
+}
+
+.planDiv {
+  padding: 7px 10px;
+  border: 1px solid #bdbdbd;
+  background: #fff;
+  width: fit-content;
+  border-radius: 10px;
+
+  h3 {
+    color: #616161;
+    font-family: "Euclid Circular A";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+}
+
+.planAmount {
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+
+  h3 {
+    color: #212121;
+    font-family: "Euclid Circular A";
+    font-size: 56px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+  }
+
+  span {
+    color: #757575;
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+  }
+}
+
+.getStartBtnDiv {
+  margin-top: 20px;
+  transition: all 0.3s ease;
+
+  button {
+    width: 100%;
+    padding: 16px 52px;
+    background: #fbfbfb;
+    border: 1px solid #9e9e9e;
+    outline: none;
+    color: #212121;
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    cursor: pointer;
+    border-radius: 10px;
+  }
+}
+
+.selectedBtn {
+  background: #212121 !important;
+  color: #ffffff !important;
+}
+
+.servicesDiv {
+  width: 70%;
+  display: flex;
+  gap: 18px;
+  align-items: center;
+  height: 100%;
+}
+
+.servicesDtlDiv {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  height: 100%;
+  padding: 20px 0;
+}
+
+.indServices {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+
+  p {
+    color: #212121;
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+  }
+}
+
+.bookCallDiv {
+  width: 35%;
+  background: #fff;
+  box-shadow: 0px 4px 32px 0px rgba(0, 0, 0, 0.04);
+  padding: 50px 40px;
+  border-radius: 10px;
+
+  // align-self: stretch;
+}
+
+.bookCallTop,
+.bookCallBottom {
+  padding: 44px 0;
+  border-bottom: 1px solid #eee;
+
+  h3 {
+    margin-top: 20px;
+    color: #000;
+    font-family: "Euclid Circular A";
+    font-size: 38px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.76px;
+  }
+
+  p {
+    margin-top: 9px;
+    color: #000;
+    font-family: "Euclid Circular A";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 31px; /* 155% */
+    letter-spacing: -0.4px;
+    max-width: 370px;
+  }
+}
+
+.bookCallImg {
+  width: fit-content;
+  img {
+    height: 100%;
+    display: block;
+
+    border-radius: 10px;
+  }
+}
+
+.scheduleBtn {
+  background: #000;
+  padding: 20px 52px;
+  margin-top: 30px;
+  border-radius: 10px;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  span {
+    color: #fff;
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+  }
+}
+
+.scheduleLogo {
+  max-width: 24px;
+
+  img {
+    width: 100%;
+    display: block;
+    height: 100%;
+  }
+}
+
+.bookCallBottom {
+  border: none;
+}
+
+.SocialsDiv {
+  margin-top: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+}
+
+.socialBtn {
+  background: #000;
+  padding: 10px;
+  border-radius: 10px;
+  outline: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 50%;
+}
+
+.Socialsinfo {
+  p {
+    color: #e0e0e0;
+    font-family: "Euclid Circular A";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-top: 6px;
+    text-align: left;
+  }
+}
+
+.socialLogo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+
+  span {
+    color: #fff;
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+  }
+}
+
+.clientSectionDiv {
+  width: 100%;
+  margin-top: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.clientHeadingDiv {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  align-self: stretch;
+}
+
+.headingLeftDiv {
+  width: 35%;
+
+  span {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 55px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 66px;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+  }
+}
+
+.headingRightDiv {
+  width: 40%;
+
+  p {
+    color: rgba(0, 0, 0, 0.8);
+    font-family: "Euclid Circular A";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 30px;
+  }
+}
+
+.clientVideoDiv {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  padding: 20px 0;
+  white-space: nowrap;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.clientReviewCard {
+  flex: 0 0 calc(25% - 15px);
+  max-width: calc(25% - 15px);
+  transition: transform 0.3s ease;
+  position: relative;
+
+  &:hover {
+    transform: scale(1.02);
+  }
+}
+
+.videoContainer {
+  width: 100%;
+  max-height: 530px;
+  aspect-ratio: 9/16;
+  overflow: hidden;
+  border-radius: 10px;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.8) 100%
+  );
+}
+
+.videoContainer video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.clientInfoDiv {
+  width: 100%;
+  position: absolute;
+  bottom: 25px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  align-self: stretch;
+}
+
+.clientRating {
+  width: 100%;
+  display: flex;
+  gap: 5px;
+}
+
+.clientName {
+  span {
+    color: #fff;
+    font-family: "Euclid Circular A";
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 17px;
+  }
+}
+
+.clientDesignation {
+  span {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 23px;
+  }
+}
+
+.questionSectionDiv {
+  margin-top: 100px;
+}
+
+.questionSectionHeading {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+
+  span {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 55px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 66px;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+  }
+}
+
+@media only screen and (max-width: 1600px) {
+  .priceSubDiv {
+    padding: 160px 0 120px 0;
+  }
+
+  .priceContainer {
+    // max-width: 1320px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 0 10px;
+  }
+
+  .priceHead {
+    h1 {
+      font-size: 42px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .priceToggleDiv {
+    gap: 22px;
+  }
+
+  .pricetextDiv {
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .toggleButton {
+    width: 44px;
+    height: 24px;
+  }
+
+  .toggleKnob {
+    top: 2px;
+    left: 2px;
+    width: 20px;
+    height: 20px;
+  }
+
+  .cardSectionDiv {
+    gap: 20px;
+  }
+
+  .priceCardDiv {
+    gap: 24px;
+    width: 60%;
+  }
+
+  .priceCard {
+    padding: 24px 20px;
+    gap: 25px;
+  }
+
+  .getStartedDiv {
+    width: 26%;
+  }
+
+  .planAmount {
+    h3 {
+      font-size: 46px;
+    }
+
+    span {
+      font-size: 16px;
+    }
+  }
+
+  .getStartBtnDiv {
+    button {
+      padding: 15px 30px;
+      font-size: 18px;
+    }
+  }
+
+  .servicesDiv {
+    width: 74%;
+    gap: 10px;
+  }
+
+  .servicesDtlDiv {
+    gap: 18px;
+  }
+
+  .indServices {
+    gap: 17px;
+
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .bookCallDiv {
+    width: 40%;
+    background: #fff;
+    // padding: 38px 40px;
+  }
+
+  .bookCallTop,
+  .bookCallBottom {
+    padding: 44px 0;
+
+    h3 {
+      margin-top: 20px;
+      font-size: 32px;
+    }
+
+    p {
+      font-size: 18px;
+      max-width: 320px;
+    }
+  }
+
+  .scheduleBtn {
+    padding: 18px 40px;
+    margin-top: 30px;
+    gap: 10px;
+
+    span {
+      font-size: 18px;
+    }
+  }
+
+  .scheduleLogo {
+    max-width: 24px;
+  }
+
+  .SocialsDiv {
+    margin-top: 30px;
+    gap: 14px;
+  }
+
+  .socialBtn {
+    width: 50%;
+  }
+
+  .socialLogo {
+    gap: 10px;
+
+    span {
+      font-size: 16px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1330px) {
+  .priceContainer {
+    max-width: 1150px;
+  }
+
+  .priceHead {
+    h1 {
+      font-size: 38px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .priceToggleDiv {
+    gap: 20px;
+  }
+
+  .pricetextDiv {
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .cardSectionDiv {
+    gap: 20px;
+  }
+
+  .priceCardDiv {
+    width: 65%;
+  }
+
+  .priceCard {
+    padding: 24px 20px;
+    gap: 25px;
+  }
+
+  .getStartedDiv {
+    width: 25%;
+  }
+
+  .planAmount {
+    h3 {
+      font-size: 40px;
+    }
+
+    span {
+      font-size: 15px;
+    }
+  }
+
+  .getStartBtnDiv {
+    button {
+      padding: 14px 30px;
+      font-size: 16px;
+    }
+  }
+
+  .servicesDiv {
+    width: 75%;
+    gap: 10px;
+  }
+
+  .servicesDtlDiv {
+    gap: 18px;
+  }
+
+  .indServices {
+    gap: 12px;
+
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .bookCallDiv {
+    width: 35%;
+    padding: 38px 30px;
+  }
+
+  .bookCallTop,
+  .bookCallBottom {
+    padding: 44px 0;
+
+    h3 {
+      margin-top: 20px;
+      font-size: 28px;
+    }
+
+    p {
+      font-size: 16px;
+      max-width: 280px;
+    }
+  }
+
+  .scheduleBtn {
+    padding: 16px 30px;
+    margin-top: 30px;
+    gap: 10px;
+
+    span {
+      font-size: 16px;
+    }
+  }
+
+  .scheduleLogo {
+    max-width: 22px;
+  }
+
+  .SocialsDiv {
+    gap: 20px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .socialBtn {
+    width: 100%;
+  }
+
+  .socialLogo {
+    gap: 10px;
+
+    span {
+      font-size: 16px;
+    }
+  }
+
+  .questionSectionDiv {
+    margin-top: 140px;
+  }
+
+  .questionSectionHeading {
+    span {
+      font-size: 48px;
+      line-height: 58px;
+      letter-spacing: 1px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1199px) {
+  .priceContainer {
+    max-width: 1100px;
+  }
+
+  .priceHead {
+    h1 {
+      font-size: 34px;
+    }
+
+    p {
+      font-size: 15px;
+    }
+  }
+
+  .priceToggleDiv {
+    gap: 20px;
+  }
+
+  .pricetextDiv {
+    p {
+      font-size: 15px;
+    }
+  }
+
+  .cardSectionDiv {
+    gap: 20px;
+  }
+
+  .priceCardDiv {
+    width: 70%;
+  }
+
+  .priceCard {
+    padding: 24px 15px;
+    gap: 20px;
+  }
+
+  .getStartedDiv {
+    width: 25%;
+  }
+
+  .planAmount {
+    h3 {
+      font-size: 32px;
+    }
+
+    span {
+      font-size: 15px;
+    }
+  }
+
+  .getStartBtnDiv {
+    button {
+      padding: 14px 30px;
+      font-size: 15px;
+    }
+  }
+
+  .servicesDiv {
+    width: 75%;
+    gap: 10px;
+  }
+
+  .servicesDtlDiv {
+    gap: 15px;
+  }
+
+  .indServices {
+    gap: 10px;
+
+    p {
+      font-size: 15px;
+    }
+  }
+
+  .bookCallDiv {
+    width: 30%;
+    padding: 38px 20px;
+  }
+
+  .bookCallTop,
+  .bookCallBottom {
+    padding: 44px 0;
+
+    h3 {
+      margin-top: 20px;
+      font-size: 24px;
+    }
+
+    p {
+      font-size: 15px;
+      max-width: 250px;
+    }
+  }
+
+  .scheduleBtn {
+    padding: 14px 20px;
+    margin-top: 30px;
+    gap: 8px;
+
+    span {
+      font-size: 15px;
+    }
+  }
+
+  .scheduleLogo {
+    max-width: 20px;
+  }
+
+  .socialLogo {
+    gap: 8px;
+
+    span {
+      font-size: 15px;
+    }
+  }
+
+  .questionSectionDiv {
+    margin-top: 120px;
+  }
+
+  .questionSectionHeading {
+    span {
+      font-size: 36px;
+      line-height: 48px;
+      letter-spacing: 1px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .priceContainer {
+    max-width: 100% !important;
+  }
+
+  .priceHead {
+    h1 {
+      font-size: 30px;
+    }
+  }
+
+  .priceToggleDiv {
+    gap: 20px;
+  }
+
+  .cardSectionDiv {
+    gap: 20px;
+    flex-direction: column;
+  }
+
+  .priceCardDiv {
+    width: 100%;
+  }
+
+  .priceCard {
+    padding: 24px 30px;
+    gap: 30px;
+  }
+
+  .getStartedDiv {
+    width: 30%;
+  }
+
+  .planAmount {
+    h3 {
+      font-size: 28px;
+    }
+  }
+
+  .servicesDiv {
+    width: 80%;
+    gap: 15px;
+  }
+
+  .servicesDtlDiv {
+    gap: 15px;
+  }
+
+  .indServices {
+    gap: 10px;
+  }
+
+  .bookCallDiv {
+    padding: 38px 30px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .bookCallTop,
+  .bookCallBottom {
+    padding: 44px 0;
+    width: 50%;
+    border-right: 1px solid #eee;
+    border-bottom: none;
+
+    h3 {
+      margin-top: 20px;
+      font-size: 24px;
+    }
+
+    p {
+      font-size: 15px;
+      max-width: 375px;
+    }
+  }
+
+  .bookCallBottom {
+    // width: 40%;
+    border-right: none;
+  }
+
+  .scheduleBtn {
+    padding: 14px 20px;
+    margin-top: 30px;
+    gap: 8px;
+  }
+
+  .socialBtn {
+    width: 80%;
+  }
+
+  .questionSectionDiv {
+    margin-top: 100px;
+  }
+
+  .questionSectionHeading {
+    span {
+      font-size: 30px;
+      line-height: 42px;
+      letter-spacing: 0.8px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .priceSubDiv {
+    padding: 100px 0;
+  }
+
+  .priceCard {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .getStartedDiv {
+    width: 100%;
+  }
+
+  .servicesDiv {
+    width: 100%;
+    align-items: center;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .servicesDtlDiv {
+    height: auto;
+    padding: 0;
+    width: 100%;
+  }
+
+  .bookCallDiv {
+    flex-direction: column;
+    padding: 20px 30px;
+    align-items: flex-start;
+    gap: 30px;
+  }
+
+  .bookCallTop,
+  .bookCallBottom {
+    width: 100%;
+    border: none;
+    padding: 0;
+
+    h3 {
+      font-size: 22px;
+    }
+
+    p {
+      max-width: 100%;
+    }
+  }
+
+  .socialBtn {
+    width: 100%;
+  }
+
+  .priceHead {
+    h1 {
+      font-size: 26px;
+    }
+  }
+
+  .questionSectionDiv {
+    margin-top: 80px;
+  }
+
+  .questionSectionHeading {
+    span {
+      font-size: 24px;
+      line-height: 34px;
+    }
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .priceHead {
+    h1 {
+      font-size: 20px;
+    }
+  }
+
+  .bookCallTop,
+  .bookCallBottom {
+    width: 100%;
+    border: none;
+    padding: 0;
+
+    h3 {
+      font-size: 20px;
+    }
+  }
+
+  .questionSectionDiv {
+    margin-top: 50px;
+  }
+
+  .questionSectionHeading {
+    span {
+      font-size: 20px;
+      line-height: 28px;
+    }
+  }
+}

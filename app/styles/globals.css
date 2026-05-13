@@ -1,0 +1,425 @@
+@font-face {
+  font-family: "Euclid Circular A";
+  src: url("/font/Euclid Circular A Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Heuvel Grotesk DEMO";
+  src: url("/font/HeuvelGroteskDEMO-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+  font-family: "Euclid Circular A";
+  color: black;
+  scroll-behavior: smooth;
+  background: #fbfbfb;
+  /* overflow: hidden; */
+  scroll-behavior: smooth;
+}
+
+:root {
+  --mainColor: #e67e22;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+li {
+  list-style: none;
+}
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+img {
+  user-select: none !important;
+  -webkit-user-drag: none !important;
+  -moz-user-drag: none !important;
+  -o-user-drag: none !important;
+  -ms-user-drag: none !important;
+  -webkit-touch-callout: none !important;
+  -webkit-user-select: none !important;
+  -khtml-user-select: none !important;
+  -moz-user-select: none !important;
+  -ms-user-select: none !important;
+  -o-user-select: none !important;
+}
+/* @media (prefers-color-scheme: dark) {
+    html {
+      color-scheme: dark;
+    }
+    body {
+      color: white;
+      background: black;
+    }
+  } */
+/* .slick-prev,
+  .slick-next {
+    width: 50px;
+    height: 50px;
+    z-index: 1;
+  
+    &:before {
+      font-size: 40px;
+      color: #1c4728;
+    }
+  } */
+
+/* .slick-prev:hover:before,
+  .slick-next:hover:before {
+    color: darken(#1c4728, 10%);
+  } */
+
+/* ::-webkit-scrollbar {
+    display: none;
+  } */
+
+::-webkit-scrollbar {
+  display: block;
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background-color: #d3d3d3;
+  border-radius: 13px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgb(44, 44, 44);
+  border-radius: 13px;
+}
+
+.slick-dots {
+  bottom: 70px !important;
+  right: 80px !important;
+  width: fit-content !important;
+}
+
+.slick-dots li button:before {
+  font-size: 12px !important;
+}
+
+.slick-dots {
+  padding: 5px 10px;
+  z-index: 5 !important;
+}
+
+.testiMonial {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto 100px auto;
+}
+
+.pagination {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  cursor: pointer;
+}
+
+.pagination a {
+  padding: 8px 10px;
+  border-radius: 5px;
+  border: 1px solid rgb(133, 131, 131);
+  color: black;
+  margin: 0 3px;
+}
+
+.pagination__link {
+  font-weight: bold;
+}
+.pagination__next {
+  display: none;
+}
+
+.pagination__link--active a {
+  color: white;
+  background: black;
+}
+
+.pagination__link--disabled a {
+  /* // color: rgb(198, 197, 202);
+    // border: 1px solid rgb(198, 197, 202); */
+  display: none;
+}
+
+@media only screen and (max-width: 1000px) {
+  .slick-dots {
+    bottom: 21px !important;
+    right: 25px !important;
+  }
+  .slick-dots li {
+    margin: 0px !important;
+  }
+}
+
+.react-pdf__Page__textContent {
+  display: none;
+}
+/* .react-pdf__Page__canvas {
+    height: auto !important;
+    padding: 0 10px;
+    /* max-width: 550px !important;
+  } */
+.react-pdf__Page__canvas {
+  margin: auto auto !important;
+  display: inline-block;
+  width: 1200px !important;
+  height: auto !important;
+  padding-bottom: 20px;
+}
+.loading {
+  display: none;
+}
+.react-pdf__Page__annotations {
+  display: none;
+}
+.react-pdf__Document {
+  margin: 0 auto;
+  width: 100%;
+}
+@media (max-width: 1220px) and (min-width: 960px) {
+  .react-pdf__Page__canvas {
+    max-width: 950px !important;
+    margin: auto auto !important;
+    padding: 0 10px;
+    height: auto !important;
+  }
+}
+@media (max-width: 960px) and (min-width: 660px) {
+  .react-pdf__Page__canvas {
+    max-width: 650px !important;
+    margin: auto auto !important;
+    padding: 0 10px;
+    height: auto !important;
+  }
+}
+@media (max-width: 660px) and (min-width: 425px) {
+  .react-pdf__Page__canvas {
+    max-width: 420px !important;
+    margin: auto auto !important;
+    padding: 0 10px;
+    height: auto !important;
+  }
+}
+@media (max-width: 425px) {
+  .react-pdf__Page__canvas {
+    max-width: 380px !important;
+    margin: auto auto !important;
+    padding: 0 10px;
+    height: auto !important;
+  }
+}
+
+.ctaBtn {
+  position: absolute;
+  bottom: 50px;
+  right: 20px;
+  z-index: 10;
+  position: fixed;
+  display: none;
+
+  button {
+    border-radius: 10px;
+    background: #191919;
+    padding: 17px 30px;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+}
+
+.CookieConsent {
+  width: 400px !important;
+  left: 10px !important;
+  bottom: 10px !important;
+  border-radius: 10px;
+  border: 1px solid white;
+}
+.workSec {
+  /* margin-top: 160px; */
+  padding-top: 160px;
+  /* background: #000000; */
+}
+@media only screen and (max-width: 768px) {
+  .slick-dots li button:before {
+    font-size: 8px !important;
+  }
+  .workSec {
+    /* margin-top: 80px; */
+    padding-top: 80px;
+  }
+  .CookieConsent {
+    width: 100% !important;
+    left: 0px !important;
+    bottom: 0px !important;
+    border: none;
+    border-radius: 0px;
+  }
+}
+
+input:-webkit-autofill,
+textarea:-webkit-autofill,
+input:-webkit-autofill:focus {
+  background-color: transparent !important;
+  transition: background-color 0s 600000s, color 0s 600000s !important;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+/* service slider */
+
+.slick-slider {
+  .slick-track {
+    display: flex;
+    align-items: center;
+  }
+
+  .slick-arrow {
+    &.slick-prev,
+    &.slick-next {
+      width: 50px;
+      height: 50px;
+      padding: 18px;
+      border-radius: 50%;
+      z-index: 10;
+
+      &:before {
+        color: #000;
+        display: none;
+        font-size: 18px !important;
+      }
+    }
+
+    &.slick-prev {
+      left: -19px !important;
+      background-image: url("/service/left.png");
+      background-size: 100px;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    &.slick-next {
+      right: -19px !important;
+      background-image: url("/service/right.png");
+      background-size: 100px;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+  }
+}
+
+.skiptranslate {
+  iframe {
+    display: none;
+  }
+}
+
+#google_language_change iframe {
+  display: none !important;
+}
+
+#google_language_change span {
+  display: none !important;
+}
+
+.goog-logo-link {
+  display: none !important;
+}
+
+.skiptranslate select {
+  height: 30px;
+  color: inherit;
+  font-size: inherit;
+  font-family: inherit;
+}
+
+.goog-te-gadget {
+  font-size: 0 !important;
+}
+
+.goog-te-gadget > span {
+  display: none !important;
+}
+
+.goog-te-gadget .goog-te-combo {
+  font-size: 14px !important;
+  display: inline-block !important;
+}
+
+.markdown-body {
+  font-family: "Euclid Circular A";
+  background-color: transparent !important;
+  color: #000 !important;
+  font-size: 14px;
+}
+
+.markdown-body blockquote {
+  --fgColor-muted: #000;
+  --borderColor-default: #000;
+}
+
+@media (prefers-color-scheme: light) {
+  .markdown-body,
+  [data-theme="light"] {
+    color: #000 !important;
+    background: none !important;
+    background-color: transparent !important;
+  }
+}
+
+@media (prefers-color-scheme: light) {
+  .markdown-body,
+  [data-theme="light"] {
+    --fgColor-muted: #000 !important;
+  }
+}
+
+.markdown-body .highlight pre,
+.markdown-body pre {
+  padding: 0px !important;
+  background-color: transparent !important;
+}
+
+.rfm-initial-child-container {
+  align-items: unset !important;
+}
+.rfm-marquee {
+  align-items: unset !important;
+}
+
+/* svg.squiggle {
+  position: absolute;
+  top: 700px;
+  left: 0;
+  width: 100vw;
+  height: 200vw;
+  z-index: 1;
+}
+
+svg.squiggle path {
+  stroke-width: 0.5rem;
+} */
+
+.hide-curved-scroll .curved-scrollbar {
+  display: none !important;
+}

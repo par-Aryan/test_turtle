@@ -1,0 +1,256 @@
+/* taggedmessage.module.scss */
+
+.taggedMessageContainer {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  background-color: rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  max-width: 100%;
+  position: relative;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.08);
+    transform: translateX(2px);
+  }
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.taggedMessageBorder {
+  width: 3px;
+  background: linear-gradient(180deg, #0084ff 0%, #0066cc 100%);
+  border-radius: 2px;
+  flex-shrink: 0;
+  animation: borderPulse 2s ease-in-out infinite;
+}
+
+@keyframes borderPulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.taggedMessageContent {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.taggedMessageHeader {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.taggedUser {
+  font-size: 13px;
+  font-weight: 600;
+  color: #0084ff;
+  letter-spacing: 0.3px;
+}
+
+.taggedMessageBody {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.taggedText {
+  margin: 0;
+  font-size: 13px;
+  color: rgb(0, 0, 0);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+  line-height: 1.4;
+}
+
+.taggedMedia {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: rgb(0, 0, 0);
+  margin: 0;
+}
+
+.mediaIcon {
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+}
+
+.mediaType {
+  text-transform: capitalize;
+  opacity: 0.8;
+  font-weight: 500;
+}
+
+/* Reply arrow indicator */
+.replyArrow {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  color: rgb(0, 0, 0);
+  font-size: 12px;
+}
+
+.taggedMessageContainer:hover .replyArrow {
+  opacity: 1;
+}
+
+/* Loading state */
+.taggedMessageLoading {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 8px;
+  padding: 8px 12px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+
+  .shimmer {
+    animation: shimmer 1.5s infinite;
+    background: linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.05) 0%,
+      rgba(255, 255, 255, 0.1) 50%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+    background-size: 200% 100%;
+  }
+
+  .shimmerBorder {
+    width: 3px;
+    height: 40px;
+    border-radius: 2px;
+    @extend .shimmer;
+  }
+
+  .shimmerContent {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    .shimmerHeader {
+      width: 60px;
+      height: 14px;
+      border-radius: 4px;
+      @extend .shimmer;
+    }
+
+    .shimmerText {
+      width: 200px;
+      height: 16px;
+      border-radius: 4px;
+      @extend .shimmer;
+    }
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Different styles for user vs admin tagged messages */
+.userTagged {
+  .taggedMessageBorder {
+    background: linear-gradient(180deg, #0084ff 0%, #0066cc 100%);
+  }
+
+  .taggedUser {
+    color: #0084ff;
+  }
+}
+
+.adminTagged {
+  .taggedMessageBorder {
+    background: linear-gradient(180deg, #00c851 0%, #00a040 100%);
+  }
+
+  .taggedUser {
+    color: #00c851;
+  }
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .taggedMessageContainer {
+    padding: 6px 10px;
+    margin-bottom: 6px;
+  }
+
+  .taggedUser {
+    font-size: 12px;
+  }
+
+  .taggedText,
+  .taggedMedia {
+    font-size: 12px;
+  }
+
+  .mediaIcon {
+    font-size: 14px;
+  }
+
+  .replyArrow {
+    display: none;
+  }
+}
+
+/* Light theme */
+.light {
+  .taggedMessageContainer {
+    background-color: rgba(0, 0, 0, 0.03);
+
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.05);
+    }
+  }
+
+  .taggedUser {
+    color: #0066cc;
+  }
+
+  .taggedText,
+  .taggedMedia {
+    color: rgba(0, 0, 0, 0.7);
+  }
+
+  .taggedMessageBorder {
+    background: linear-gradient(180deg, #0066cc 0%, #0052a3 100%);
+  }
+
+  .adminTagged .taggedMessageBorder {
+    background: linear-gradient(180deg, #00a040 0%, #008030 100%);
+  }
+
+  .adminTagged .taggedUser {
+    color: #00a040;
+  }
+
+  .replyArrow {
+    color: rgba(0, 0, 0, 0.5);
+  }
+}

@@ -1,0 +1,103 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  margin-top: 150px !important;
+}
+.title {
+  color: #676666;
+  font-size: 66px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 88px; /* 133.333% */
+
+  span {
+    color: #000000;
+  }
+}
+
+.des {
+  color: #676666;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 32px; /* 177.778% */
+  margin-bottom: 10px;
+
+  span {
+    color: black;
+  }
+}
+
+.subCon {
+  margin: 40px 0;
+}
+.subtitle {
+  color: #1c4728;
+  font-size: 28px;
+  font-style: normal;
+  font-weight: 274;
+  line-height: normal;
+  margin-bottom: 10px;
+}
+.list {
+  padding-left: 18px;
+  li {
+    list-style: disc;
+
+    span {
+      color: black;
+    }
+  }
+}
+
+.desContact {
+  color: #0b0b0b;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 32px; /* 177.778% */
+  margin-bottom: 10px;
+}
+
+@media screen and (max-width: 1599px) {
+  .container {
+    width: 80%;
+    margin: 0 auto;
+  }
+  .title {
+    font-size: 56px;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .container {
+    width: 85%;
+    max-width: 1600px;
+    margin: 0 auto;
+  }
+  .title {
+    font-size: 48px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 90%;
+    margin: 0 auto;
+    margin-top: 80px !important;
+  }
+  .title {
+    font-size: 30px;
+    line-height: 40px;
+    margin-top: 50px;
+  }
+  .des {
+    font-size: 16px;
+  }
+  .desContact {
+    font-size: 16px;
+  }
+  .subtitle {
+    font-size: 25px;
+  }
+}

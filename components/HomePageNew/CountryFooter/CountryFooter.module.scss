@@ -1,0 +1,413 @@
+// components/CountrySelector/CountrySelector.module.scss
+
+.container {
+  background-color: black;
+}
+
+.header {
+  margin-bottom: 4rem;
+}
+.subCon {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0px auto;
+  padding: 50px 0;
+}
+.logo {
+  max-width: 230px;
+  margin-bottom: 40px;
+  img {
+    width: 100%;
+    height: auto;
+  }
+}
+
+.countriesGrid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 2rem;
+
+  //   @media (min-width: 768px) {
+  //     grid-template-columns: repeat(3, 1fr);
+  //   }
+
+  //   @media (min-width: 1200px) {
+  //     grid-template-columns: repeat(3, 1fr);
+  //     gap: 2.5rem;
+  //   }
+}
+
+.countryCard {
+  background: transparent;
+  border-radius: 16px;
+  height: 280px;
+  perspective: 1000px;
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  &:hover {
+    transform: translateY(-8px);
+
+    .cardInner {
+      transform: rotateY(180deg);
+    }
+  }
+
+  &:active {
+    transform: translateY(-4px);
+  }
+}
+
+.cardInner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  text-align: center;
+  transition: transform 0.6s;
+  transform-style: preserve-3d;
+}
+
+.cardFront,
+.cardBack {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 2rem;
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 255, 255, 0.1) 0%,
+      rgba(255, 255, 255, 0.02) 100%
+    );
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+}
+
+.cardBack {
+  transform: rotateY(180deg);
+  border-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(255, 255, 255, 0.1);
+
+  &::before {
+    opacity: 1;
+  }
+}
+
+.addressContent {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: space-between;
+}
+
+.addressInfo {
+  margin-top: 1rem;
+}
+
+.addressLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.9);
+  text-align: center;
+  margin: 0;
+  margin-bottom: 8px;
+  letter-spacing: 0.02em;
+}
+
+.addressText {
+  font-size: 13px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+  margin: 0;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+}
+
+.skyline {
+  height: 120px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.skylinePlaceholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.countryName {
+  font-size: 16px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.8);
+  text-align: center;
+  margin: 0;
+  letter-spacing: 0.02em;
+  transition: color 0.3s ease;
+}
+
+.countryName1 {
+  font-size: 14px;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.5);
+  text-align: center;
+  margin: 0;
+  margin-top: 10px;
+  letter-spacing: 0.02em;
+  transition: color 0.3s ease;
+}
+
+.subcon1 {
+  width: 85%;
+  margin: 0 auto;
+  margin-top: 50px;
+}
+.title {
+  color: #fafafa;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 44px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.mainNavigation {
+  display: flex;
+
+  align-items: center;
+  padding: 6px 0px;
+  // margin-bottom: 30px;
+  ::-webkit-scrollbar {
+    display: none;
+  }
+
+  .corporateTag {
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    margin-right: 15px;
+    font-size: 14px;
+    font-weight: bold;
+  }
+
+  .categoryList {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    // overflow-x: hidden;
+    // white-space: nowrap;
+  }
+
+  .categoryItem {
+    color: rgba(255, 255, 255, 0.8);
+    background-color: #000;
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.2s ease-in-out;
+    padding: 6px 12px;
+    flex-shrink: 0;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    &:hover,
+    &.active {
+      color: #ffffff;
+      border: 1px solid #ffffff;
+      // font-weight: 600;
+      //   font-weight: bold;
+    }
+  }
+}
+.scrollContainer {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+.flagIcon {
+  width: 1.2rem;
+  height: 0.8rem;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+@media only screen and (max-width: 1599px) {
+  .subCon {
+    width: 90%;
+  }
+  .countriesGrid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.5rem;
+  }
+  .mainNavigation {
+    .categoryList {
+      justify-content: start;
+    }
+  }
+  .title {
+    font-size: 40px;
+  }
+}
+
+@media only screen and (max-width: 1300px) {
+  .countriesGrid {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 1.2rem;
+  }
+  .logo {
+    max-width: 180px;
+  }
+  .mainNavigation {
+    .corporateTag {
+      font-size: 12px;
+      padding: 4px 8px;
+      margin-right: 10px;
+    }
+    .categoryItem {
+      font-size: 14px;
+    }
+  }
+  .title {
+    font-size: 36px;
+  }
+}
+
+@media only screen and (max-width: 1200px) {
+  .countriesGrid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+  }
+}
+
+// Responsive adjustments
+@media only screen and (max-width: 767px) {
+  .container {
+    padding: 1rem;
+  }
+
+  .header {
+    margin-bottom: 2rem;
+  }
+
+  .logo {
+    max-width: 130px;
+  }
+
+  .countriesGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .countryCard {
+    height: 240px;
+  }
+
+  .cardFront,
+  .cardBack {
+    padding: 1.5rem;
+  }
+
+  .skylineIcon {
+    width: 140px;
+    height: 60px;
+  }
+
+  .countryName {
+    font-size: 14px;
+  }
+
+  .addressLabel {
+    font-size: 12px;
+  }
+
+  .addressText {
+    font-size: 11px;
+  }
+
+  .mainNavigation {
+    .corporateTag {
+      font-size: 12px;
+      padding: 4px 8px;
+      margin-right: 10px;
+    }
+    .categoryItem {
+      font-size: 12px;
+      border-radius: 4px;
+    }
+  }
+  .title {
+    font-size: 28px;
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  .logo {
+    font-size: 1.5rem;
+  }
+
+  .countryCard {
+    height: 220px;
+  }
+
+  .cardFront,
+  .cardBack {
+    padding: 1.25rem;
+  }
+
+  .skyline {
+    height: 100px;
+    margin-bottom: 1rem;
+  }
+
+  .skylineIcon {
+    width: 120px;
+    height: 50px;
+  }
+
+  .addressLabel {
+    font-size: 11px;
+  }
+
+  .addressText {
+    font-size: 10px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+}

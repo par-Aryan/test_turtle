@@ -1,0 +1,210 @@
+// components/Wishlist.module.scss
+
+.container {
+  max-width: 1200px;
+  width: 90%;
+  margin: 30px auto;
+  padding: 40px;
+  background-color: #fff;
+  border-radius: 18px;
+  border: 1px solid #eee;
+  //   height: 70vh;
+  //   overflow-y: auto;
+  margin-top: 160px;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+}
+
+.wishlistGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.wishlistItem {
+  display: flex;
+  background: white;
+  border-radius: 8px;
+  padding-top: 20px;
+  border-top: 1px solid #f5f5f5;
+  position: relative;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.imageContainer {
+  position: relative;
+  width: 242px;
+  height: 150px;
+  flex-shrink: 0;
+  background-color: #000;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.productImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.itemDetails {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.itemTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.itemDescription {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.priceRatingContainer {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-top: auto;
+}
+
+.priceSection {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.from {
+  font-size: 14px;
+  color: #666;
+}
+
+.price {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.ratingSection {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star {
+  color: #ffa500;
+  font-size: 18px;
+}
+
+.rating {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.reviewCount {
+  font-size: 14px;
+  color: #666;
+}
+
+.removeButton {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 4px;
+  color: #666;
+  transition: all 0.2s ease;
+
+  &:hover {
+    background-color: #f0f0f0;
+    color: #333;
+  }
+
+  svg {
+    display: block;
+  }
+}
+
+.emptyWishlist {
+  text-align: center;
+  padding: 80px 20px;
+  color: #666;
+  font-size: 18px;
+}
+.messageButton {
+  // width: 100%;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  background: #191919;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all ease-in-out 0.2s;
+  margin-bottom: 16px;
+  cursor: pointer;
+  &:hover {
+    background: #333;
+  }
+}
+
+// Responsive design
+@media (max-width: 768px) {
+  .title {
+    font-size: 20px;
+  }
+  .container {
+    padding: 15px;
+    border-radius: 10px;
+    margin: 30px auto;
+    margin-top: 80px;
+  }
+
+  .wishlistItem {
+    flex-direction: column;
+  }
+
+  .imageContainer {
+    width: 100%;
+    height: 200px;
+  }
+
+  .removeButton {
+    background-color: #f5f5f5;
+    bottom: 20px;
+    top: auto;
+  }
+
+  .priceRatingContainer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .messageButton {
+    padding: 8px 14px;
+    font-size: 12px;
+  }
+}

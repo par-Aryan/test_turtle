@@ -1,0 +1,271 @@
+.container {
+  width: 100%;
+  height: auto;
+  background: url("/homelinebg.png");
+  background-size: cover;
+  background-position: top;
+  background-repeat: no-repeat, no-repeat;
+}
+
+.mainCon {
+  width: 90%;
+  margin: 0 auto;
+  padding: 18px 10px;
+  padding-top: 300px;
+  padding-bottom: 26px;
+  text-align: center;
+  position: relative;
+}
+
+.turtleDiv {
+  position: absolute;
+  left: 0;
+  top: 163px;
+}
+
+.title {
+  color: #f5f6f7;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 92px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.des {
+  color: #939494;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 136.364% */
+  margin: 40px 0;
+}
+.btnFlex {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  border-radius: 27px;
+  padding: 13px 26px;
+  background: #121212;
+  color: #939494;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  transition: background-color 0.2s;
+  border: 1px solid #9e9e9e;
+  cursor: pointer;
+
+  &:hover {
+    border: 1px solid #fff;
+  }
+}
+
+.contactBtn {
+  border-radius: 27px;
+  padding: 13px 46px;
+  background: #121212;
+  color: #939494;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  transition: background-color 0.2s;
+  border: 1px solid #9e9e9e;
+  cursor: pointer;
+
+  &:hover {
+    border: 1px solid #fff;
+  }
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  background: #414141;
+  margin-top: 148px;
+  position: relative;
+}
+
+.lineImg {
+  position: absolute;
+  max-width: 200px;
+  right: 0;
+  bottom: -14px;
+}
+
+.marqueFlex {
+  display: flex;
+  gap: 10px;
+  width: max-content;
+
+  ul li {
+    list-style: disc;
+    margin-left: 30px;
+    font-family: "Euclid Circular A";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 30px; /* 136.364% */
+  }
+}
+
+.marquered {
+  color: #ef6123;
+}
+
+.marqueblue {
+  color: #a797c9;
+}
+
+.marquegreen {
+  color: #51c1bc;
+}
+
+@media screen and (max-width: 1600px) {
+  .turtleDiv {
+    top: 130px;
+    img {
+      max-width: 100px;
+      margin-left: 10px;
+    }
+  }
+  .title {
+    font-size: 72px;
+  }
+  .mainCon {
+    padding-top: 250px;
+  }
+  .des {
+    font-size: 18px;
+  }
+  .btn {
+    padding: 10px 24px;
+    font-size: 17px;
+  }
+  .contactBtn {
+    padding: 10px 40px;
+    font-size: 17px;
+  }
+  .lineImg {
+    max-width: 180px;
+  }
+
+  .marqueFlex {
+    ul li {
+      font-size: 18px;
+    }
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .turtleDiv {
+    top: 130px;
+    img {
+      max-width: 80px;
+      margin-left: 10px;
+    }
+  }
+  .title {
+    font-size: 60px;
+  }
+  .mainCon {
+    padding-top: 220px;
+  }
+  .des {
+    font-size: 17px;
+    margin: 30px 0;
+  }
+  .btn {
+    padding: 10px 24px;
+    font-size: 16px;
+  }
+  .contactBtn {
+    padding: 10px 36px;
+    font-size: 16px;
+  }
+  .line {
+    margin-top: 122px;
+  }
+  .lineImg {
+    max-width: 150px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .turtleDiv {
+    top: 130px;
+    img {
+      max-width: 70px;
+      margin-left: 10px;
+    }
+  }
+  .title {
+    font-size: 46px;
+  }
+  .mainCon {
+    padding-top: 200px;
+  }
+  .des {
+    font-size: 16px;
+    margin: 20px 0;
+  }
+  .btn {
+    padding: 8px 22px;
+    font-size: 15px;
+  }
+  .contactBtn {
+    padding: 8px 34px;
+    font-size: 15px;
+  }
+  .line {
+    margin-top: 112px;
+  }
+  .lineImg {
+    max-width: 120px;
+  }
+}
+
+@media screen and (max-width: 770px) {
+  .turtleDiv {
+    display: none;
+    top: 130px;
+    img {
+      max-width: 70px;
+      margin-left: 10px;
+    }
+  }
+  .title {
+    font-size: 26px;
+  }
+  .mainCon {
+    padding-top: 140px;
+  }
+  .des {
+    font-size: 14px;
+    margin: 20px 0;
+  }
+  .btn {
+    padding: 8px 20px;
+    font-size: 13px;
+  }
+  .contactBtn {
+    padding: 8px 32px;
+    font-size: 13px;
+  }
+  .line {
+    margin-top: 112px;
+  }
+  .lineImg {
+    max-width: 120px;
+  }
+}

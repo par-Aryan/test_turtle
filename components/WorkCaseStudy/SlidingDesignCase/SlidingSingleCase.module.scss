@@ -1,0 +1,277 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding-bottom: 70px;
+  font-family: "Euclid Circular A";
+}
+
+.sliderSubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 60px;
+}
+.uidesignText {
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px;
+  // max-width: 1000px;
+}
+.sliderHead {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.sliderHeadText {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0px;
+}
+
+.sliderNum {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  text-transform: capitalize;
+}
+
+.sliderHeading {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 58px; /* 111.538% */
+  letter-spacing: 1.04px;
+  text-transform: uppercase;
+  margin-top: 12px;
+}
+
+.sliderHeadBtns {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+.mainVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.sliderBtn {
+  width: fit-content;
+  padding: 8px 20px;
+  border-radius: 10px;
+  background: #f5f5f5;
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 36px; /* 180% */
+  text-transform: capitalize;
+  border: none;
+}
+
+.slidingBodyDiv {
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 0;
+
+  :global(.slick-slider) {
+    width: 100%;
+    position: relative;
+  }
+}
+
+.slidingBtmDiv {
+  width: 100%;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+}
+
+// Style for the slide items
+.slideItem {
+  padding: 0 10px;
+  img {
+    width: 100%;
+    height: 840px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .sliderSubDiv {
+    gap: 45px;
+  }
+
+  .sliderHeading {
+    font-size: 48px;
+  }
+
+  .slideItem {
+    img {
+      height: 740px;
+    }
+  }
+  .uidesignText {
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .sliderHeading {
+    font-size: 40px;
+  }
+
+  .slideItem {
+    img {
+      height: 640px;
+    }
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .sliderSubDiv {
+    gap: 35px;
+  }
+
+  .sliderHeading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .sliderBtn {
+    padding: 10px 24px;
+    font-size: 18px;
+  }
+
+  .slideItem {
+    img {
+      height: 540px;
+    }
+  }
+  .uidesignText {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .sliderHeading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .sliderSubDiv {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .sliderHead {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .sliderHeadText,
+  .sliderHeadBtns {
+    width: 100%;
+  }
+
+  .sliderHeading {
+    font-size: 36px;
+  }
+
+  .sliderBtn {
+    padding: 8px 24px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .sliderHeadBtns {
+    justify-content: flex-start;
+  }
+
+  .slideItem {
+    img {
+      height: 500px;
+    }
+  }
+  .slidingBtmDiv {
+    img {
+      border-radius: 20px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .sliderHeading {
+    font-size: 30px;
+  }
+
+  .slideItem {
+    img {
+      height: 480px;
+    }
+  }
+  .uidesignText {
+    font-size: 16px;
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .sliderHeading {
+    font-size: 24px;
+    line-height: normal;
+    margin-top: 6px;
+  }
+
+  .sliderBtn {
+    padding: 8px 22px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .mainVideo {
+    border-radius: 10px;
+  }
+  .uidesignText {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .slidingBtmDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+}

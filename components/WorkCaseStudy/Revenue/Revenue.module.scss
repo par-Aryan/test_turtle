@@ -1,0 +1,157 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding-bottom: 50px;
+  font-family: "Euclid Circular A";
+}
+
+.userFlowSubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.userFlowHead {
+  width: 100%;
+}
+
+.userFlowNum {
+  color: #3a3a3a;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: -0.36px;
+}
+
+.userFlowHeading {
+  color: #090909;
+  font-size: 80px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.userFlowText {
+  color: #616161;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 30px;
+  // max-width: 58%;
+}
+
+.userFlowBtmImgDiv {
+  width: 100%;
+  height: auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .userFlowSubDiv {
+    gap: 45px;
+  }
+
+  .userFlowHeading {
+    font-size: 70px;
+  }
+
+  // .userFlowText {
+  //     max-width: 70%;
+  // }
+}
+
+@media screen and (max-width: 1366px) {
+  .userFlowHeading {
+    font-size: 60px;
+  }
+
+  .userFlowText {
+    font-size: 16px;
+    // max-width: 85%;max-width: 1600px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .userFlowSubDiv {
+    gap: 35px;
+  }
+
+  .userFlowHeading {
+    font-size: 50px;
+    margin-bottom: 10px;
+  }
+
+  .userFlowText {
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .userFlowHeading {
+    font-size: 42px;
+    margin-bottom: 10px;
+  }
+
+  .userFlowText {
+    font-size: 16px;
+  }
+
+  .userFlowSubDiv {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .userFlowHeading {
+    font-size: 36px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .userFlowHeading {
+    font-size: 30px;
+  }
+
+  .userFlowText {
+    font-size: 16px;
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .userFlowHeading {
+    font-size: 24px;
+    margin-top: 6px;
+  }
+
+  .userFlowText {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .userFlowBtmImgDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+}

@@ -1,0 +1,420 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding-bottom: 50px;
+}
+
+.clientDesignSubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.clientHead {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 32px;
+}
+.mainVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.clientHeadUp {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0px;
+}
+
+.clientNum {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  text-transform: capitalize;
+  margin-bottom: 6px;
+}
+
+.clientHeading {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 58px;
+  text-transform: uppercase;
+  // margin-bottom: 12px;
+}
+
+.clientHeadBtm {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.clientSubHeading {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 34px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 44px;
+}
+
+.clientText {
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px;
+}
+
+.clientImgDiv {
+  width: 100%;
+  height: auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.clientBtmImgDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 70px;
+}
+
+.logoImgDiv {
+  width: 100%;
+  height: auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+}
+
+.logoBothImageDiv {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  // align-self: stretch;
+}
+
+.logoImgLeftDiv,
+.logoImgRightDiv {
+  width: 50%;
+  height: 500px;
+  // height: 350px;
+  // display: flex;
+  // justify-content: center;
+  // align-items: center;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+  }
+}
+
+// .logoImgRightDiv {
+//     width: 50%;
+//     // width: calc(100% - 574px);
+//     height: 500px;
+//     // height: 350px;
+//     // display: flex;
+//     // justify-content: center;
+//     // align-items: center;
+
+//     img {
+//         width: 100%;
+//         height: 100%;
+//         object-fit: cover;
+//         border-radius: 30px;
+//     }
+// }
+
+@media screen and (max-width: 1600px) {
+  .clientDesignSubDiv {
+    gap: 22px;
+  }
+
+  .clientHeading {
+    font-size: 48px;
+  }
+
+  .clientHead {
+    gap: 23px;
+  }
+
+  .clientSubHeading {
+    font-size: 32px;
+  }
+
+  .clientBtmImgDiv {
+    gap: 40px;
+  }
+
+  .logoBothImageDiv {
+    gap: 30px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 450px;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .clientHeading {
+    font-size: 40px;
+  }
+
+  .clientText {
+    font-size: 16px;
+  }
+
+  .clientHead {
+    gap: 20px;
+  }
+
+  .clientHeadBtm {
+    gap: 8px;
+  }
+
+  .clientSubHeading {
+    font-size: 30px;
+  }
+
+  .clientBtmImgDiv {
+    gap: 30px;
+  }
+
+  .logoBothImageDiv {
+    gap: 20px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 350px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .clientDesignSubDiv {
+    gap: 35px;
+  }
+
+  .clientHeading {
+    font-size: 40px;
+  }
+
+  .clientHead {
+    gap: 20px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 300px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .clientHeading {
+    font-size: 40px;
+  }
+
+  .clientText {
+    font-size: 20px;
+  }
+
+  .clientDesignSubDiv {
+    gap: 30px;
+  }
+
+  .clientHead {
+    gap: 10px;
+  }
+
+  .clientHeadBtm {
+    gap: 5px;
+  }
+
+  .clientSubHeading {
+    font-size: 28px;
+  }
+
+  .clientBtmImgDiv {
+    gap: 20px;
+  }
+
+  .logoBothImageDiv {
+    gap: 16px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 300px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .clientHeading {
+    font-size: 36px;
+  }
+
+  .clientHeadBtm {
+    gap: 0px;
+  }
+
+  .clientSubHeading {
+    font-size: 24px;
+    line-height: 1.5;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    height: 250px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .clientHeading {
+    font-size: 30px;
+  }
+
+  .clientText {
+    font-size: 18px;
+  }
+
+  .clientSubHeading {
+    font-size: 20px;
+  }
+
+  .logoBothImageDiv {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 360px;
+  }
+
+  .mainVideo {
+    /* Prevent the video from entering fullscreen */
+    -webkit-touch-callout: none; /* Disable touch callout */
+    -webkit-user-select: none; /* Disable text selection */
+    user-select: none; /* Disable text selection */
+    touch-action: none; /* Prevent touch actions */
+  }
+}
+
+@media only screen and (max-width: 678px) {
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 320px;
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .clientHeading {
+    font-size: 24px;
+    line-height: 40px;
+  }
+
+  .clientText {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .clientHeadBtm {
+    gap: 5px;
+  }
+
+  .clientSubHeading {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  .clientBtmImgDiv {
+    gap: 10px;
+  }
+
+  .logoBothImageDiv {
+    gap: 10px;
+  }
+
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 240px;
+
+    img {
+      border-radius: 10px;
+    }
+  }
+  .mainVideo {
+    border-radius: 10px;
+  }
+  .logoImgDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+}
+
+@media only screen and (max-width: 425px) {
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 230px;
+  }
+  .logoImgDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+}
+
+@media only screen and (max-width: 376px) {
+  .logoImgLeftDiv,
+  .logoImgRightDiv {
+    width: 100%;
+    height: 170px;
+  }
+}

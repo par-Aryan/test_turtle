@@ -1,0 +1,635 @@
+{
+  "data": [
+    {
+      "_id": "00001",
+      "mainTitle": "Calico Presentation",
+      "id": "calico-presentation",
+      "discription": "Calico Presentation",
+      "mainImage": "/graphics/CalicoPresentation/mainimg.png",
+      "hoverVideo": "/graphics/CalicoPresentation/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/CalicoPresentation/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-5.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-6.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-7.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-8.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-9.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-10.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-11.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-12.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-13.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-15.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-16.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-17.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-18.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-19.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-20.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-21.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-22.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-23.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-24.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/CalicoPresentation/section-25.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "00009",
+      "mainTitle": "Parle",
+      "id": "parle-portfolio",
+      "discription": "Parle Portfolio",
+      "mainImage": "/graphics/ParlePortfolio/mainimg.png",
+      "hoverVideo": "/graphics/ParlePortfolio/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/ParlePortfolio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/ParlePortfolio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/ParlePortfolio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/ParlePortfolio/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/ParlePortfolio/section-5.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/ParlePortfolio/section-6.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/ParlePortfolio/section-7.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "00002",
+      "mainTitle": "Steamy Sips Presentation",
+      "id": "steamy-sips-presentation",
+      "discription": "Steamy Sips Presentation",
+      "mainImage": "/graphics/SteamySipsPresentation/mainimg.png",
+      "hoverVideo": "/graphics/SteamySipsPresentation/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/SteamySipsPresentation/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-6.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-7.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-8.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-9.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-10.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-11.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-12.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-13.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/SteamySipsPresentation/section-14.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "00003",
+      "mainTitle": "Jonathan Ocha",
+      "id": "jonathan-ocha",
+      "discription": "JonathanOcha",
+      "mainImage": "/graphics/JonathanOcha/mainimg.png",
+      "hoverVideo": "/graphics/JonathanOcha/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/JonathanOcha/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/JonathanOcha/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/JonathanOcha/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/JonathanOcha/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/JonathanOcha/section-6.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/JonathanOcha/section-7.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "00004",
+      "mainTitle": "Casio",
+      "id": "casio",
+      "discription": "Casio",
+      "mainImage": "/graphics/Casio/mainimg.png",
+      "hoverVideo": "/graphics/Casio/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/Casio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Casio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Casio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Casio/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Casio/section-5.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Casio/section-6.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Casio/section-7.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Casio/section-8.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "00005",
+      "mainTitle": "Wir Bevegen",
+      "id": "wir-bevegen-portfolio",
+      "discription": "Wir Bevegen Portfolio",
+      "mainImage": "/graphics/WirBevegenPortfolio/mainimg.png",
+      "hoverVideo": "/graphics/WirBevegenPortfolio/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/WirBevegenPortfolio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/WirBevegenPortfolio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/WirBevegenPortfolio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/WirBevegenPortfolio/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/WirBevegenPortfolio/section-5.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "00006",
+      "mainTitle": "Eco4 Portfolio",
+      "id": "eco4-portfolio",
+      "discription": "Eco4",
+      "mainImage": "/graphics/Eco4Portfolio/mainimg.png",
+      "hoverVideo": "/graphics/Eco4Portfolio/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/Eco4Portfolio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Eco4Portfolio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Eco4Portfolio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Eco4Portfolio/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Eco4Portfolio/section-5.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/Eco4Portfolio/section-6.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "00007",
+      "mainTitle": "Tia",
+      "id": "tia-portfolio",
+      "discription": "Tia Portfolio",
+      "mainImage": "/graphics/TiaPortfolio/mainimg.webp",
+      "hoverVideo": null,
+      "imgSrc": [
+        {
+          "img": "/graphics/TiaPortfolio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/TiaPortfolio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/TiaPortfolio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/TiaPortfolio/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/TiaPortfolio/section-5.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "00008",
+      "mainTitle": "Monky Tails",
+      "id": "monky-tails-portfolio",
+      "discription": "Monky Tails Portfolio",
+      "mainImage": "/graphics/MonkyTailsPortfolio/mainimg.png",
+      "hoverVideo": "/graphics/MonkyTailsPortfolio/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/MonkyTailsPortfolio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MonkyTailsPortfolio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MonkyTailsPortfolio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MonkyTailsPortfolio/section-4.webp",
+          "video": null
+        }
+      ]
+    },
+
+    {
+      "_id": "000010",
+      "mainTitle": "Wibes",
+      "id": "wibes-portfolio",
+      "discription": "Wibes Coworking Space",
+      "mainImage": "/graphics/WibesPortfolio/mainimg.webp",
+      "hoverVideo": "/graphics/WibesPortfolio/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/WibesPortfolio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/WibesPortfolio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/WibesPortfolio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/WibesPortfolio/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/WibesPortfolio/section-5.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "000011",
+      "mainTitle": "Limegrace",
+      "id": "limegrace-portfolio",
+      "discription": "Limegrace Portfolio",
+      "mainImage": "/graphics/LimegracePortfolio/mainimg.png",
+      "hoverVideo": "/graphics/LimegracePortfolio/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/LimegracePortfolio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/LimegracePortfolio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/LimegracePortfolio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/LimegracePortfolio/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/LimegracePortfolio/section-5.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "000012",
+      "mainTitle": "Photobook",
+      "id": "photobook-portfolio",
+      "discription": "Photobook Portfolio",
+      "mainImage": "/graphics/PhotobookPortfolio/mainimg.png",
+      "hoverVideo": "/graphics/PhotobookPortfolio/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/PhotobookPortfolio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/PhotobookPortfolio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/PhotobookPortfolio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/PhotobookPortfolio/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/PhotobookPortfolio/section-5.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "000013",
+      "mainTitle": "Beuty Product Portfolio",
+      "id": "beuty-product-portfolio",
+      "discription": "Beuty Product Portfolio",
+      "mainImage": "/graphics/BeutyProductPortfolio/mainimg.png",
+      "hoverVideo": "/graphics/BeutyProductPortfolio/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/BeutyProductPortfolio/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/BeutyProductPortfolio/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/BeutyProductPortfolio/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/BeutyProductPortfolio/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/BeutyProductPortfolio/section-5.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/BeutyProductPortfolio/section-6.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/BeutyProductPortfolio/section-7.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/BeutyProductPortfolio/section-8.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "000014",
+      "mainTitle": "Marcus Digital Brochure",
+      "id": "marcus-digital-brochure",
+      "discription": "Marcus Digital Brochure",
+      "mainImage": "/graphics/MarcusDigitalBrochure/mainimg.png",
+      "hoverVideo": "/graphics/MarcusDigitalBrochure/mainvideo.mp4",
+      "imgSrc": [
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-1.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-2.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-3.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-4.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-5.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-6.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-7.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-8.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-9.webp",
+          "video": null
+        },
+        {
+          "img": "/graphics/MarcusDigitalBrochure/section-10.webp",
+          "video": null
+        }
+      ]
+    },
+    {
+      "_id": "000015",
+      "mainTitle": "Lumora Pacakaging",
+      "id": "lumora-pacakaging",
+      "discription": "Lumora Pacakaging",
+      "mainImage": "/graphics/LumoraPacakaging/mainimg.png",
+      "hoverVideo": null,
+      "imgSrc": [
+        {
+          "img": "/graphics/LumoraPacakaging/section-1.png",
+          "video": null
+        },
+        {
+          "img": "/graphics/LumoraPacakaging/section-2.png",
+          "video": null
+        },
+        {
+          "img": "/graphics/LumoraPacakaging/section-3.png",
+          "video": null
+        },
+        {
+          "img": "/graphics/LumoraPacakaging/section-4.png",
+          "video": null
+        },
+        {
+          "img": "/graphics/LumoraPacakaging/section-5.png",
+          "video": null
+        },
+        {
+          "img": "/graphics/LumoraPacakaging/section-6.png",
+          "video": null
+        },
+        {
+          "img": "/graphics/LumoraPacakaging/section-7.png",
+          "video": null
+        },
+        {
+          "img": "/graphics/LumoraPacakaging/section-8.png",
+          "video": null
+        },
+        {
+          "img": "/graphics/LumoraPacakaging/section-9.png",
+          "video": null
+        }
+      ]
+    }
+  ]
+}

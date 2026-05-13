@@ -1,0 +1,1376 @@
+.main {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.searchPageContainer {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding-bottom: 100px;
+  flex-grow: 1;
+}
+
+.headerSection {
+  width: 100%;
+  padding: 30px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.mainHeading {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+}
+
+.mainLogo {
+  cursor: pointer;
+  max-width: 120px;
+  img {
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.closeIcon {
+  cursor: pointer;
+  max-width: 24px;
+  img {
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.searchSection {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+
+.inputSection {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 16px 0;
+  gap: 10px;
+  border-bottom: 1px solid var(--Gray-03, #e0e0e0);
+
+  input {
+    width: 40%;
+    color: var(--Gray-06, #757575);
+    font-family: "Euclid Circular A";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    letter-spacing: -0.4px;
+    border: none;
+    background: none;
+    outline: none;
+  }
+
+  p {
+    color: var(--Gray-06, #757575);
+    font-family: "Euclid Circular A";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.44px;
+  }
+}
+
+// .categoryGrid {
+//   display: flex;
+//   flex-wrap: wrap;
+//   gap: 15px;
+//   justify-content: space-between;
+//   max-width: 800px; // Adjust as needed
+//   margin: auto;
+// }
+
+// .categoryItem {
+//   flex: 1 1 calc(25% - 15px); // 4 columns with spacing
+//   text-align: center;
+//   padding: 10px;
+//   border: 2px solid #ddd;
+//   border-radius: 8px;
+//   cursor: pointer;
+//   transition: all 0.3s ease-in-out;
+//   background-color: #f9f9f9;
+
+// }
+.filterContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.filterSection {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 42px;
+  padding-bottom: 30px;
+}
+
+.filterType {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+
+  p {
+    color: var(--Gray-05, #9e9e9e);
+    font-family: "Euclid Circular A";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.44px;
+  }
+
+  img {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.activeFilter {
+  p {
+    color: var(--Gray-09, #212121);
+    font-family: "Euclid Circular A";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.44px;
+  }
+}
+
+.categoryGrid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  //   gap: 16px 32px;
+  row-gap: 8px;
+}
+
+.categoryItem {
+  display: flex;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.selectLogo {
+  max-width: 22px;
+  img {
+    width: 100%;
+    object-fit: cover;
+  }
+}
+
+.categoryName {
+  P {
+    color: var(--Gray-05, #9e9e9e);
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.36px;
+  }
+}
+
+.searchResultContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-top: 36px;
+  // height: 200vh;
+}
+
+.resultheading {
+  width: 100%;
+  display: flex;
+  gap: 8px;
+  margin-bottom: 25px;
+
+  strong {
+    color: #000;
+    font-family: "Euclid Circular A";
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.56px;
+  }
+
+  p {
+    color: var(--Gray-05, #9e9e9e);
+    font-family: "Euclid Circular A";
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.56px;
+  }
+}
+
+.mainResults {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  row-gap: 40px;
+
+  grid-auto-rows: min-content;
+  overflow: hidden;
+  grid-auto-flow: row;
+}
+
+.resultCard {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.cardImg {
+  width: 100%;
+  height: 330px;
+  overflow: hidden;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; // This ensures the image covers the entire container
+    cursor: pointer;
+    border-radius: 10px;
+  }
+}
+
+.cardFoot {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cardName {
+  h4 {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.48px;
+  }
+}
+
+.cardDes {
+  p {
+    color: var(--Gray-06, #757575);
+    font-family: "Euclid Circular A";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.28px;
+    text-transform: uppercase;
+    word-break: break-word;
+  }
+}
+
+.loadingText {
+  color: #090909;
+  font-family: "Euclid Circular A";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 18px;
+}
+
+.footerContainer {
+  width: 100%;
+  margin-top: 50px;
+  text-align: center;
+}
+
+.exploreBtn {
+  border-radius: 10px;
+  background: #191919;
+  padding: 14px 30px;
+  color: #fff;
+  font-family: "Euclid Circular A";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.36px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  &:hover {
+    scale: (1.05);
+  }
+}
+
+.searchServicesContainer {
+  margin-bottom: 100px;
+}
+
+// service
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 33px;
+  padding-top: 45px;
+}
+.serviceCard {
+  border-radius: 8px;
+  height: 100%;
+  gap: 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.imageContainer {
+  height: 314px;
+
+  .serviceImage {
+    width: 100%;
+    height: 100%;
+    border-radius: 10px;
+    object-fit: cover;
+  }
+}
+
+.serviceTitle {
+  color: #090909;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin: 0 0 8px 0;
+}
+
+.serviceDescription {
+  color: #757575;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.28px;
+  margin: 0 0 12px 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.serviceDetails {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.servicePrice {
+  color: #090909;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.serviceRating {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  // margin-bottom: 10px;
+
+  .ratingDiv {
+    border-radius: 4px;
+    border: 1px solid #eee;
+    background: #fff;
+    padding: 0 5px;
+  }
+
+  .ratingValue {
+    color: #090909;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.18px;
+    margin-right: 3px;
+  }
+
+  .ratingReviews {
+    color: #757575;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.28px;
+    padding-left: 12px;
+  }
+}
+
+.searchTabs {
+  width: fit-content;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+  padding: 10px 10px;
+  background-color: #f3f3f6;
+  border-radius: 10px;
+  // border-bottom: 1px solid var(--Gray-03, #e0e0e0);
+}
+
+.searchTab {
+  color: var(--Gray-05, #000);
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.44px;
+  padding: 5px 20px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  // padding-bottom: 15px;
+  transition: all 0.3s ease;
+  // position: relative;
+
+  // &::after {
+  //   content: "";
+  //   position: absolute;
+  //   bottom: 0;
+  //   left: 0;
+  //   width: 0;
+  //   height: 2px;
+  //   background-color: #191919;
+  //   transition: width 0.3s ease;
+  // }
+
+  &:hover {
+    color: #191919;
+    // border: 1px solid #191919;
+    background: #fff;
+  }
+}
+
+.activeTab {
+  color: #191919;
+  // border: 1px solid #191919;
+  background: #fff;
+
+  &::after {
+    width: 100%;
+  }
+}
+
+@media only screen and (max-width: 1599px) {
+  /* Check 1367px and add css here */
+
+  .headerSection {
+    gap: 30px;
+  }
+
+  .mainLogo {
+    max-width: 110px;
+  }
+
+  .closeIcon {
+    max-width: 24px;
+  }
+
+  .searchSection {
+    gap: 40px;
+  }
+
+  .inputSection {
+    padding: 16px 0;
+
+    input {
+      width: 40%;
+      font-size: 19px;
+    }
+
+    p {
+      font-size: 21px;
+    }
+  }
+
+  //   .filterContainer {
+  //     gap: 28px;
+  //   }
+
+  .filterSection {
+    gap: 38px;
+    padding-bottom: 28px;
+  }
+
+  .filterType {
+    gap: 10px;
+
+    p {
+      font-size: 21px;
+    }
+
+    img {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  .activeFilter {
+    p {
+      font-size: 21px;
+    }
+  }
+
+  //   .categoryCol {
+  //     width: 100%;
+  //     display: grid;
+  //     grid-template-columns: repeat(4, 1fr);
+  //     row-gap: 8px;
+
+  //     // column-gap: 80px;
+  //   }
+
+  .categoryItem {
+    display: flex;
+    gap: 10px;
+    cursor: pointer;
+  }
+
+  .selectLogo {
+    max-width: 20px;
+  }
+
+  .categoryName {
+    P {
+      font-size: 17px;
+    }
+  }
+
+  .searchResultContainer {
+    padding-top: 30px;
+  }
+
+  .resultheading {
+    width: 100%;
+    display: flex;
+    gap: 8px;
+
+    strong {
+      font-size: 26px;
+    }
+
+    p {
+      font-size: 26px;
+    }
+  }
+
+  .mainResults {
+    gap: 30px;
+    row-gap: 30px;
+  }
+
+  .resultCard {
+    gap: 16px;
+  }
+
+  .cardImg {
+    height: 280px;
+    cursor: pointer;
+  }
+
+  .cardFoot {
+    gap: 6px;
+  }
+
+  .cardName {
+    h4 {
+      font-size: 22px;
+    }
+  }
+
+  .cardDes {
+    p {
+      font-size: 14px;
+    }
+  }
+
+  .imageContainer {
+    height: 280px;
+  }
+  .serviceTitle {
+    font-size: 20px;
+  }
+  .serviceInfo {
+    padding-top: 15px;
+  }
+  .serviceRating {
+    .ratingValue {
+      font-size: 16px;
+    }
+  }
+  .servicePrice {
+    font-size: 18px;
+  }
+
+  .servicesGrid {
+    gap: 30px;
+    row-gap: 30px;
+    padding-top: 30px;
+  }
+}
+
+@media only screen and (max-width: 1366px) {
+  /* Check 1200px and add css here */
+
+  .headerSection {
+    gap: 25px;
+  }
+  .mainLogo {
+    max-width: 100px;
+  }
+
+  .closeIcon {
+    max-width: 22px;
+  }
+  .imageContainer {
+    height: 250px;
+  }
+
+  .searchSection {
+    gap: 35px;
+  }
+
+  .inputSection {
+    padding: 13px 0;
+
+    input {
+      width: 40%;
+      font-size: 18px;
+    }
+
+    p {
+      font-size: 20px;
+    }
+  }
+
+  //   .filterContainer {
+  //     gap: 28px;
+  //   }
+
+  .filterSection {
+    gap: 35px;
+    padding-bottom: 28px;
+  }
+
+  .filterType {
+    gap: 8px;
+
+    p {
+      font-size: 20px;
+    }
+
+    img {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  .activeFilter {
+    p {
+      font-size: 20px;
+    }
+  }
+
+  .categoryCol {
+    gap: 8px;
+  }
+
+  .categoryItem {
+    gap: 8px;
+    padding: 0;
+  }
+
+  .selectLogo {
+    max-width: 18px;
+  }
+
+  .categoryName {
+    P {
+      font-size: 16px;
+    }
+  }
+
+  .searchResultContainer {
+    padding-top: 26px;
+  }
+
+  .resultheading {
+    gap: 6px;
+
+    strong {
+      font-size: 24px;
+    }
+
+    p {
+      font-size: 24px;
+    }
+  }
+
+  .mainResults {
+    gap: 30px;
+    row-gap: 30px;
+  }
+
+  .resultCard {
+    gap: 14px;
+  }
+
+  .cardImg {
+    height: 250px;
+  }
+
+  .cardFoot {
+    gap: 6px;
+  }
+
+  .cardName {
+    h4 {
+      font-size: 21px;
+    }
+  }
+
+  .cardDes {
+    p {
+      font-size: 14px;
+    }
+  }
+  .exploreBtn {
+    padding: 12px 25px;
+    font-size: 14px;
+  }
+}
+
+@media only screen and (max-width: 1199px) {
+  /* Check 1025px and add css here */
+
+  .headerSection {
+    gap: 20px;
+  }
+
+  .mainLogo {
+    max-width: 100px;
+  }
+
+  .closeIcon {
+    max-width: 20px;
+  }
+
+  .searchSection {
+    gap: 30px;
+  }
+
+  .inputSection {
+    padding: 10px 0;
+
+    input {
+      width: 40%;
+      font-size: 16px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  //   .filterContainer {
+  //     gap: 25px;
+  //   }
+
+  .filterSection {
+    gap: 30px;
+  }
+
+  .filterType {
+    gap: 8px;
+
+    p {
+      font-size: 18px;
+    }
+
+    img {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  .activeFilter {
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .categoryItem {
+    gap: 7px;
+  }
+
+  .selectLogo {
+    max-width: 16px;
+  }
+
+  .categoryName {
+    P {
+      font-size: 15px;
+    }
+  }
+
+  .categoryGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .searchResultContainer {
+    padding-top: 18px;
+  }
+
+  .resultheading {
+    gap: 5px;
+
+    strong {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 22px;
+    }
+  }
+
+  .mainResults {
+    gap: 25px;
+    row-gap: 30px;
+  }
+  .servicesGrid {
+    gap: 25px;
+    row-gap: 30px;
+    padding-top: 30px;
+  }
+
+  .resultCard {
+    gap: 10px;
+  }
+
+  .cardImg {
+    height: 200px;
+  }
+  .imageContainer {
+    height: 200px;
+  }
+
+  .cardFoot {
+    gap: 4px;
+  }
+
+  .cardName {
+    h4 {
+      font-size: 20px;
+    }
+  }
+
+  .cardDes {
+    p {
+      font-size: 14px;
+    }
+  }
+  .searchTabs {
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+
+  .searchTab {
+    font-size: 16px;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  /* Check 768px and add css here */
+
+  .headerSection {
+    gap: 18px;
+    padding: 30px 0 20px 0;
+  }
+
+  .mainLogo {
+    max-width: 90px;
+  }
+
+  .closeIcon {
+    max-width: 18px;
+  }
+
+  .searchSection {
+    gap: 25px;
+  }
+
+  .inputSection {
+    padding: 8px 0;
+
+    input {
+      width: 60%;
+      font-size: 15px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
+
+  //   .filterContainer {
+  //     gap: 18px;
+  //   }
+
+  .filterSection {
+    gap: 35px;
+  }
+
+  .filterType {
+    gap: 8px;
+
+    p {
+      font-size: 16px;
+    }
+
+    img {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  .activeFilter {
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .categoryCol {
+    width: 25%;
+  }
+
+  .categoryItem {
+    gap: 7px;
+  }
+
+  .selectLogo {
+    max-width: 15px;
+  }
+
+  .categoryName {
+    P {
+      font-size: 15px;
+    }
+  }
+
+  .searchResultContainer {
+    padding-top: 20px;
+    gap: 15px;
+  }
+
+  .resultheading {
+    gap: 5px;
+
+    strong {
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 20px;
+    }
+  }
+
+  .mainResults {
+    gap: 20px;
+    row-gap: 30px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .servicesGrid {
+    gap: 20px;
+    row-gap: 30px;
+    padding-top: 30px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .resultCard {
+    gap: 8px;
+  }
+
+  .cardImg {
+    height: 230px;
+  }
+  .imageContainer {
+    height: 230px;
+  }
+
+  .cardFoot {
+    gap: 2px;
+  }
+
+  .cardName {
+    h4 {
+      font-size: 18px;
+    }
+  }
+
+  .cardDes {
+    p {
+      font-size: 14px;
+    }
+  }
+  .searchTabs {
+    gap: 25px;
+    margin-bottom: 20px;
+  }
+
+  .searchTab {
+    font-size: 18px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  /* Check 480px and add css here */
+
+  .headerSection {
+    gap: 18px;
+  }
+
+  .mainLogo {
+    max-width: 90px;
+  }
+
+  .closeIcon {
+    max-width: 18px;
+  }
+
+  .searchSection {
+    gap: 20px;
+  }
+
+  .inputSection {
+    input {
+      width: 100%;
+      font-size: 14px;
+    }
+
+    p {
+      font-size: 15px;
+    }
+  }
+
+  .categoryGrid {
+    row-gap: 5px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .servicesGrid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .filterSection {
+    gap: 35px;
+  }
+
+  .filterType {
+    gap: 8px;
+
+    p {
+      font-size: 16px;
+    }
+
+    img {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  .activeFilter {
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .categoryCol {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 5px;
+    column-gap: 100px;
+  }
+
+  .categoryItem {
+    gap: 4px;
+  }
+
+  .selectLogo {
+    max-width: 14px;
+  }
+
+  .categoryName {
+    P {
+      font-size: 15px;
+    }
+  }
+
+  .searchResultContainer {
+    padding-top: 0px;
+    gap: 12px;
+  }
+
+  .resultheading {
+    gap: 5px;
+
+    strong {
+      font-size: 18px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .mainResults {
+    gap: 15px;
+    row-gap: 25px;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .resultCard {
+    gap: 8px;
+  }
+
+  .cardImg {
+    height: 300px;
+  }
+  .imageContainer {
+    height: 300px;
+  }
+
+  .cardFoot {
+    gap: 2px;
+  }
+
+  .cardName {
+    h4 {
+      font-size: 16px;
+    }
+  }
+  .exploreBtn {
+    padding: 6px 22px;
+    font-size: 14px;
+  }
+  .searchTabs {
+    gap: 20px;
+    margin-bottom: 15px;
+  }
+
+  .searchTab {
+    font-size: 16px;
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  /* Check 375px and add css here */
+
+  .headerSection {
+    gap: 15px;
+  }
+
+  .categoryGrid {
+    row-gap: 5px;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .mainLogo {
+    max-width: 80px;
+  }
+
+  .closeIcon {
+    max-width: 16px;
+  }
+
+  .searchSection {
+    gap: 15px;
+  }
+
+  .inputSection {
+    input {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    p {
+      font-size: 14px;
+    }
+  }
+
+  //   .filterContainer {
+  //     gap: 12px;
+  //   }
+
+  .filterSection {
+    gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    flex-wrap: wrap;
+  }
+
+  .filterType {
+    gap: 5px;
+    flex-wrap: wrap;
+
+    p {
+      font-size: 15px;
+    }
+
+    img {
+      width: 15px;
+      height: 15px;
+    }
+  }
+
+  .activeFilter {
+    p {
+      font-size: 15px;
+    }
+  }
+
+  .filterCategories {
+    max-height: 200px;
+    overflow-y: scroll;
+  }
+
+  .categoryCol {
+    grid-template-columns: repeat(2, 1fr);
+    row-gap: 5px;
+    column-gap: 10px;
+  }
+
+  .categoryItem {
+    gap: 4px;
+  }
+
+  .selectLogo {
+    max-width: 14px;
+  }
+
+  .categoryName {
+    P {
+      font-size: 15px;
+    }
+  }
+
+  .searchResultContainer {
+    padding-top: 0px;
+    gap: 12px;
+  }
+
+  .resultheading {
+    gap: 5px;
+
+    strong {
+      font-size: 18px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .mainResults {
+    gap: 15px;
+    row-gap: 25px;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .resultCard {
+    gap: 6px;
+  }
+
+  .cardImg {
+    height: 245px;
+  }
+  .imageContainer {
+    height: 245px;
+  }
+
+  .cardFoot {
+    gap: 2px;
+  }
+
+  .cardName {
+    h4 {
+      font-size: 16px;
+    }
+  }
+
+  .loadingText {
+    font-size: 16px;
+  }
+  .searchTabs {
+    gap: 15px;
+    margin-bottom: 10px;
+    padding: 8px 15px;
+  }
+
+  .searchTab {
+    font-size: 14px;
+  }
+}
+
+@media only screen and (max-width: 374px) {
+  /* Check 320px and add css here */
+
+  .mainResults {
+    gap: 15px;
+    row-gap: 20px;
+  }
+
+  .resultCard {
+    gap: 4px;
+  }
+
+  .resultheading {
+    gap: 5px;
+
+    strong {
+      font-size: 16px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .cardImg {
+    height: 225px;
+  }
+  .imageContainer {
+    height: 225px;
+  }
+
+  .loadingText {
+    font-size: 15px;
+  }
+}

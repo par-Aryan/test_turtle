@@ -1,0 +1,624 @@
+// Theme Colors
+$primary-green: #52c0bb;
+$primary-orange: #ef6122;
+$primary-purple: #a898e3;
+$primary-blue: #4355a2;
+$primary-black: #191919;
+
+.ctaSection {
+  padding: 120px 0 0 0;
+  background: linear-gradient(135deg, $primary-black 0%, #2d3748 100%);
+  position: relative;
+  overflow: hidden;
+
+  @media (max-width: 768px) {
+    padding: 50px 0;
+  }
+}
+
+.backgroundElements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+}
+
+.gradientOrb1 {
+  position: absolute;
+  top: 10%;
+  left: -10%;
+  width: 300px;
+  height: 300px;
+  background: radial-gradient(
+    circle,
+    rgba(82, 192, 187, 0.3) 0%,
+    transparent 70%
+  );
+  border-radius: 50%;
+  animation: float 6s ease-in-out infinite;
+}
+
+.gradientOrb2 {
+  position: absolute;
+  bottom: 10%;
+  right: -10%;
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(
+    circle,
+    rgba(67, 85, 162, 0.2) 0%,
+    transparent 70%
+  );
+  border-radius: 50%;
+  animation: float 8s ease-in-out infinite reverse;
+}
+
+.floatingShape1,
+.floatingShape2,
+.floatingShape3,
+.floatingShape4 {
+  position: absolute;
+  font-size: 2rem;
+  opacity: 0.1;
+  animation: floatShapes 10s ease-in-out infinite;
+}
+
+.floatingShape1 {
+  top: 20%;
+  left: 10%;
+  animation-delay: 0s;
+}
+
+.floatingShape2 {
+  top: 60%;
+  right: 15%;
+  animation-delay: 2s;
+}
+
+.floatingShape3 {
+  bottom: 30%;
+  left: 20%;
+  animation-delay: 4s;
+}
+
+.floatingShape4 {
+  top: 40%;
+  right: 30%;
+  animation-delay: 6s;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-20px) rotate(5deg);
+  }
+}
+
+@keyframes floatShapes {
+  0%,
+  100% {
+    transform: translateY(0px) rotate(0deg);
+    opacity: 0.1;
+  }
+  50% {
+    transform: translateY(-30px) rotate(180deg);
+    opacity: 0.2;
+  }
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+
+  @media (max-width: 1024px) {
+    grid-template-columns: 1fr;
+    gap: 60px;
+    text-align: center;
+  }
+
+  @media (max-width: 768px) {
+    padding: 0 16px;
+    gap: 40px;
+  }
+}
+
+.ctaContent {
+  color: white;
+}
+
+.badge {
+  margin-bottom: 24px;
+
+  span {
+    background: linear-gradient(135deg, $primary-green, $primary-blue);
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+}
+
+.ctaTitle {
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.1;
+  margin: 0 0 24px 0;
+
+  @media (max-width: 768px) {
+    font-size: 2.5rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 2rem;
+  }
+}
+
+.highlight {
+  background: linear-gradient(135deg, $primary-green, $primary-blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, $primary-green, $primary-blue);
+    border-radius: 2px;
+  }
+}
+
+.ctaDescription {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  color: #cbd5e0;
+  margin: 0 0 40px 0;
+  max-width: 500px;
+
+  @media (max-width: 1024px) {
+    max-width: none;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 1.125rem;
+  }
+}
+
+.featuresHighlight {
+  display: flex;
+  gap: 32px;
+  margin-bottom: 40px;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #e2e8f0;
+}
+
+.featureIcon {
+  font-size: 1.25rem;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 50px;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.primaryButton {
+  background: linear-gradient(135deg, $primary-green, $primary-blue);
+  color: white;
+  border: none;
+  padding: 18px 32px;
+  border-radius: 50px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 8px 30px rgba(82, 192, 187, 0.3);
+
+  &:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 50px rgba(82, 192, 187, 0.4);
+
+    .buttonIcon {
+      transform: translateX(4px);
+    }
+  }
+}
+
+.secondaryButton {
+  background: transparent;
+  color: white;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  padding: 16px 32px;
+  border-radius: 50px;
+  font-size: 1.125rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+
+  &:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.5);
+    transform: translateY(-3px);
+  }
+}
+
+.buttonIcon,
+.phoneIcon {
+  font-size: 1.25rem;
+  transition: transform 0.3s ease;
+}
+
+.trustIndicators {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+
+  @media (max-width: 768px) {
+    justify-content: center;
+    gap: 24px;
+  }
+
+  @media (max-width: 480px) {
+    flex-direction: column;
+    gap: 16px;
+  }
+}
+
+.trustItem {
+  text-align: center;
+}
+
+.trustNumber {
+  font-size: 2rem;
+  font-weight: 700;
+  color: $primary-green;
+  line-height: 1;
+  margin-bottom: 4px;
+
+  @media (max-width: 768px) {
+    font-size: 1.75rem;
+  }
+}
+
+.trustLabel {
+  font-size: 0.875rem;
+  color: #a0aec0;
+  font-weight: 500;
+}
+
+.trustDivider {
+  width: 1px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.2);
+
+  @media (max-width: 480px) {
+    display: none;
+  }
+}
+
+.designShowcase {
+  position: relative;
+}
+
+.showcaseGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.showcaseItem {
+  transform: perspective(1000px) rotateY(-5deg);
+  transition: all 0.3s ease;
+
+  &:nth-child(even) {
+    transform: perspective(1000px) rotateY(5deg);
+  }
+
+  &:hover {
+    transform: perspective(1000px) rotateY(0deg) translateY(-10px);
+  }
+}
+
+.mockupCard {
+  background: white;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  transition: all 0.3s ease;
+}
+
+.mockupHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.mockupDots {
+  display: flex;
+  gap: 4px;
+
+  span {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #e2e8f0;
+
+    &:first-child {
+      background: #ef4444;
+    }
+
+    &:nth-child(2) {
+      background: #f59e0b;
+    }
+
+    &:nth-child(3) {
+      background: $primary-green;
+    }
+  }
+}
+
+.mockupTitle {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+}
+
+.mockupContent {
+  min-height: 80px;
+}
+
+.mockupLine {
+  height: 8px;
+  background: #f1f5f9;
+  border-radius: 4px;
+  margin-bottom: 8px;
+
+  &:first-child {
+    width: 80%;
+  }
+
+  &:nth-child(2) {
+    width: 60%;
+  }
+
+  &:nth-child(3) {
+    width: 70%;
+  }
+}
+
+.mockupImage {
+  height: 40px;
+  background: linear-gradient(135deg, $primary-green, $primary-blue);
+  border-radius: 8px;
+  opacity: 0.7;
+}
+
+.mockupChart {
+  height: 50px;
+  background: linear-gradient(
+    to top,
+    $primary-green 0%,
+    $primary-green 60%,
+    $primary-blue 100%
+  );
+  border-radius: 4px;
+  margin-bottom: 12px;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: repeating-linear-gradient(
+      90deg,
+      transparent,
+      transparent 10px,
+      rgba(255, 255, 255, 0.1) 10px,
+      rgba(255, 255, 255, 0.1) 11px
+    );
+  }
+}
+
+.mockupGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.gridItem {
+  height: 20px;
+  background: linear-gradient(135deg, $primary-green, $primary-blue);
+  border-radius: 4px;
+  opacity: 0.6;
+
+  &:nth-child(1) {
+    opacity: 0.8;
+  }
+  &:nth-child(2) {
+    opacity: 0.6;
+  }
+  &:nth-child(3) {
+    opacity: 0.7;
+  }
+  &:nth-child(4) {
+    opacity: 0.5;
+  }
+}
+
+.mockupHero {
+  height: 35px;
+  background: linear-gradient(135deg, $primary-orange, $primary-purple);
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.mockupText {
+  .mockupLine {
+    background: #e2e8f0;
+  }
+}
+
+.showcaseStats {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
+
+.statBadge {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.statIcon {
+  font-size: 1rem;
+}
+
+.urgencyBanner {
+  background: linear-gradient(135deg, $primary-orange, #ff6b35);
+  padding: 20px 0;
+  margin-top: 60px;
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      rgba(255, 255, 255, 0.1),
+      transparent
+    );
+    animation: shimmer 3s infinite;
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    left: -100%;
+  }
+  100% {
+    left: 100%;
+  }
+}
+
+.urgencyContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  text-align: center;
+  color: white;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 8px;
+    padding: 0 16px;
+  }
+}
+
+.urgencyIcon {
+  font-size: 1.5rem;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+}
+
+.urgencyText {
+  font-size: 1.125rem;
+  font-weight: 500;
+
+  strong {
+    font-weight: 700;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 1rem;
+  }
+}
+
+.urgencyTimer {
+  font-size: 0.95rem;
+  font-weight: 600;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 4px 12px;
+  border-radius: 15px;
+
+  @media (max-width: 768px) {
+    font-size: 0.875rem;
+  }
+}

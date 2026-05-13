@@ -1,0 +1,507 @@
+.opportunitiesSection {
+  width: 100%;
+  background-color: #f9fafb;
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.mainTitle {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #1a1a1a;
+  margin: 0 0 16px 0;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 20px;
+  font-weight: 400;
+  color: #6366f1;
+  margin: 0 0 24px 0;
+  letter-spacing: 0.5px;
+}
+
+.description {
+  font-size: 16px;
+  line-height: 1.7;
+  color: #666;
+  margin: 0 auto 32px auto;
+  max-width: 900px;
+}
+
+.filterTags {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #374151;
+  font-weight: 500;
+}
+
+.tagIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.jobsList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.jobCard {
+  background-color: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+}
+
+.jobHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 28px 32px;
+  cursor: pointer;
+  gap: 24px;
+}
+
+.jobTitleSection {
+  flex: 1;
+}
+
+.jobTitle {
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 12px 0;
+  letter-spacing: 0.3px;
+}
+
+.jobMeta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+.metaItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.metaIcon {
+  width: 16px;
+  height: 16px;
+}
+
+.jobDescription {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4b5563;
+  margin: 0;
+}
+
+.expandButton {
+  background: none;
+  border: none;
+  padding: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+
+  .expanded & {
+    transform: rotate(180deg);
+  }
+}
+
+.expandIcon {
+  width: 24px;
+  height: 24px;
+  stroke: #6b7280;
+}
+
+.jobDetails {
+  padding: 0 32px 32px 32px;
+  border-top: 1px solid #e5e7eb;
+  animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.detailsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  margin: 28px 0;
+}
+
+.detailColumn {
+  width: 100%;
+}
+
+.detailTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 16px 0;
+  letter-spacing: 0.3px;
+}
+
+.detailList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.detailItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.6;
+  color: #4b5563;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.bullet {
+  color: #1a1a1a;
+  font-weight: 600;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.applyButton {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  border: none;
+  padding: 14px 32px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+.noRoleMessage {
+  font-size: 16px;
+  color: #4b5563;
+  margin-top: 30px;
+}
+// Responsive design
+@media screen and (max-width: 1600px) {
+  .container {
+    padding: 0 50px;
+  }
+
+  .mainTitle {
+    font-size: 40px;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .container {
+    padding: 0 40px;
+  }
+
+  .mainTitle {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .description {
+    font-size: 15px;
+  }
+
+  .jobHeader {
+    padding: 24px 28px;
+  }
+
+  .jobDetails {
+    padding: 0 28px 28px 28px;
+  }
+
+  .detailsGrid {
+    gap: 32px;
+  }
+  .noRoleMessage {
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .opportunitiesSection {
+    padding: 60px 0;
+  }
+
+  .container {
+    padding: 0 30px;
+  }
+
+  .header {
+    margin-bottom: 50px;
+  }
+
+  .mainTitle {
+    font-size: 32px;
+    letter-spacing: 1px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .description {
+    font-size: 14px;
+  }
+
+  .jobTitle {
+    font-size: 20px;
+  }
+
+  .jobMeta {
+    gap: 16px;
+  }
+
+  .metaItem {
+    font-size: 13px;
+  }
+
+  .jobDescription {
+    font-size: 14px;
+  }
+
+  .detailsGrid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .opportunitiesSection {
+    padding: 50px 0;
+  }
+
+  .container {
+    padding: 0 24px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .mainTitle {
+    font-size: 32px;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .description {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 24px;
+  }
+
+  .filterTags {
+    gap: 12px;
+  }
+
+  .tag {
+    padding: 6px 14px;
+    font-size: 13px;
+  }
+
+  .jobHeader {
+    padding: 20px 24px;
+    gap: 16px;
+  }
+
+  .jobTitle {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .jobMeta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .jobDetails {
+    padding: 0 24px 24px 24px;
+  }
+
+  .detailsGrid {
+    margin: 20px 0;
+  }
+
+  .applyButton {
+    width: 100%;
+    padding: 12px 24px;
+  }
+
+  .noRoleMessage {
+    font-size: 14px;
+    margin-top: 20px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .opportunitiesSection {
+    padding: 40px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .header {
+    margin-bottom: 32px;
+  }
+
+  .mainTitle {
+    font-size: 28px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+
+  .description {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+  }
+
+  .tag {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+
+  .tagIcon {
+    width: 14px;
+    height: 14px;
+  }
+
+  .jobsList {
+    gap: 12px;
+  }
+
+  .jobHeader {
+    padding: 16px 20px;
+    gap: 12px;
+  }
+
+  .jobTitle {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .metaItem {
+    font-size: 12px;
+  }
+
+  .metaIcon {
+    width: 14px;
+    height: 14px;
+  }
+
+  .jobDescription {
+    font-size: 13px;
+  }
+
+  .jobDetails {
+    padding: 0 20px 20px 20px;
+  }
+
+  .detailsGrid {
+    gap: 20px;
+    margin: 16px 0;
+  }
+
+  .detailTitle {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .detailItem {
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+
+  .applyButton {
+    padding: 12px 20px;
+    font-size: 14px;
+  }
+
+  .expandIcon {
+    width: 20px;
+    height: 20px;
+  }
+}

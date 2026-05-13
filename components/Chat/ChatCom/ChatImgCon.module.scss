@@ -1,0 +1,34 @@
+.messageImageContainer {
+  position: relative;
+  text-align: right;
+  display: flex;
+  justify-content: flex-end;
+  img {
+    width: 150px;
+    object-fit: cover;
+    height: 150px;
+    border-radius: 8px;
+    color: #fff;
+    display: block;
+    cursor: pointer;
+  }
+}
+.imagesdwd {
+  position: absolute;
+  right: 0;
+  padding: 5px;
+
+  .downloadBtn {
+    cursor: pointer;
+    border: none;
+    background: none;
+  }
+
+  .downlaodIcon {
+    padding: 5px;
+    font-size: 25px;
+    border-radius: 5px;
+    color: #fff;
+    background: #30383f;
+  }
+}

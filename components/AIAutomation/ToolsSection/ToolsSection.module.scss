@@ -1,0 +1,253 @@
+// Theme Colors
+$primary-green: #52c0bb;
+$primary-orange: #ef6122;
+$primary-purple: #a898e3;
+$primary-blue: #4355a2;
+$primary-black: #191919;
+$text-gray: #64748b;
+
+.toolsSection {
+  padding: 100px 0;
+  background: linear-gradient(
+    135deg,
+    rgba(82, 192, 187, 0.05) 0%,
+    rgba(67, 85, 162, 0.05) 100%
+  );
+  position: relative;
+
+  @media (max-width: 768px) {
+    padding: 50px 0;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  @media (max-width: 768px) {
+    padding: 0 16px;
+  }
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.sectionLabel {
+  display: inline-block;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: $primary-purple;
+  background: linear-gradient(
+    135deg,
+    rgba(168, 152, 227, 0.1),
+    rgba(239, 97, 34, 0.1)
+  );
+  padding: 8px 20px;
+  border-radius: 50px;
+  align-self: center;
+}
+
+.sectionTitle {
+  font-family: "Heuvel Grotesk DEMO", sans-serif;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: $primary-black;
+  margin: 0;
+
+  @media (max-width: 768px) {
+    font-size: 2.25rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 1.875rem;
+  }
+}
+
+.highlight {
+  background: linear-gradient(135deg, $primary-purple, $primary-orange);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.toolsGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 80px;
+
+  @media (max-width: 968px) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @media (max-width: 640px) {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  @media (max-width: 480px) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.toolCard {
+  background: white;
+  border: 2px solid rgba(82, 192, 187, 0.15);
+  border-radius: 20px;
+  padding: 32px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+  transition: all 0.4s ease;
+
+  &:hover {
+    transform: translateY(-8px);
+    border-color: $primary-purple;
+    box-shadow: 0 20px 60px rgba(168, 152, 227, 0.25);
+
+    .toolIcon {
+      transform: scale(1.2) rotate(10deg);
+    }
+  }
+
+  @media (max-width: 480px) {
+    padding: 28px 20px;
+  }
+}
+
+.toolIcon {
+  font-size: 3rem;
+  transition: transform 0.4s ease;
+}
+
+.toolName {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: $primary-black;
+  margin: 0;
+
+  @media (max-width: 480px) {
+    font-size: 1.125rem;
+  }
+}
+
+.toolDescription {
+  font-size: 0.875rem;
+  color: $text-gray;
+  margin: 0;
+  font-weight: 500;
+}
+
+.platformsSection {
+  background: white;
+  border-radius: 28px;
+  padding: 60px;
+  box-shadow: 0 20px 60px rgba(82, 192, 187, 0.15);
+  border: 2px solid rgba(82, 192, 187, 0.15);
+
+  @media (max-width: 768px) {
+    padding: 40px 32px;
+  }
+
+  @media (max-width: 480px) {
+    padding: 32px 20px;
+  }
+}
+
+.platformsTitle {
+  font-family: "Heuvel Grotesk DEMO", sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: $primary-black;
+  text-align: center;
+  margin: 0 0 50px 0;
+  background: linear-gradient(135deg, $primary-green, $primary-blue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+
+  @media (max-width: 768px) {
+    font-size: 1.75rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+  }
+}
+
+.platformsList {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+}
+
+.platformCategory {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.categoryTitle {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: $primary-black;
+  margin: 0;
+  padding-bottom: 12px;
+  border-bottom: 2px solid rgba(82, 192, 187, 0.2);
+
+  @media (max-width: 480px) {
+    font-size: 1rem;
+  }
+}
+
+.platformTags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.platformTag {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 20px;
+  background: linear-gradient(
+    135deg,
+    rgba(82, 192, 187, 0.1),
+    rgba(67, 85, 162, 0.1)
+  );
+  border: 1px solid rgba(82, 192, 187, 0.2);
+  border-radius: 50px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: $primary-black;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: linear-gradient(135deg, $primary-green, $primary-blue);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(82, 192, 187, 0.3);
+  }
+
+  @media (max-width: 480px) {
+    padding: 8px 16px;
+    font-size: 0.8125rem;
+  }
+}

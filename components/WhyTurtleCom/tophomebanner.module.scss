@@ -1,0 +1,347 @@
+.maindiv {
+  width: 100%;
+  height: auto;
+  margin-top: 220px;
+}
+
+.containerdiv {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.contentdiv {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+
+  h1 {
+    color: #000;
+    text-align: center;
+    font-size: 70px;
+    font-style: normal;
+    font-weight: 600;
+    text-align: center;
+    // line-height: 64px;
+    text-transform: uppercase;
+    max-width: 900px;
+  }
+
+  p {
+    color: #616161;
+    text-align: center;
+    font-family: "Euclid Circular A";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    // line-height: 31px;
+    max-width: 1100px;
+  }
+
+  button {
+    padding: 13px 18px;
+    border: none;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 10px;
+    background: #191919;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.36px;
+    margin-top: 10px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+}
+.bannerContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 5px;
+  width: 85%;
+  max-width: 1600px;
+  margin: 130px auto 0 auto;
+  background: url("/whyturtle/banner.png");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 524px;
+
+  h2 {
+    margin-top: 20px;
+    color: #000;
+    text-align: center;
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: uppercase;
+    text-align: center;
+  }
+
+  p {
+    color: #616161;
+    text-align: center;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px;
+    text-align: center;
+    max-width: 600px;
+  }
+}
+/* 1599px screens */
+@media screen and (max-width: 1599px) {
+  .contentdiv {
+    gap: 10px;
+
+    h1 {
+      font-size: 44px;
+    }
+
+    p {
+      font-size: 20px;
+      max-width: 1000px;
+    }
+  }
+
+  .bannerContainer {
+    margin: 80px auto 0 auto;
+    h2 {
+      font-size: 28px;
+    }
+
+    p {
+      font-size: 14px;
+      max-width: 480px;
+    }
+  }
+}
+
+/* 1366px screens */
+@media screen and (max-width: 1366px) {
+  .maindiv {
+    margin-top: 180px;
+  }
+  .contentdiv {
+    gap: 10px;
+    h1 {
+      font-size: 42px;
+    }
+
+    p {
+      font-size: 19px;
+      max-width: 950px;
+    }
+  }
+
+  .bannerContainer {
+    height: 450px;
+    margin: 70px auto 0 auto;
+    h2 {
+      font-size: 24px;
+    }
+
+    p {
+      font-size: 14px;
+      max-width: 400px;
+    }
+  }
+}
+
+/* 1199px screens */
+@media screen and (max-width: 1199px) {
+  .maindiv {
+    margin-top: 180px;
+  }
+  .contentdiv {
+    gap: 10px;
+
+    h1 {
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 18px;
+      max-width: 900px;
+    }
+  }
+
+  .bannerContainer {
+    height: 400px;
+    margin: 10px auto 0 auto;
+    h2 {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 14px;
+      max-width: 350px;
+    }
+  }
+}
+
+/* 1024px screens */
+@media screen and (max-width: 1024px) {
+  .maindiv {
+    margin-top: 150px;
+  }
+
+  .contentdiv {
+    gap: 10px;
+
+    h1 {
+      font-size: 36px;
+    }
+
+    p {
+      font-size: 16px;
+      max-width: 800px;
+    }
+  }
+
+  .bannerContainer {
+    margin: 10px auto 0 auto;
+    height: 420px;
+
+    h2 {
+      padding-top: 30px;
+      font-size: 16px;
+    }
+
+    p {
+      font-size: 13px;
+      max-width: 400px;
+      padding-bottom: 30px;
+    }
+  }
+}
+
+/* 767px screens */
+@media screen and (max-width: 767px) {
+  .maindiv {
+    margin-top: 80px;
+  }
+
+  .contentdiv {
+    gap: 10px;
+    margin-bottom: 30px;
+
+    h1 {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 15px;
+      max-width: 700px;
+    }
+  }
+
+  .bannerContainer {
+    margin: 10px auto 0 auto;
+    height: 244px;
+
+    h2 {
+      padding-top: 30px;
+      font-size: 16px;
+    }
+
+    p {
+      font-size: 11px;
+      max-width: 400px;
+      padding-bottom: 30px;
+    }
+  }
+}
+
+/* 479px screens */
+@media screen and (max-width: 479px) {
+  .maindiv {
+    margin-top: 80px;
+  }
+
+  .contentdiv {
+    gap: 10px;
+
+    h1 {
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 14px;
+      max-width: 600px;
+    }
+
+    button {
+      font-size: 16px;
+      padding: 10px 15px;
+    }
+  }
+
+  .bannerContainer {
+    margin: 10px auto 0 auto;
+    height: 182px;
+    background-size: cover;
+    h2 {
+      padding-top: 70px;
+      font-size: 12px;
+    }
+
+    p {
+      font-size: 8px;
+      max-width: 200px;
+      padding-bottom: 90px;
+      line-height: 10px;
+    }
+  }
+}
+
+/* 374px screens */
+@media screen and (max-width: 374px) {
+  .maindiv {
+    margin-top: 70px;
+  }
+
+  .contentdiv {
+    gap: 10px;
+    h1 {
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 13px;
+      max-width: 550px;
+    }
+
+    button {
+      font-size: 14px;
+      padding: 8px 12px;
+    }
+  }
+
+  .bannerContainer {
+    display: none;
+    // margin: 10px auto 0 auto;
+    // height: 250px;
+    // h2 {
+    //   padding-top: 70px;
+    //   font-size: 12px;
+    // }
+
+    // p {
+    //   font-size: 8px;
+    //   max-width: 200px;
+    //   padding-bottom: 90px;
+    //   line-height: 10px;
+    // }
+  }
+}

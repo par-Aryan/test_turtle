@@ -1,0 +1,44 @@
+// Theme Colors
+$primary-green: #52c0bb;
+$primary-orange: #ef6122;
+$primary-purple: #a898e3;
+$primary-blue: #4355a2;
+$primary-black: #191919;
+
+.aiAutomationContainer {
+  width: 100%;
+  min-height: 100vh;
+  background: white;
+  overflow-x: hidden;
+  position: relative;
+
+  // Smooth scrolling behavior
+  scroll-behavior: smooth;
+
+  // Global styles for sections
+  section {
+    position: relative;
+  }
+
+  // Animation for elements
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+    }
+    to {
+      opacity: 1;
+    }
+  }
+}
+

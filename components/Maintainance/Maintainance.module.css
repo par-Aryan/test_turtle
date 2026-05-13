@@ -1,0 +1,127 @@
+.maintenance {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px 40px;
+  position: relative;
+  overflow: hidden;
+  background: url("/thumb.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  background-color: #0b0b0f;
+  color: #f5f5f5;
+}
+.maintenance__logo {
+  margin: 20px 0;
+}
+
+.img {
+  max-width: 180px;
+  height: auto;
+}
+.maintenance__glow {
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(230, 126, 34, 0.35),
+    rgba(230, 126, 34, 0)
+  );
+  filter: blur(15px);
+  top: -120px;
+  right: -120px;
+  pointer-events: none;
+}
+
+.maintenance__card {
+  background: rgb(66 66 66 / 13%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 42px 36px;
+  max-width: 640px;
+  width: 100%;
+  text-align: center;
+  backdrop-filter: blur(38px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.35);
+}
+
+.maintenance__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border-radius: 999px;
+  background: rgba(230, 126, 34, 0.15);
+  color: #f7c18c;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.maintenance__card h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+  color: #ffffff;
+}
+
+.maintenance__card p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.maintenance__time {
+  margin-top: 18px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.maintenance__actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 26px;
+  flex-wrap: wrap;
+}
+
+.maintenance__btn {
+  background: #ef6122;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 12px;
+  font-weight: 600;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.maintenance__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 24px rgba(230, 126, 34, 0.3);
+}
+
+.maintenance__link {
+  color: #ffffff;
+  font-weight: 500;
+  opacity: 0.85;
+}
+
+.maintenance__footer {
+  margin-top: 28px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 640px) {
+  .maintenance__card {
+    padding: 32px 24px;
+  }
+
+  .maintenance__card h1 {
+    font-size: 28px;
+  }
+}

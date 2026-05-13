@@ -1,0 +1,263 @@
+.servicesSection {
+  padding: 100px 0;
+  background: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  @media (max-width: 768px) {
+    padding: 0 16px;
+  }
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 80px;
+
+  @media (max-width: 768px) {
+    margin-bottom: 60px;
+  }
+}
+
+// Theme Colors
+$primary-green: #52c0bb;
+$primary-orange: #ef6122;
+$primary-purple: #a898e3;
+$primary-blue: #4355a2;
+$primary-black: #191919;
+
+.sectionTitle {
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 3rem;
+  font-weight: 700;
+  color: $primary-black;
+  margin: 0 0 24px 0;
+  line-height: 1.2;
+
+  @media (max-width: 1024px) {
+    font-size: 2.5rem;
+  }
+
+  @media (max-width: 768px) {
+    font-size: 2rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 1.75rem;
+  }
+}
+.sectionSubtitle {
+  font-size: 1.25rem;
+  color: #64748b;
+  margin: 0;
+  max-width: 600px;
+  line-height: 1.6;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    font-size: 1.125rem;
+  }
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 60px;
+
+  @media (max-width: 768px) {
+    gap: 40px;
+  }
+}
+
+.serviceCard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+
+  &:nth-child(even) {
+    .serviceImage {
+      order: 2;
+    }
+    .serviceContent {
+      order: 1;
+    }
+  }
+
+  @media (max-width: 1024px) {
+    gap: 40px;
+  }
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 30px;
+
+    &:nth-child(even) {
+      .serviceImage {
+        order: 1;
+      }
+      .serviceContent {
+        order: 2;
+      }
+    }
+  }
+}
+
+.serviceImage {
+  position: relative;
+  border-radius: 16px;
+  // overflow: hidden;
+  // box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.15);
+  }
+
+  &:hover .serviceOverlay {
+    opacity: 1;
+  }
+
+  &:hover .serviceImg {
+    transform: scale(1.05);
+  }
+}
+
+.serviceImg {
+  width: 100%;
+  //   height: 300px;
+  border-radius: 16px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+
+  @media (max-width: 768px) {
+    height: 250px;
+  }
+}
+
+.serviceOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(82, 192, 187, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.viewMore {
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+  border: 2px solid white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: white;
+    color: $primary-green;
+  }
+}
+
+.serviceContent {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.serviceTitle {
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 2rem;
+  font-weight: 700;
+  color: $primary-black;
+  margin: 0;
+
+  @media (max-width: 768px) {
+    font-size: 1.75rem;
+  }
+}
+
+.serviceSubtitle {
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: $primary-green;
+  margin: 0;
+
+  @media (max-width: 768px) {
+    font-size: 1.125rem;
+  }
+}
+.serviceDescription {
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #64748b;
+  margin: 0;
+
+  @media (max-width: 768px) {
+    font-size: 1rem;
+  }
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 20px;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+}
+
+.featureItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #475569;
+  font-size: 0.875rem;
+}
+
+.checkIcon {
+  color: $primary-green;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.serviceLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: $primary-green;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+
+  &:hover {
+    color: $primary-orange;
+    transform: translateX(4px);
+  }
+
+  &::after {
+    content: "→";
+    transition: transform 0.3s ease;
+  }
+
+  &:hover::after {
+    transform: translateX(4px);
+  }
+}

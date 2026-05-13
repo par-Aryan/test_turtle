@@ -1,0 +1,255 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding-bottom: 70px;
+  font-family: "Euclid Circular A";
+}
+
+.colorpalette2SubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.colorpalette2Head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.colorpalette2HeadText {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.colorpalette2Num {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 144.444% */
+  text-transform: capitalize;
+}
+
+.colorpalette2Heading {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 1.04px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.colorpalette2Text {
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 163.636% */
+}
+
+.colorpalette2HeadBtns {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.colorpalette2Btn {
+  width: fit-content;
+  padding: 8px 20px;
+  border-radius: 10px;
+  background: #f5f5f5;
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px; /* 180% */
+  text-transform: capitalize;
+  border: none;
+}
+
+.colorpalette2BtmTwoImgDiv {
+  width: 100%;
+  display: flex;
+  gap: 38px;
+}
+
+.img {
+  width: 100%;
+  height: auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+}
+
+.colorpalette2BtmImgDiv {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .colorpalette2SubDiv {
+    gap: 45px;
+  }
+
+  .colorpalette2Heading {
+    font-size: 48px;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .colorpalette2Heading {
+    font-size: 40px;
+  }
+
+  .colorpalette2Text {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .colorpalette2SubDiv {
+    gap: 35px;
+  }
+
+  .colorpalette2Heading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .colorpalette2Btn {
+    padding: 10px 24px;
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .colorpalette2Heading {
+    font-size: 36px;
+    margin-bottom: 10px;
+  }
+
+  .colorpalette2Text {
+    font-size: 18px;
+  }
+
+  .colorpalette2SubDiv {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .colorpalette2Head {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .colorpalette2HeadText,
+  .colorpalette2HeadBtns {
+    width: 100%;
+  }
+
+  .colorpalette2Heading {
+    font-size: 36px;
+  }
+
+  .colorpalette2Btn {
+    padding: 8px 24px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .colorpalette2HeadBtns {
+    justify-content: flex-start;
+  }
+  .colorpalette2BtmTwoImgDiv {
+    img {
+      border-radius: 20px;
+    }
+  }
+  .colorpalette2BtmImgDiv {
+    img {
+      border-radius: 20px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .colorpalette2Heading {
+    font-size: 30px;
+  }
+
+  .colorpalette2Text {
+    font-size: 16px;
+  }
+
+  .colorpalette2BtmTwoImgDiv {
+    flex-direction: column;
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .colorpalette2Heading {
+    font-size: 24px;
+  }
+
+  .colorpalette2Text {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .colorpalette2Btn {
+    padding: 8px 22px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .colorpalette2BtmTwoImgDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+  .colorpalette2BtmImgDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+}

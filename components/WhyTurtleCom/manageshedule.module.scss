@@ -1,0 +1,395 @@
+.maindiv {
+  width: 100%;
+  height: auto;
+  margin-top: 100px;
+}
+
+.containerdiv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding-bottom: 50px;
+}
+
+.leftDiv {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+
+  h2 {
+    color: #000;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 68px;
+    text-transform: uppercase;
+  }
+
+  p {
+    color: #545454;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 25px;
+    letter-spacing: 0.36px;
+  }
+}
+
+.rightDiv {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  img {
+    max-width: 100%;
+  }
+}
+
+// card div
+
+.mainContentdiv {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding-bottom: 100px;
+  padding-top: 50px;
+}
+
+.cardcontentdiv {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: space-between;
+  text-align: center;
+  padding: 50px;
+  border-radius: 20px;
+  border: 1px solid #eee;
+  background: #fff;
+  border-radius: 8px;
+
+  h2 {
+    color: #171717;
+    text-align: center;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 423;
+    line-height: normal;
+    letter-spacing: -1.4px;
+    padding-bottom: 8px;
+  }
+
+  p {
+    color: #757575;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    letter-spacing: -0.32px;
+    max-width: 500px;
+    text-align: center;
+    margin: 0 auto;
+  }
+  button {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background: #000;
+    color: #fff;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.32px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+
+    &:hover {
+      transform: scale(1.05);
+    }
+  }
+}
+
+.imgDiv {
+  margin: 20px 0;
+
+  img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+}
+
+/* 1599px screens */
+@media screen and (max-width: 1599px) {
+  .maindiv {
+    margin-top: 80px;
+  }
+  .containerdiv {
+    gap: 30px;
+  }
+
+  .leftDiv {
+    h2 {
+      font-size: 44px;
+      line-height: 55px;
+    }
+
+    p {
+      font-size: 20px;
+      line-height: 25px;
+    }
+  }
+
+  .mainContentdiv {
+    gap: 40px;
+  }
+
+  .cardcontentdiv {
+    padding: 40px;
+
+    h2 {
+      font-size: 46px;
+    }
+
+    p {
+      font-size: 15px;
+    }
+
+    button {
+      font-size: 18px;
+    }
+  }
+}
+
+/* 1366px screens */
+@media screen and (max-width: 1366px) {
+  .containerdiv {
+    gap: 30px;
+  }
+
+  .leftDiv {
+    h2 {
+      font-size: 42px;
+      line-height: 55px;
+    }
+
+    p {
+      font-size: 19px;
+      line-height: 25px;
+    }
+  }
+
+  .mainContentdiv {
+    gap: 40px;
+    padding-top: 30px;
+  }
+
+  .cardcontentdiv {
+    padding: 40px;
+
+    h2 {
+      font-size: 35px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+
+    button {
+      font-size: 17px;
+    }
+  }
+}
+
+/* 1199px screens */
+@media screen and (max-width: 1199px) {
+  .containerdiv {
+    gap: 25px;
+  }
+
+  .leftDiv {
+    h2 {
+      font-size: 40px;
+      line-height: 55px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 25px;
+    }
+  }
+
+  .cardcontentdiv {
+    padding: 30px;
+    gap: 20px;
+
+    h2 {
+      font-size: 38px;
+    }
+
+    p {
+      font-size: 14px;
+    }
+
+    button {
+      font-size: 16px;
+    }
+  }
+}
+
+/* 1024px screens */
+@media screen and (max-width: 1024px) {
+  .maindiv {
+    margin-top: 80px;
+  }
+
+  .containerdiv {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .leftDiv {
+    h2 {
+      font-size: 36px;
+      line-height: 55px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 25px;
+    }
+  }
+
+  .mainContentdiv {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .cardcontentdiv {
+    padding: 25px;
+
+    h2 {
+      font-size: 40px;
+    }
+
+    p {
+      font-size: 13px;
+    }
+
+    button {
+      font-size: 15px;
+    }
+  }
+}
+
+/* 768px screens */
+@media screen and (max-width: 768px) {
+  .maindiv {
+    margin-top: 60px;
+  }
+
+  .containerdiv {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-bottom: 30px;
+  }
+
+  .leftDiv {
+    h2 {
+      font-size: 24px;
+      line-height: 35px;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 20px;
+    }
+  }
+
+  .mainContentdiv {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .imgDiv {
+    img {
+      max-width: 200px;
+    }
+  }
+
+  .cardcontentdiv {
+    padding: 20px;
+    gap: 10px;
+
+    h2 {
+      font-size: 28px;
+    }
+
+    p {
+      font-size: 12px;
+    }
+
+    button {
+      font-size: 14px;
+    }
+  }
+}
+
+/* 479px screens */
+@media screen and (max-width: 479px) {
+  .maindiv {
+    margin-top: 40px;
+  }
+
+  .containerdiv {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .leftDiv {
+    h2 {
+      font-size: 18px;
+      line-height: 30px;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 18px;
+    }
+  }
+
+  .imgDiv {
+    img {
+      max-width: 180px;
+    }
+  }
+
+  .mainContentdiv {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .cardcontentdiv {
+    padding: 15px;
+
+    h2 {
+      font-size: 22px;
+    }
+
+    p {
+      font-size: 11px;
+    }
+
+    button {
+      font-size: 12px;
+    }
+  }
+}

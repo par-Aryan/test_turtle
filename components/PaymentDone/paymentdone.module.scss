@@ -1,0 +1,674 @@
+.paymentMainDiv {
+  width: 100%;
+  height: auto;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  user-select: none;
+  -webkit-user-select: none;
+  // height: 100vh;
+  // margin-top: 88px;
+  //   border-bottom: 1px solid #c386c7;
+  // background: url("/paymentBg.png");
+  // background-size: 100% 100%;
+  // background-position: center;
+  // background-repeat: no-repeat;
+  // background-color: #0f0314;
+  background-image: url("/paybg.svg");
+  background-color: #edf4fd;
+  background-size: cover;
+  background-repeat: repeat;
+  animation: moveBackground 4s linear infinite;
+}
+
+@keyframes moveBackground {
+  from {
+    background-position: 0 0;
+  }
+
+  to {
+    background-position: 100% 0;
+  }
+}
+
+.paymentContainer {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 16px 50px;
+  height: 100vh;
+  // background-color: red;
+}
+
+.paymentSubDiv {
+  width: 100%;
+  height: auto;
+  // padding: 50px 0px;
+}
+
+.paymentFirstAnimation {
+  width: 100%;
+  height: auto;
+  padding: 50px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .paymentFirstAnimDiv {
+    max-width: 600px;
+    height: auto;
+    margin: 0 auto;
+  }
+}
+
+.paymentSecondImgText {
+  width: 100%;
+  height: auto;
+  padding: 50px 0px;
+  position: relative;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, 100%) !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .paymentImgTextSubDiv {
+    display: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    opacity: 0;
+    animation: fadeInImage 1.5s forwards ease !important;
+
+    .paymentImgTextImgDiv {
+      width: 70px;
+      height: 70px;
+
+      img {
+        width: 100%;
+        height: 100%;
+      }
+    }
+
+    .paymentImgTextTextDiv {
+      font-size: 31.175px;
+      font-style: normal;
+      font-weight: 600;
+      color: #000;
+      // font-family: "Product Sans", sans-serif;
+    }
+  }
+}
+
+@keyframes fadeInImage {
+  0% {
+    opacity: 0;
+    transform: scale(0, 0);
+  }
+
+  /* 50% {
+        opacity: 0.5;
+        transform: translateY(-50%);
+      } */
+  100% {
+    opacity: 1;
+    transform: scale(1.2, 1.2);
+  }
+}
+
+.paymentThirdMain {
+  width: 100%;
+  height: auto;
+  // padding: 50px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  // opacity: 0;
+  // animation: fadeInImage 1.5s forwards ease;
+  opacity: 0;
+  animation: fadeInDwn 1.5s forwards ease 1.5s;
+
+  .paymentThirdSub {
+    width: 560px;
+    max-width: 560px;
+    margin: 0 auto;
+    height: auto;
+    padding: 10px 20px;
+    // background-color: red;
+
+    .paymentThirdBtmMain {
+      width: 100%;
+      margin: 0 auto;
+      border-radius: 12px;
+      // background: #0E0C0D;
+      // background: url("/footer.webp");
+      background-size: 100% 100%;
+      background-repeat: no-repeat;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 35px;
+      padding: 32px 24px 24px 24px;
+      border-radius: 20px;
+      background: #fff;
+      box-shadow: 3px 3px 40px 0px rgba(30, 30, 30, 0.03);
+
+      .paymentThirdImgDiv {
+        width: 42px;
+        height: 42px;
+        margin-top: -10px;
+
+        img {
+          width: 100%;
+          height: 100%;
+        }
+      }
+
+      .paymentThirdBtmSub {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        // justify-content: center;
+        gap: 30px;
+
+        .paymentThirdBtmSub1 {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          gap: 15px;
+
+          h4 {
+            color: #000;
+            text-align: center;
+            // font-family: "Product Sans", sans-serif !important;
+            font-size: 22px;
+            font-style: normal;
+            font-weight: 600 !important;
+            line-height: 24px;
+            // color: red;
+          }
+
+          p {
+            text-align: center;
+            color: #9d9d9d;
+            // font-family: "Product Sans", sans-serif !important;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 24px;
+          }
+        }
+
+        .paymentinfoDiv {
+          width: 100%;
+
+          h3 {
+            color: #000;
+            // font-family: "Product Sans", sans-serif !important;
+            font-size: 42px;
+            font-style: normal;
+            font-weight: 700;
+            line-height: normal;
+            text-align: center;
+            padding-bottom: 8px;
+          }
+
+          p {
+            color: #9d9d9d;
+            text-align: center;
+            // font-family: "Product Sans", sans-serif !important;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 24px;
+            text-align: center;
+          }
+        }
+
+        .customerPaymentInfoMainDiv {
+          width: 100%;
+        }
+
+        .customerInfoMainDiv {
+          display: flex;
+          justify-content: space-between;
+          align-items: flex-start;
+          gap: 10px;
+          padding-bottom: 10px;
+        }
+
+        .customerinfoDiv {
+          padding: 16px;
+          border-radius: 6px;
+          background: #fafafa;
+          // background-color: red;
+          width: 50%;
+          // background-color: red;
+
+          h4 {
+            color: #9d9d9d;
+            // font-family: "Product Sans", sans-serif !important;
+            font-size: 14px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            padding-bottom: 10px;
+          }
+
+          p {
+            color: #252525;
+            // font-family: "Product Sans", sans-serif !important;
+            font-size: 16px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+          }
+        }
+
+        .homeLinkDiv {
+          color: #1976d2;
+          text-align: center;
+          // font-family: "Product Sans", sans-serif !important;
+          font-size: 16px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+          cursor: pointer;
+        }
+
+        .paymentThirdBtmSub2 {
+          width: 100%;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          // justify-content: center;
+          gap: 20px;
+
+          .paymentThirdBtmSub2Name,
+          .paymentThirdBtmSub2Id,
+          .paymentThirdBtmSub2Option,
+          .paymentThirdBtmSub2Type,
+          .paymentThirdBtmSub2PaidOn,
+          .paymentThirdBtmSub2Email {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+
+            p {
+              color: #fff;
+              // font-family: "League Spartan";
+              font-size: 18px;
+              font-style: normal;
+              font-weight: 300;
+              line-height: normal;
+              opacity: 0.6;
+              color: black;
+            }
+
+            span {
+              color: #fff;
+              text-align: right;
+              // font-family: "League Spartan";
+              font-size: 18px;
+              font-style: normal;
+              font-weight: 300;
+              line-height: normal;
+            }
+          }
+        }
+
+        .paymentThirdBtmSub3 {
+          width: 100%;
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          gap: 20px;
+
+          p {
+            color: #fff;
+            // font-family: "League Spartan";
+            font-size: 20px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 124%;
+            /* 24.8px */
+            opacity: 0.6;
+          }
+
+          span {
+            color: #fff;
+            text-align: right;
+            // font-family: "League Spartan";
+            font-size: 26px;
+            font-style: normal;
+            font-weight: 600;
+            line-height: normal;
+          }
+        }
+      }
+    }
+
+    .paymentThirdBtmRedirect {
+      width: 100%;
+      padding: 20px 0px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      background-color: red;
+      display: none;
+
+      p {
+        color: #fff;
+        // font-family: "League Spartan";
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        opacity: 0.6;
+        text-align: center;
+      }
+
+      span {
+        // font-family: "League Spartan";
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        color: blue;
+        // background: linear-gradient(
+        //   158deg,
+        //   #0049e7 -160.71%,
+        //   #b121c1 27.15%,
+        //   #fc7645 135.2%,
+        //   #fb4061 180%,
+        //   #fa1477 215.77%
+        // );
+        // // -webkit-linear-gradient(120deg, rgb(236 89 71 / 90%), rgb(158, 5, 112))
+        // -webkit-background-clip: text;
+        // -webkit-text-fill-color: transparent;
+        text-decoration-line: underline !important;
+        text-decoration: underline !important;
+        cursor: pointer;
+
+        hr {
+          background: linear-gradient(
+            158deg,
+            #0049e7 -160.71%,
+            #b121c1 27.15%,
+            #fc7645 135.2%,
+            #fb4061 180%,
+            #fa1477 215.77%
+          );
+          // border: 1.5px solid transparent;
+        }
+
+        &:hover {
+          transform: scale(1.05);
+        }
+      }
+    }
+  }
+}
+
+@keyframes fadeInDwn {
+  // 0% {
+  //     opacity: 0;
+  //     transform: translateY(0);
+  // }
+
+  // 100% {
+  //     opacity: 1;
+  //     transform: translateY(-20px);
+  // }
+  0% {
+    opacity: 0;
+    transform: translateY(100%);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translateY(50px);
+  }
+}
+
+@media only screen and (max-width: 1599px) {
+  .paymentContainer {
+    max-width: 1280px !important;
+    margin: 0 auto;
+  }
+
+  /* Check 1367px and add css here */
+}
+
+@media only screen and (max-width: 1366px) {
+  .paymentMainDiv {
+    animation: moveBackground 6s linear infinite;
+  }
+
+  .paymentContainer {
+    max-width: 1121px !important;
+    margin: 0 auto;
+  }
+
+  /* Check 1200px and add css here */
+}
+
+@media only screen and (max-width: 1199px) {
+  .paymentMainDiv {
+    animation: moveBackground 8s linear infinite;
+  }
+
+  .paymentContainer {
+    max-width: 940px !important;
+  }
+
+  /* Check 1025px and add css here */
+}
+
+@media only screen and (max-width: 1024px) {
+  .paymentContainer {
+    max-width: 100% !important;
+    padding: 0 30px;
+  }
+
+  /* Check 768px and add css here */
+}
+
+@media only screen and (max-width: 999px) {
+  .paymentMainDiv {
+    animation: moveBackground 10s linear infinite;
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .paymentMainDiv {
+    animation: moveBackground 12s linear infinite;
+  }
+
+  .paymentContainer {
+    padding: 0 20px;
+  }
+
+  /* Check 480px and add css here */
+}
+
+@media only screen and (max-width: 599px) {
+  .paymentContainer {
+    overflow-x: hidden;
+  }
+
+  .paymentThirdMain {
+    padding: 30px 0;
+  }
+
+  .paymentThirdSub {
+    .paymentThirdBtmMain {
+      .paymentThirdBtmSub {
+        gap: 15px !important;
+
+        .paymentThirdBtmSub1 {
+          gap: 10px !important;
+
+          h4 {
+            font-size: 20px !important;
+          }
+        }
+
+        .paymentinfoDiv {
+          h3 {
+            font-size: 30px !important;
+            padding-bottom: 5px !important;
+          }
+        }
+
+        .customerInfoMainDiv {
+          flex-direction: column;
+
+          .customerinfoDiv {
+            padding: 10px 12px;
+            border-radius: 6px;
+            background: #fafafa;
+            width: 100%;
+
+            h4 {
+              font-size: 14px;
+            }
+
+            p {
+              font-size: 15px;
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .paymentMainDiv {
+    animation: moveBackground 14s linear infinite;
+  }
+
+  .paymentContainer {
+    padding: 0 10px;
+  }
+
+  .paymentFirstAnimation {
+    width: 100%;
+    height: auto;
+    padding: 50px 0px;
+
+    .paymentFirstAnimDiv {
+      max-width: 500px;
+      height: auto;
+    }
+  }
+
+  .paymentSecondImgText {
+    width: 100%;
+    height: auto;
+    padding: 50px 0px;
+
+    .paymentImgTextSubDiv {
+      gap: 20px;
+      opacity: 0;
+      animation: fadeInImage 2.5s forwards ease !important;
+
+      .paymentImgTextImgDiv {
+        width: 60px;
+        height: 60px;
+      }
+
+      .paymentImgTextTextDiv {
+        font-size: 26px;
+      }
+    }
+  }
+
+  .paymentThirdMain {
+    .paymentThirdSub {
+      .paymentThirdBtmMain {
+        width: 100%;
+        gap: 25px;
+        padding: 20px;
+
+        // .paymentThirdImgDiv {
+        //   width: 65px;
+        //   height: 65px;
+        //   margin-top: -60px;
+        // }
+
+        .paymentThirdBtmSub {
+          gap: 30px;
+
+          .paymentThirdBtmSub1 {
+            gap: 15px;
+
+            h4 {
+              font-size: 20px;
+            }
+
+            p {
+              font-size: 16px;
+            }
+          }
+
+          .paymentThirdBtmSub2 {
+            gap: 16px;
+
+            .paymentThirdBtmSub2Name,
+            .paymentThirdBtmSub2Id,
+            .paymentThirdBtmSub2Option,
+            .paymentThirdBtmSub2Type,
+            .paymentThirdBtmSub2PaidOn,
+            .paymentThirdBtmSub2Email {
+              gap: 15px;
+
+              p {
+                font-size: 15px;
+              }
+
+              span {
+                font-size: 15px;
+              }
+            }
+          }
+
+          .paymentThirdBtmSub3 {
+            gap: 20px;
+
+            p {
+              font-size: 18px;
+            }
+
+            span {
+              font-size: 24px;
+            }
+          }
+        }
+      }
+
+      .paymentThirdBtmRedirect {
+        width: 100%;
+        padding: 20px 0px;
+        gap: 20px;
+
+        p {
+          font-size: 16px;
+          line-height: 1.5;
+        }
+
+        span {
+          font-size: 24px;
+        }
+      }
+    }
+  }
+}

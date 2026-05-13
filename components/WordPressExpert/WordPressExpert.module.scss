@@ -1,0 +1,44 @@
+// Theme Colors
+$primary-green: #52c0bb;
+$primary-orange: #ef6122;
+$primary-purple: #a898e3;
+$primary-blue: #4355a2;
+$primary-black: #191919;
+
+// Additional colors
+$light-gray: #f8fafc;
+$medium-gray: #64748b;
+$dark-gray: #1e293b;
+$white: #ffffff;
+
+.wordpressExpertContainer {
+  width: 100%;
+  min-height: 100vh;
+  color: $primary-black;
+}
+
+/* Global responsive utilities */
+@media (max-width: 768px) {
+  .wordpressExpertContainer {
+    overflow-x: hidden;
+  }
+}
+
+/* Common section spacing */
+.section {
+  padding: 80px 0;
+
+  @media (max-width: 768px) {
+    padding: 60px 0;
+  }
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+
+  @media (max-width: 768px) {
+    padding: 0 16px;
+  }
+}

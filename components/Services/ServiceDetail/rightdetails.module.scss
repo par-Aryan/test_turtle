@@ -1,0 +1,1348 @@
+// righ part start
+
+.rightSection {
+  // width: 520px;
+  width: 30%;
+  position: sticky;
+  height: fit-content;
+  top: 46px;
+  padding-bottom: 28px;
+}
+
+.rightSectionSticky {
+  top: 130px;
+}
+
+.pricingCard {
+  border-radius: 12px;
+  border: 1px solid #e6e6e6;
+  background: #fff;
+  overflow: hidden;
+}
+
+.pricingHeader {
+  // padding: 24px;
+  padding: 12px;
+
+  .price {
+    color: #090909;
+    font-size: 30px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 30px;
+    letter-spacing: 0.6px;
+    margin: 0 0 8px;
+  }
+
+  .saveText {
+    color: #545454;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.4px;
+    margin: 0;
+
+    span:nth-child(1) {
+      color: #545454;
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      letter-spacing: -0.4px;
+    }
+
+    .subscribeLink {
+      color: var(--Black, #090808);
+      font-size: 20px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      letter-spacing: -0.4px;
+      cursor: pointer;
+    }
+  }
+}
+
+.border {
+  padding-bottom: 25px;
+  width: 100%;
+  border-bottom: 1px solid #e7e7e7;
+}
+
+.saveText1 {
+  color: #545454;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.4px;
+  margin: 12px 0;
+  margin-top: 0;
+}
+
+.featuresSection {
+  padding: 0 24px 24px 24px;
+
+  .featuresList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+
+    .featuresTitle {
+      font-size: 16px;
+      font-weight: 700;
+      color: #404145;
+      margin: 0 0 16px;
+    }
+
+    .featureItem {
+      display: flex;
+      align-items: center;
+      margin-bottom: 12px;
+      color: #000;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+
+      .checkIcon {
+        margin-right: 12px;
+        flex-shrink: 0;
+      }
+    }
+  }
+}
+
+.featuresList {
+  overflow: hidden;
+}
+
+.featureItem {
+  opacity: 1;
+  max-height: 50px;
+  /* Adjust based on your content */
+  transform: translateY(0);
+  transition: all 0.3s ease-in-out;
+  margin-bottom: 8px;
+}
+
+.hiddenFeature {
+  opacity: 0;
+  max-height: 0;
+  transform: translateY(-10px);
+  margin-bottom: 0 !important;
+  padding: 0;
+}
+
+.subfeaturesSection {
+  display: flex;
+}
+
+// show  more / less
+
+.showMoreContainer {
+  display: flex;
+}
+
+.showMoreLess {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  cursor: pointer;
+  color: #1e88e5;
+  font-size: 16px;
+  font-weight: 500;
+  padding-bottom: 15px;
+  transition: all 0.2s ease;
+}
+
+.showMoreIcon {
+  font-size: 18px;
+  color: #212121;
+}
+
+.actionsSection {
+  padding: 0 24px 24px;
+
+  .shareRow {
+    display: flex;
+    justify-content: flex-start;
+    gap: 40px;
+    align-items: center;
+    margin-bottom: 20px;
+
+    .shareButton {
+      background: none;
+      border: none;
+      border-radius: 4px;
+      color: #000;
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+      text-decoration-line: underline;
+      cursor: pointer;
+
+      &:hover {
+        border-radius: 8px;
+        background: #f5f5f5;
+      }
+    }
+
+    .couponWrapper {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+
+      .couponCheckboxContainer {
+        input {
+          margin-right: 8px;
+        }
+      }
+
+      .couponLabel {
+        color: #000;
+        font-size: 18px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        text-decoration-line: underline;
+        cursor: pointer;
+      }
+
+      .infoIcon {
+        cursor: pointer;
+
+        img {
+          margin-top: 3px;
+        }
+      }
+    }
+  }
+
+  // copenPopup styles
+
+  .couponContainer {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .inputcoupon {
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-radius: 10px;
+    border: 1px solid var(--Gray-02, #eee);
+    background: var(--Gray-01, #f5f5f5);
+    padding: 6px;
+  }
+
+  .couponField {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    background: transparent;
+    outline: none;
+    color: #9e9e9e;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: 0.32px;
+  }
+
+  .couponcopyButton {
+    position: relative;
+    padding: 10px 16px;
+
+    border-radius: 8px;
+    background: #212121;
+    color: #fff;
+    font-size: 16px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .deliveryInfo {
+    text-align: center;
+    margin-bottom: 20px;
+
+    .deliveryDay {
+      color: var(--Black, #090808);
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      text-transform: capitalize;
+    }
+
+    .deliveryDate {
+      color: rgba(66, 66, 66, 0.8);
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      text-transform: capitalize;
+    }
+  }
+
+  .messageButton {
+    width: 100%;
+    padding: 14px 26px;
+
+    color: white;
+    border: none;
+    border-radius: 8px;
+    background: #191919;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all ease-in-out 0.2s;
+    margin-bottom: 16px;
+    cursor: pointer;
+  }
+
+  .wishlistButton {
+    width: 100%;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    color: #191919;
+    border: 1px solid #191919;
+    border-radius: 8px;
+    background: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all ease-in-out 0.2s;
+    margin-bottom: 16px;
+    cursor: pointer;
+
+    img {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  .guaranteeText {
+    text-align: center;
+    color: var(--Gray-07, #616161);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 24px;
+  }
+
+  .sellerStats {
+    display: flex;
+    // justify-content: space-between;
+    margin-bottom: 16px;
+
+    .statItem {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 11px 14px;
+      text-align: center;
+
+      .statIcon {
+        margin-bottom: 8px;
+      }
+
+      .statValue {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3px;
+        color: #090808;
+        text-align: center;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        text-transform: capitalize;
+        margin-bottom: 4px;
+      }
+
+      .statLabel {
+        color: #090808;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        text-transform: capitalize;
+        line-height: 1.2;
+      }
+    }
+  }
+
+  .consultationButton {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #bdbdbd;
+    cursor: pointer;
+    color: #090808;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.32px;
+
+    span {
+      color: #090808;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: normal;
+      letter-spacing: 0.32px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1599px) {
+  .pricingHeader {
+    // padding: 18px;
+    padding: 12px;
+
+    .price {
+      font-size: 26px;
+    }
+
+    .saveText {
+      font-size: 18px;
+    }
+  }
+
+  .featuresSection {
+    padding: 0 18px 18px 18px;
+
+    .featuresTitle {
+      font-size: 14px;
+    }
+
+    .featureItem {
+      font-size: 16px;
+    }
+
+    .featuresList {
+      .featureItem {
+        font-size: 16px;
+      }
+    }
+  }
+
+  .actionsSection {
+    padding: 0 18px 18px 18px;
+
+    .shareRow {
+      gap: 20px;
+
+      .shareButton {
+        font-size: 16px;
+      }
+
+      .couponWrapper {
+        .couponLabel {
+          font-size: 16px;
+        }
+
+        .infoIcon {
+          margin-top: 5px;
+
+          img {
+            width: 16px;
+            height: 16px;
+          }
+        }
+      }
+    }
+
+    .couponField {
+      font-size: 15px;
+    }
+
+    .couponcopyButton {
+      font-size: 15px;
+      padding: 8px 12px;
+    }
+
+    .inputcoupon {
+      padding: 3px;
+    }
+
+    .deliveryInfo {
+      .deliveryDay {
+        font-size: 16px;
+      }
+
+      .deliveryDate {
+        font-size: 16px;
+      }
+    }
+
+    .messageButton {
+      font-size: 16px;
+      padding: 12px 20px;
+    }
+
+    .wishlistButton {
+      font-size: 16px;
+      padding: 10px 20px;
+    }
+
+    .guaranteeText {
+      margin-bottom: 16px;
+    }
+
+    .sellerStats {
+      margin-bottom: 8px;
+
+      .statItem {
+        padding: 7px 0px;
+
+        .statValue {
+          font-size: 14px;
+        }
+
+        .statLabel {
+          font-size: 14px;
+        }
+      }
+    }
+
+    .consultationButton {
+      padding: 12px 20px;
+      gap: 6px;
+
+      img {
+        width: 16px;
+        height: 16px;
+      }
+
+      span {
+        font-size: 16px;
+      }
+    }
+  }
+}
+
+/* For screens with a max-width of 1366px */
+@media only screen and (max-width: 1366px) {
+  .pricingHeader {
+    // padding: 18px;
+    padding: 9px;
+
+    .price {
+      font-size: 24px;
+    }
+
+    .saveText {
+      font-size: 16px;
+    }
+  }
+
+  .featuresSection {
+    padding: 0 18px 18px 18px;
+
+    .featuresTitle {
+      font-size: 12px;
+    }
+
+    .featureItem {
+      font-size: 14px;
+    }
+
+    .featuresList {
+      .featureItem {
+        font-size: 14px;
+      }
+    }
+  }
+
+  .actionsSection {
+    padding: 0 18px 18px 18px;
+
+    .shareRow {
+      gap: 18px;
+
+      .shareButton {
+        font-size: 14px;
+      }
+
+      .couponWrapper {
+        .couponLabel {
+          font-size: 14px;
+        }
+
+        .infoIcon {
+          margin-top: 5px;
+
+          img {
+            width: 14px;
+            height: 14px;
+          }
+        }
+      }
+    }
+
+    .couponField {
+      font-size: 14px;
+    }
+
+    .couponcopyButton {
+      font-size: 14px;
+      padding: 8px 12px;
+    }
+
+    .inputcoupon {
+      padding: 3px;
+    }
+
+    .deliveryInfo {
+      .deliveryDay {
+        font-size: 14px;
+      }
+
+      .deliveryDate {
+        font-size: 14px;
+      }
+    }
+
+    .messageButton {
+      font-size: 14px;
+      padding: 12px 20px;
+    }
+
+    .wishlistButton {
+      font-size: 14px;
+      padding: 10px 20px;
+
+      img {
+        width: 16px;
+        height: 16px;
+      }
+    }
+
+    .guaranteeText {
+      margin-bottom: 16px;
+    }
+
+    .sellerStats {
+      margin-bottom: 16px;
+
+      .statItem {
+        padding: 7px 0px;
+
+        .statValue {
+          font-size: 12px;
+        }
+
+        .statLabel {
+          font-size: 12px;
+        }
+      }
+    }
+
+    .consultationButton {
+      padding: 12px 20px;
+      gap: 6px;
+
+      img {
+        width: 14px;
+        height: 14px;
+      }
+
+      span {
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+/* For screens with a max-width of 1199px */
+@media only screen and (max-width: 1199px) {
+  .rightSection {
+    display: none;
+  }
+
+  .pricingHeader {
+    padding: 9px;
+
+    .price {
+      font-size: 22px;
+    }
+
+    .saveText {
+      font-size: 14px;
+    }
+  }
+
+  .featuresSection {
+    padding: 0 16px 16px 16px;
+
+    .featuresTitle {
+      font-size: 12px;
+    }
+
+    .featureItem {
+      font-size: 14px;
+    }
+
+    .featuresList {
+      .featureItem {
+        font-size: 14px;
+      }
+    }
+  }
+
+  .actionsSection {
+    padding: 0 16px 16px 16px;
+
+    .shareRow {
+      gap: 16px;
+
+      .shareButton {
+        font-size: 14px;
+      }
+
+      .couponWrapper {
+        .couponLabel {
+          font-size: 14px;
+        }
+
+        .infoIcon {
+          margin-top: 5px;
+
+          img {
+            width: 14px;
+            height: 14px;
+          }
+        }
+      }
+    }
+
+    .couponField {
+      font-size: 14px;
+    }
+
+    .couponcopyButton {
+      font-size: 14px;
+      padding: 8px 12px;
+    }
+
+    .inputcoupon {
+      padding: 3px;
+    }
+
+    .deliveryInfo {
+      .deliveryDay {
+        font-size: 14px;
+      }
+
+      .deliveryDate {
+        font-size: 14px;
+      }
+    }
+
+    .messageButton {
+      font-size: 14px;
+      padding: 12px 20px;
+    }
+
+    .guaranteeText {
+      margin-bottom: 16px;
+    }
+
+    .sellerStats {
+      margin-bottom: 16px;
+
+      .statItem {
+        padding: 7px 0px;
+
+        .statValue {
+          font-size: 12px;
+        }
+
+        .statLabel {
+          font-size: 12px;
+        }
+      }
+    }
+
+    .consultationButton {
+      padding: 12px 20px;
+      gap: 6px;
+
+      img {
+        width: 14px;
+        height: 14px;
+      }
+
+      span {
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+/* For screens with a max-width of 1024px */
+@media only screen and (max-width: 1024px) {
+  .pricingHeader {
+    // padding: 14px;
+    padding: 7px;
+
+    .price {
+      font-size: 20px;
+    }
+
+    .saveText {
+      font-size: 12px;
+    }
+  }
+
+  .featuresSection {
+    padding: 0 14px 14px 14px;
+
+    .featuresTitle {
+      font-size: 12px;
+    }
+
+    .featureItem {
+      font-size: 12px;
+    }
+
+    .featuresList {
+      .featureItem {
+        font-size: 12px;
+      }
+    }
+  }
+
+  .actionsSection {
+    padding: 0 14px 14px 14px;
+
+    .shareRow {
+      gap: 14px;
+
+      .shareButton {
+        font-size: 12px;
+      }
+
+      .couponWrapper {
+        .couponLabel {
+          font-size: 12px;
+        }
+
+        .infoIcon {
+          margin-top: 5px;
+
+          img {
+            width: 12px;
+            height: 12px;
+          }
+        }
+      }
+    }
+
+    .couponField {
+      font-size: 12px;
+    }
+
+    .couponcopyButton {
+      font-size: 12px;
+      padding: 6px 10px;
+    }
+
+    .inputcoupon {
+      padding: 2px;
+    }
+
+    .deliveryInfo {
+      .deliveryDay {
+        font-size: 12px;
+      }
+
+      .deliveryDate {
+        font-size: 12px;
+      }
+    }
+
+    .messageButton {
+      font-size: 12px;
+      padding: 10px 16px;
+    }
+
+    .guaranteeText {
+      margin-bottom: 14px;
+    }
+
+    .sellerStats {
+      margin-bottom: 14px;
+
+      .statItem {
+        padding: 6px 0px;
+
+        .statValue {
+          font-size: 10px;
+        }
+
+        .statLabel {
+          font-size: 10px;
+        }
+      }
+    }
+
+    .consultationButton {
+      padding: 10px 16px;
+      gap: 4px;
+
+      img {
+        width: 12px;
+        height: 12px;
+      }
+
+      span {
+        font-size: 12px;
+      }
+    }
+  }
+}
+
+/* For screens with a max-width of 767px */
+@media only screen and (max-width: 767px) {
+  .pricingHeader {
+    // padding: 12px;
+    padding: 7px;
+
+    .price {
+      font-size: 18px;
+    }
+
+    .saveText {
+      font-size: 12px;
+    }
+  }
+
+  .featuresSection {
+    padding: 0 12px 12px 12px;
+
+    .featuresTitle {
+      font-size: 10px;
+    }
+
+    .featureItem {
+      font-size: 10px;
+    }
+
+    .featuresList {
+      .featureItem {
+        font-size: 10px;
+      }
+    }
+  }
+
+  .actionsSection {
+    padding: 0 12px 12px 12px;
+
+    .shareRow {
+      gap: 12px;
+
+      .shareButton {
+        font-size: 10px;
+      }
+
+      .couponWrapper {
+        .couponLabel {
+          font-size: 10px;
+        }
+
+        .infoIcon {
+          margin-top: 5px;
+
+          img {
+            width: 10px;
+            height: 10px;
+          }
+        }
+      }
+    }
+
+    .couponField {
+      font-size: 10px;
+    }
+
+    .couponcopyButton {
+      font-size: 10px;
+      padding: 6px 8px;
+    }
+
+    .inputcoupon {
+      padding: 2px;
+    }
+
+    .deliveryInfo {
+      .deliveryDay {
+        font-size: 10px;
+      }
+
+      .deliveryDate {
+        font-size: 10px;
+      }
+    }
+
+    .messageButton {
+      font-size: 10px;
+      padding: 8px 14px;
+    }
+
+    .guaranteeText {
+      margin-bottom: 12px;
+    }
+
+    .sellerStats {
+      margin-bottom: 12px;
+
+      .statItem {
+        padding: 6px 0px;
+
+        .statValue {
+          font-size: 8px;
+        }
+
+        .statLabel {
+          font-size: 8px;
+        }
+      }
+    }
+
+    .consultationButton {
+      padding: 8px 14px;
+      gap: 4px;
+
+      img {
+        width: 10px;
+        height: 10px;
+      }
+
+      span {
+        font-size: 10px;
+      }
+    }
+  }
+}
+
+/* For screens with a max-width of 479px */
+@media only screen and (max-width: 479px) {
+  .pricingHeader {
+    // padding: 10px;
+    padding: 5px;
+
+    .price {
+      font-size: 16px;
+    }
+
+    .saveText {
+      font-size: 10px;
+    }
+  }
+
+  .featuresSection {
+    padding: 0 10px 10px 10px;
+
+    .featuresTitle {
+      font-size: 8px;
+    }
+
+    .featureItem {
+      font-size: 8px;
+    }
+
+    .featuresList {
+      .featureItem {
+        font-size: 8px;
+      }
+    }
+  }
+
+  .actionsSection {
+    padding: 0 10px 10px 10px;
+
+    .shareRow {
+      gap: 10px;
+
+      .shareButton {
+        font-size: 8px;
+      }
+
+      .couponWrapper {
+        .couponLabel {
+          font-size: 8px;
+        }
+
+        .infoIcon {
+          margin-top: 5px;
+
+          img {
+            width: 8px;
+            height: 8px;
+          }
+        }
+      }
+    }
+
+    .couponField {
+      font-size: 8px;
+    }
+
+    .couponcopyButton {
+      font-size: 8px;
+      padding: 4px 6px;
+    }
+
+    .inputcoupon {
+      padding: 1px;
+    }
+
+    .deliveryInfo {
+      .deliveryDay {
+        font-size: 8px;
+      }
+
+      .deliveryDate {
+        font-size: 8px;
+      }
+    }
+
+    .messageButton {
+      font-size: 8px;
+      padding: 6px 12px;
+    }
+
+    .guaranteeText {
+      margin-bottom: 10px;
+    }
+
+    .sellerStats {
+      margin-bottom: 10px;
+
+      .statItem {
+        padding: 5px 0px;
+
+        .statValue {
+          font-size: 6px;
+        }
+
+        .statLabel {
+          font-size: 6px;
+        }
+      }
+    }
+
+    .consultationButton {
+      padding: 6px 12px;
+      gap: 2px;
+
+      img {
+        width: 8px;
+        height: 8px;
+      }
+
+      span {
+        font-size: 8px;
+      }
+    }
+  }
+}
+
+// Updated SharePopup styles
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999; // Increased z-index
+  backdrop-filter: blur(2px); // Optional: adds blur effect
+}
+
+// Add this new overlay class
+.popupOverlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: 1;
+}
+
+.popupContent {
+  position: relative; // Important: makes it stack above overlay
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  width: 523px;
+  max-width: 90vw; // Responsive width
+  padding: 24px;
+  border-radius: 20px;
+  z-index: 2; // Higher than overlay
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2); // Better shadow
+
+  .popupHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+
+  p {
+    color: #000;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.4px;
+    margin: 0; // Remove default margin
+  }
+}
+
+.closeButton {
+  cursor: pointer;
+  padding: 4px; // Add padding for better click area
+  border-radius: 4px;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: #f5f5f5;
+  }
+}
+
+// Additional styles to prevent content overflow
+.inputContainer {
+  width: 100%;
+  max-width: 600px;
+  padding: 15px 0 0 0;
+}
+
+.inputWrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background: #f5f5f5;
+  border-radius: 10px;
+  padding: 8px;
+}
+
+.inputField {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 16px;
+  color: #212121;
+}
+
+.copyButton {
+  position: relative;
+  padding: 10px 16px;
+  border-radius: 8px;
+  background: #212121;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background: #333;
+  }
+}
+
+.socialShareSection {
+  margin-top: 20px;
+  padding-top: 20px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.shareViaText {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.socialButtons {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.socialButton {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 20px;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+  text-decoration: none;
+
+  &:hover {
+    transform: scale(1.1);
+    opacity: 0.9;
+  }
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+// Mobile responsive styles
+@media only screen and (max-width: 768px) {
+  .popupContent {
+    width: 90vw;
+    max-width: 400px;
+    padding: 20px;
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .inputField {
+    font-size: 14px;
+  }
+
+  .copyButton {
+    font-size: 14px;
+    padding: 8px 12px;
+  }
+}

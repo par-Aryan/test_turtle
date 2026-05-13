@@ -1,0 +1,7 @@
+<svg width="74" height="74" viewBox="0 0 74 74" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle opacity="0.18" cx="37" cy="37" r="37" fill="black" fill-opacity="0.3"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M37 55.375C47.1483 55.375 55.375 47.1483 55.375 37C55.375 26.8518 47.1483 18.625 37 18.625C26.8518 18.625 18.625 26.8518 18.625 37C18.625 47.1483 26.8518 55.375 37 55.375Z" fill="white"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M27.8125 42.6875H37V51.4375L27.8125 42.6875Z" fill="#0055FF"/>
+<path d="M37 33.9375H27.8125V42.6875H46.1875L37 33.9375Z" fill="#00AAFF"/>
+<path d="M27.8125 25.1875L37 33.9375H46.1875V25.1875H27.8125Z" fill="#88DDFF"/>
+</svg>

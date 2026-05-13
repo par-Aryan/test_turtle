@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Generate Earth Texture</title>
+</head>
+
+<body>
+    <h2>Earth Texture Generator</h2>
+    <canvas id="earthCanvas" width="2048" height="1024" style="max-width: 100%; border: 1px solid #ccc;"></canvas>
+    <br><br>
+    <button onclick="downloadTexture()">Download as world.topo.jpg</button>
+
+    <script>
+        const canvas = document.getElementById('earthCanvas');
+        const ctx = canvas.getContext('2d');
+
+        function generateEarthTexture() {
+            // Create gradient for ocean/land
+            const gradient = ctx.createLinearGradient(0, 0, canvas.width, 0);
+            gradient.addColorStop(0, '#1a365d'); // Deep ocean
+            gradient.addColorStop(0.15, '#2563eb'); // Ocean blue
+            gradient.addColorStop(0.25, '#16a34a'); // Land green
+            gradient.addColorStop(0.35, '#ca8a04'); // Desert
+            gradient.addColorStop(0.45, '#16a34a'); // Land green
+            gradient.addColorStop(0.55, '#2563eb'); // Ocean blue
+            gradient.addColorStop(0.7, '#16a34a'); // Land green
+            gradient.addColorStop(0.8, '#ca8a04'); // Desert
+            gradient.addColorStop(0.9, '#16a34a'); // Land green
+            gradient.addColorStop(1, '#1a365d'); // Deep ocean
+
+            ctx.fillStyle = gradient;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Add vertical gradient for poles
+            const vertGradient = ctx.createLinearGradient(0, 0, 0, canvas.height);
+            vertGradient.addColorStop(0, 'rgba(255,255,255,0.3)'); // Arctic white
+            vertGradient.addColorStop(0.2, 'rgba(255,255,255,0)');
+            vertGradient.addColorStop(0.8, 'rgba(255,255,255,0)');
+            vertGradient.addColorStop(1, 'rgba(255,255,255,0.3)'); // Antarctic white
+
+            ctx.fillStyle = vertGradient;
+            ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+            // Add some cloud-like patterns
+            for (let i = 0; i < 1000; i++) {
+                const x = Math.random() * canvas.width;
+                const y = Math.random() * canvas.height;
+                const size = Math.random() * 20 + 5;
+                const alpha = Math.random() * 0.3;
+
+                ctx.fillStyle = `rgba(255,255,255,${alpha})`;
+                ctx.beginPath();
+                ctx.arc(x, y, size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            // Add some landmass-like shapes
+            for (let i = 0; i < 50; i++) {
+                const x = Math.random() * canvas.width;
+                const y = Math.random() * canvas.height;
+                const width = Math.random() * 200 + 50;
+                const height = Math.random() * 100 + 30;
+
+                if (Math.random() > 0.6) { // Land
+                    ctx.fillStyle = `rgba(34, 139, 34, ${Math.random() * 0.8 + 0.2})`;
+                } else { // Ocean
+                    ctx.fillStyle = `rgba(30, 144, 255, ${Math.random() * 0.5 + 0.3})`;
+                }
+
+                ctx.fillRect(x, y, width, height);
+            }
+
+            console.log('Earth texture generated!');
+        }
+
+        function downloadTexture() {
+            const link = document.createElement('a');
+            link.download = 'world.topo.jpg';
+            link.href = canvas.toDataURL('image/jpeg', 0.9);
+            link.click();
+        }
+
+        // Generate the texture when page loads
+        generateEarthTexture();
+    </script>
+</body>
+
+</html>

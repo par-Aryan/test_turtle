@@ -1,0 +1,72 @@
+.mainchatBot {
+  width: 100%;
+  // height: 100vh;
+  overflow: hidden;
+  position: relative;
+  border-radius: 8px;
+  //   padding: 0 50px;
+}
+
+.containerchatBot {
+  width: 100%;
+  // height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+// .mainDiv {
+//   width: 100%;
+//   height: 100%;
+// }
+
+.subchatBot {
+  display: flex;
+  // background-color: red;
+  width: 100%;
+  gap: 30px;
+  justify-content: space-between;
+  height: calc(100vh - 90px);
+  animation: fadeInAnimation 1s cubic-bezier(0.4, 0, 0.2, 1);
+  animation-iteration-count: 1;
+  padding: 10px 10px 0 10px;
+}
+
+@keyframes fadeInAnimation {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@media only screen and (max-width: 1599px) {
+  .subchatBot {
+    height: calc(100vh - 111px);
+  }
+}
+
+@media only screen and (max-width: 1366px) {
+  .subchatBot {
+    height: calc(100vh - 113px);
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .subchatBot {
+    height: calc(100vh - 82px);
+  }
+}
+@media only screen and (max-width: 767px) {
+  .subchatBot {
+    height: calc(100svh - 84px);
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .subchatBot {
+    height: calc(100svh - 84px);
+  }
+}

@@ -1,0 +1,485 @@
+// Theme Colors
+$primary-green: #52c0bb;
+$primary-orange: #ef6122;
+$primary-purple: #a898e3;
+$primary-blue: #4355a2;
+$primary-black: #191919;
+
+.pricingSection {
+  padding: 120px 0;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+  position: relative;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: radial-gradient(
+        circle at 20% 80%,
+        rgba(82, 192, 187, 0.05) 0%,
+        transparent 50%
+      ),
+      radial-gradient(
+        circle at 80% 20%,
+        rgba(67, 85, 162, 0.05) 0%,
+        transparent 50%
+      );
+    pointer-events: none;
+  }
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 20px;
+  position: relative;
+  z-index: 1;
+
+  @media (max-width: 768px) {
+    padding: 0 16px;
+  }
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 80px;
+
+  @media (max-width: 768px) {
+    margin-bottom: 60px;
+  }
+}
+
+.badge {
+  margin-bottom: 16px;
+
+  span {
+    background: linear-gradient(135deg, $primary-green, $primary-blue);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.875rem;
+    font-weight: 600;
+  }
+}
+
+.sectionTitle {
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: $primary-black;
+  margin: 0 0 24px 0;
+
+  @media (max-width: 768px) {
+    font-size: 2.25rem;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 1.875rem;
+  }
+}
+
+.highlight {
+  color: $primary-green;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, $primary-green, $primary-blue);
+    border-radius: 2px;
+  }
+}
+
+.sectionDescription {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: #64748b;
+  max-width: 700px;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    font-size: 1rem;
+  }
+}
+
+.pricingTabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 60px;
+  background: white;
+  border-radius: 50px;
+  padding: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 60px;
+
+  @media (max-width: 768px) {
+    flex-wrap: wrap;
+    border-radius: 20px;
+    gap: 8px;
+  }
+}
+
+.tabButton {
+  flex: 1;
+  background: transparent;
+  border: none;
+  padding: 16px 24px;
+  border-radius: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #64748b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  position: relative;
+
+  @media (max-width: 768px) {
+    flex: 1 1 calc(50% - 4px);
+    padding: 12px 16px;
+    font-size: 0.875rem;
+  }
+
+  &:hover {
+    color: $primary-green;
+    background: rgba(82, 192, 187, 0.1);
+  }
+
+  &.active {
+    background: linear-gradient(135deg, $primary-green, $primary-blue);
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(82, 192, 187, 0.3);
+  }
+}
+
+.tabIcon {
+  font-size: 1.25rem;
+}
+
+.pricingGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 32px;
+  margin-bottom: 80px;
+
+  @media (max-width: 768px) {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    margin-bottom: 60px;
+  }
+}
+
+.pricingCard {
+  background: white;
+  border-radius: 24px;
+  padding: 40px;
+  position: relative;
+  border: 2px solid #e2e8f0;
+  transition: all 0.3s ease;
+  overflow: hidden;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, $primary-green, $primary-blue);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+    transform-origin: left;
+  }
+
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.15);
+    border-color: $primary-green;
+
+    &::before {
+      transform: scaleX(1);
+    }
+
+    .selectButton {
+      background: linear-gradient(135deg, $primary-green, $primary-blue);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 30px rgba(82, 192, 187, 0.4);
+    }
+  }
+
+  &.popular {
+    border-color: $primary-green;
+    transform: scale(1.05);
+    box-shadow: 0 15px 50px rgba(82, 192, 187, 0.2);
+
+    &::before {
+      transform: scaleX(1);
+    }
+
+    .selectButton {
+      background: linear-gradient(135deg, $primary-green, $primary-blue);
+    }
+  }
+
+  @media (max-width: 768px) {
+    padding: 32px 24px;
+
+    &.popular {
+      transform: none;
+    }
+  }
+}
+
+.cardBadge {
+  position: absolute;
+  top: -1px;
+  right: 32px;
+  background: linear-gradient(135deg, $primary-orange, #ff6b35);
+  color: white;
+  padding: 8px 20px;
+  border-radius: 0 0 20px 20px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  z-index: 2;
+}
+
+.cardHeader {
+  margin-bottom: 32px;
+}
+
+.tierName {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: $primary-black;
+  margin: 0 0 12px 0;
+}
+
+.tierDescription {
+  font-size: 1rem;
+  color: #64748b;
+  margin: 0 0 24px 0;
+  line-height: 1.5;
+}
+
+.priceSection {
+  margin-bottom: 32px;
+}
+
+.priceContainer {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.currentPrice {
+  font-size: 3rem;
+  font-weight: 700;
+  color: $primary-green;
+  line-height: 1;
+
+  @media (max-width: 768px) {
+    font-size: 2.5rem;
+  }
+}
+
+.originalPrice {
+  font-size: 1.25rem;
+  color: #94a3b8;
+  text-decoration: line-through;
+}
+
+.priceNote {
+  font-size: 0.875rem;
+  color: #64748b;
+}
+
+.featuresSection {
+  margin-bottom: 32px;
+}
+
+.featuresTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: $primary-black;
+  margin: 0 0 16px 0;
+}
+
+.featuresList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.featureItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.5;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.checkIcon {
+  color: $primary-green;
+  font-weight: bold;
+  font-size: 1rem;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.deliverablesSection {
+  margin-bottom: 32px;
+}
+
+.deliverablesTitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: $primary-black;
+  margin: 0 0 16px 0;
+}
+
+.deliverablesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.deliverableTag {
+  background: rgba(82, 192, 187, 0.1);
+  color: $primary-green;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid rgba(82, 192, 187, 0.2);
+}
+
+.selectButton {
+  width: 100%;
+  background: $primary-black;
+  color: white;
+  border: none;
+  padding: 16px 24px;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  &:hover {
+    background: linear-gradient(135deg, $primary-green, $primary-blue);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 30px rgba(82, 192, 187, 0.4);
+  }
+}
+
+.buttonIcon {
+  font-size: 1.25rem;
+  transition: transform 0.3s ease;
+}
+
+.selectButton:hover .buttonIcon {
+  transform: translateX(4px);
+}
+
+.guaranteeSection {
+  display: flex;
+  justify-content: center;
+}
+
+.guaranteeCard {
+  background: white;
+  border-radius: 24px;
+  padding: 48px;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  border: 2px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 32px;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    padding: 32px 24px;
+    gap: 24px;
+    text-align: center;
+  }
+}
+
+.guaranteeIcon {
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.guaranteeContent {
+  flex: 1;
+}
+
+.guaranteeTitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: $primary-black;
+  margin: 0 0 12px 0;
+}
+
+.guaranteeText {
+  font-size: 1rem;
+  color: #64748b;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.guaranteeStats {
+  display: flex;
+  gap: 24px;
+  flex-shrink: 0;
+
+  @media (max-width: 768px) {
+    justify-content: center;
+  }
+}
+
+.statItem {
+  text-align: center;
+}
+
+.statNumber {
+  display: block;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: $primary-green;
+  line-height: 1;
+  margin-bottom: 4px;
+}
+
+.statLabel {
+  font-size: 0.875rem;
+  color: #64748b;
+  font-weight: 500;
+}

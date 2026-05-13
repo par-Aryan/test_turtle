@@ -1,0 +1,134 @@
+.main {
+  margin: 100px auto;
+  padding: 20px;
+}
+
+.card {
+  width: 50%;
+  margin: 0 auto;
+  box-sizing: border-box;
+  height: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: #fff;
+  transition: outline 0.3s ease;
+
+  &:hover {
+    box-shadow: 0px 4px 32px 0px rgba(0, 0, 0, 0.04);
+  }
+}
+
+.cardHead {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.head {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+  border-radius: 6px;
+
+  p {
+    color: #201915;
+    text-align: center;
+    padding: 7px 0px;
+    font-family: "Euclid Circular A";
+    font-size: 13px;
+    font-weight: 400;
+    letter-spacing: -0.26px;
+    text-transform: uppercase;
+    background: #fafafa;
+  }
+}
+
+.body {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  h3 {
+    color: #000;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 26px;
+    font-weight: 600;
+  }
+
+  span {
+    color: #757575;
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: -0.36px;
+  }
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-top: 50px;
+}
+
+.foot_heading {
+  p {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.36px;
+  }
+}
+
+.platform_content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+.platform {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  text-align: start;
+
+  p {
+    color: #212121;
+    font-family: "Euclid Circular A";
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: -0.28px;
+  }
+}
+
+.platform img {
+  width: 17px;
+  height: 20px;
+}
+
+@media only screen and (max-width: 1024px) {
+  .card {
+    width: 100%;
+  }
+  .body {
+    h3 {
+      font-size: 22px;
+    }
+    span {
+      font-size: 16px;
+    }
+  }
+}

@@ -1,0 +1,1688 @@
+{
+  "All": [
+    {
+      "title": "Web Layout / Content Organization",
+      "description": "Provide a comprehensive plan for the website\u2019s layout, outlining the major content sections on each page to facilitate a logical and easy-to-follow user flow throughout the site.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "web-layout-content-organization"
+    },
+    {
+      "title": "Website Wireframe",
+      "description": "Design a wireframe to map out key content sections and ensure an intuitive user flow across pages.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "website-wireframe"
+    },
+    {
+      "title": "SaaS Application",
+      "description": "Form a cohesive and intuitive structure for the SaaS application, focusing on key elements such as user dashboards, navigation, and core features.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "saas-application"
+    },
+    {
+      "title": "Mobile Application Wireframe",
+      "description": "Design a mobile wireframe outlining key screens, navigation, and UI elements, optimizing for intuitive flow and seamless user experience.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "mobile-application-wireframe"
+    }
+  ],
+  "Ui Design": [
+    {
+      "title": "Home Page Layout",
+      "description": "Design a clean and engaging layout for the homepage, focusing on intuitive navigation, key content placement, and user engagement to drive conversions.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        }
+      ],
+      "url": "home-page-layout"
+    },
+    {
+      "title": "Internal Pages UI Design",
+      "description": "Craft well-structured, functional interfaces for internal pages, focusing on ease of use, smooth navigation, and clear content hierarchy to enhance the user experience within the platform.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        }
+      ],
+      "url": "internal-pages-ui-design"
+    },
+    {
+      "title": "Landing Page Design",
+      "description": "Craft an engaging and visually compelling landing page that immediately captures attention, conveys key messaging, and encourages user interaction. ",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        }
+      ],
+      "url": "landing-page-design"
+    },
+    {
+      "title": "Website UI Design",
+      "description": "Outline a user-centric interface layout for the website, ensuring seamless navigation and a visually appealing design. Focus on intuitive structure, effective use of colors, typography, and content alignment.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        }
+      ],
+      "url": "website-ui-design"
+    },
+    {
+      "title": "Mobile Application UI Design",
+      "description": "Structure a user-friendly mobile interface with optimized navigation, clear visual hierarchy, and responsive design for a smooth mobile experience.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        }
+      ],
+      "url": "mobile-application-ui-design"
+    }
+  ],
+  "Graphic Design": [
+    {
+      "title": "Brand Identity",
+      "description": "Shape a distinctive and cohesive brand identity that communicates company\u2019s essence.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Octopus",
+          "image": "/scope/octopus.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "brand-identity"
+    },
+    {
+      "title": "Logo Design",
+      "description": "Create a unique and memorable logo that embodies brand\u2019s essence. ",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Adobe Photoshop",
+          "image": "/scope/adobeps.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "logo-design"
+    },
+    {
+      "title": "Flyer And Brochure Design",
+      "description": "Design eye-catching flyers and brochures that effectively communicate message.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Canva",
+          "image": "/scope/canva.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "image": "/scope/adobeps.png"
+        },
+        {
+          "name": "Illustrator",
+          "image": "/scope/illustrator.png"
+        }
+      ],
+      "url": "flyer-and-brochure-design"
+    },
+    {
+      "title": "Book Cover And Page Design",
+      "description": "Design striking book covers and well-structured page layouts that capture the essence of the content.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Canva",
+          "image": "/scope/canva.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "image": "/scope/adobeps.png"
+        },
+        {
+          "name": "Illustrator",
+          "image": "/scope/illustrator.png"
+        }
+      ],
+      "url": "book-cover-and-page-design"
+    },
+    {
+      "title": "Presentation Design",
+      "description": "Create visually engaging and impactful presentations that effectively communicate ideas.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "PowerPoint",
+          "image": "/scope/powerpoint.png"
+        },
+        {
+          "name": "Google Slides",
+          "image": "/scope/slides.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Canva",
+          "image": "/scope/canva.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "presentation-design"
+    },
+    {
+      "title": "Social Media Posts",
+      "description": "Design captivating social media posts that engage audiences and drive interaction.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Canva",
+          "image": "/scope/canva.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "image": "/scope/adobeps.png"
+        },
+        {
+          "name": "Illustrator",
+          "image": "/scope/illustrator.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "social-media-posts"
+    },
+    {
+      "title": "Social Media Ads",
+      "description": "Craft an eye-catching ad image tailored for diverse social media channels, designed to capture attention and deliver a clear message.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Canva",
+          "image": "/scope/canva.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "image": "/scope/adobeps.png"
+        },
+        {
+          "name": "Illustrator",
+          "image": "/scope/illustrator.png"
+        }
+      ],
+      "url": "social-media-ads"
+    },
+    {
+      "title": "Banner Ads",
+      "description": "Create striking banner ads that grab attention and communicate key messages clearly, driving engagement and action.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "PowerPoint",
+          "image": "/scope/powerpoint.png"
+        },
+        {
+          "name": "Google Slides",
+          "image": "/scope/slides.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Canva",
+          "image": "/scope/canva.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "banner-ads"
+    },
+    {
+      "title": "Web Page Graphics",
+      "description": "Design engaging web page graphics that enhance visual appeal and support content.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Canva",
+          "image": "/scope/canva.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "image": "/scope/adobeps.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Illustrator",
+          "image": "/scope/illustrator.png"
+        }
+      ],
+      "url": "web-page-graphics"
+    },
+    {
+      "title": "Packaging Design",
+      "description": "Create innovative packaging designs that stand out on shelves and reflect the brand\u2019s identity.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Canva",
+          "image": "/scope/canva.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Adobe Photoshop",
+          "image": "/scope/adobeps.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Illustrator",
+          "image": "/scope/illustrator.png"
+        }
+      ],
+      "url": "packaging-design"
+    },
+    {
+      "title": "Email Newsletter Template",
+      "description": "Design visually appealing email newsletter templates that enhance readability and engagement.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "PowerPoint",
+          "image": "/scope/powerpoint.png"
+        },
+        {
+          "name": "Google Slides",
+          "image": "/scope/slides.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "email-newsletter-template"
+    }
+  ],
+  "Video & Animation": [
+    {
+      "title": "Website Motion Visuals",
+      "description": "Design captivating motion visuals for websites that boost user interaction and engagement.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Adobe After Effects",
+          "image": "/scope/aftereffects.png"
+        },
+        {
+          "name": "Lottie",
+          "image": "/scope/lottie.png"
+        }
+      ],
+      "url": "website-motion-visuals"
+    },
+    {
+      "title": "App Motion Visuals",
+      "description": "Craft engaging motion visuals for apps that enhance user experience through smooth animations and intuitive transitions.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Adobe After Effects",
+          "image": "/scope/aftereffects.png"
+        },
+        {
+          "name": "Lottie",
+          "image": "/scope/lottie.png"
+        }
+      ],
+      "url": "app-motion-visuals"
+    },
+    {
+      "title": "Social Ads Animations",
+      "description": "Design captivating animated social ads that grab attention, spark interest, and drive higher engagement.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Adobe After Effects",
+          "image": "/scope/aftereffects.png"
+        },
+        {
+          "name": "Canva",
+          "image": "/scope/canva.png"
+        }
+      ],
+      "url": "social-ads-animations"
+    },
+    {
+      "title": "Video Editing",
+      "description": "Edit raw footage into polished videos with smooth transitions and dynamic effects to create engaging content.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Adobe After Effects",
+          "image": "/scope/aftereffects.png"
+        },
+        {
+          "name": "Adobe Premiere Pro",
+          "image": "/scope/premierepro.png"
+        }
+      ],
+      "url": "video-editing"
+    }
+  ],
+  "Development": [
+    {
+      "title": "Home Page Development",
+      "description": "Develop a responsive home page with clear navigation, fast load times, and engaging elements for an optimal user experience.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "PageFly",
+          "image": "/scope/pagefly.png"
+        },
+        {
+          "name": "Avada",
+          "image": "/scope/avada.png"
+        },
+        {
+          "name": "Divi",
+          "image": "/scope/divi.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot.png"
+        }
+      ],
+      "url": "home-page-development"
+    },
+    {
+      "title": "Additional Web Page Development",
+      "description": "Develop additional web pages as needed, tailored to match the site\u2019s design and functionality seamlessly.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "PageFly",
+          "image": "/scope/pagefly.png"
+        },
+        {
+          "name": "Avada",
+          "image": "/scope/avada.png"
+        },
+        {
+          "name": "Divi",
+          "image": "/scope/divi.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot.png"
+        }
+      ],
+      "url": "additional-web-page-development"
+    },
+    {
+      "title": "One-Page Site Development",
+      "description": "Build one-page site with smooth navigation and focused content, designed for simplicity and quick user engagement.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "PageFly",
+          "image": "/scope/pagefly.png"
+        },
+        {
+          "name": "Avada",
+          "image": "/scope/avada.png"
+        },
+        {
+          "name": "Divi",
+          "image": "/scope/divi.png"
+        },
+        {
+          "name": "ClickFunnels",
+          "image": "/scope/clickfunnels.png"
+        },
+        {
+          "name": "SwipePages",
+          "image": "/scope/swipecages.png"
+        },
+        {
+          "name": "Unbounce",
+          "image": "/scope/unbounce.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot.png"
+        }
+      ],
+      "url": "one-page-site-development"
+    },
+    {
+      "title": "Mega Menu Development",
+      "description": "Improve navigation with advanced, feature-rich menus designed to enhance user engagement on websites and applications.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "PageFly",
+          "image": "/scope/pagefly.png"
+        },
+        {
+          "name": "Avada",
+          "image": "/scope/avada.png"
+        },
+        {
+          "name": "Divi",
+          "image": "/scope/divi.png"
+        }
+      ],
+      "url": "mega-menu-development"
+    },
+    {
+      "title": "Product Page Build",
+      "description": "Construct detailed product pages with optimized layouts, engaging visuals, and user-friendly features to enhance the shopping experience and drive conversions.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "PageFly",
+          "image": "/scope/pagefly.png"
+        },
+        {
+          "name": "Avada",
+          "image": "/scope/avada.png"
+        },
+        {
+          "name": "Divi",
+          "image": "/scope/divi.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "WooCommerce",
+          "image": "/scope/woocommerce.png"
+        }
+      ],
+      "url": "product-page-build"
+    },
+    {
+      "title": "Collection Page Development",
+      "description": "Create organized collection pages with intuitive layouts and easy navigation to enhance product discovery.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "PageFly",
+          "image": "/scope/pagefly.png"
+        },
+        {
+          "name": "Avada",
+          "image": "/scope/avada.png"
+        },
+        {
+          "name": "Divi",
+          "image": "/scope/divi.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "WooCommerce",
+          "image": "/scope/woocommerce.png"
+        }
+      ],
+      "url": "collection-page-development"
+    },
+    {
+      "title": "Personalized Web Animations",
+      "description": "Develop custom web animations that enhance interactivity and user experience with smooth transitions and engaging effects.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "PageFly",
+          "image": "/scope/pagefly.png"
+        },
+        {
+          "name": "Avada",
+          "image": "/scope/avada.png"
+        },
+        {
+          "name": "Divi",
+          "image": "/scope/divi.png"
+        }
+      ],
+      "url": "personalized-web-animations"
+    },
+    {
+      "title": "Email Template Development",
+      "description": "Develop responsive and visually appealing email templates, optimized for all devices, ensuring clear messaging and enhanced user engagement.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "HTML",
+          "image": "/scope/html.png"
+        },
+        {
+          "name": "MailChimp",
+          "image": "/scope/mailchimp.png"
+        },
+        {
+          "name": "ActiveCampaign",
+          "image": "/scope/activecampaign.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot.png"
+        }
+      ],
+      "url": "email-template-development"
+    }
+  ],
+  "Maintenance": [
+    {
+      "title": "Content & Design Enhancements",
+      "description": "Enhance website content and design to optimize user experience, functionality, and visual appeal.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot.png"
+        }
+      ],
+      "url": "content---design-enhancements"
+    },
+    {
+      "title": "Bug Resolution & Fixes",
+      "description": "Identify and resolve website bugs, ensuring smooth functionality and enhancing user experience by addressing errors and technical issues promptly.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot.png"
+        }
+      ],
+      "url": "bug-resolution---fixes"
+    },
+    {
+      "title": "Plugin Version Updates",
+      "description": "Keep plugins up-to-date with the latest versions to ensure compatibility, enhance security, and improve website functionality.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        }
+      ],
+      "url": "plugin-version-updates"
+    },
+    {
+      "title": "Site Protection Setup",
+      "description": "Implement essential security measures to safeguard the website from threats and ensure data protection.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Sucuri",
+          "image": "/scope/sucuri.png"
+        },
+        {
+          "name": "iThemes",
+          "image": "/scope/ithemes.png"
+        }
+      ],
+      "url": "site-protection-setup"
+    },
+    {
+      "title": "Website Malware Repair",
+      "description": "Detect and eliminate malicious code to safeguard the website, restore functionality, and protect sensitive data from potential threats.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Sucuri",
+          "image": "/scope/sucuri.png"
+        }
+      ],
+      "url": "website-malware-repair"
+    },
+    {
+      "title": "Integration Configuration",
+      "description": "Connect external tools to the website, ensuring seamless functionality and consistent branding.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Calendly",
+          "image": "/scope/calendly.png"
+        },
+        {
+          "name": "MailChimp",
+          "image": "/scope/mailchimp.png"
+        },
+        {
+          "name": "ActiveCampaign",
+          "image": "/scope/activecampaign.png"
+        },
+        {
+          "name": "OptinMonster",
+          "image": "/scope/optinmonster.png"
+        },
+        {
+          "name": "Intercom",
+          "image": "/scope/intercom.png"
+        },
+        {
+          "name": "Crisp Chat",
+          "image": "/scope/crispchat.png"
+        },
+        {
+          "name": "Typeform",
+          "image": "/scope/typeform.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot.png"
+        }
+      ],
+      "url": "integration-configuration"
+    },
+    {
+      "title": "Blog Post Updates",
+      "description": "Publish and manage new blog content to keep the website engaging and up-to-date with fresh insights.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot.png"
+        }
+      ],
+      "url": "blog-post-updates"
+    },
+    {
+      "title": "Performance Optimization",
+      "description": "Enhance website performance by improving load times, responsiveness, and overall user experience.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "ManageWP",
+          "image": "/scope/managewp.png"
+        },
+        {
+          "name": "All in One WP Migration",
+          "image": "/scope/allinone.png"
+        },
+        {
+          "name": "Updraft",
+          "image": "/scope/updraft.png"
+        }
+      ],
+      "url": "performance-optimization"
+    },
+    {
+      "title": "Broken Link Detection",
+      "description": "Detect and resolve broken links to enhance website navigation, prevent user frustration, and improve overall site performance.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        }
+      ],
+      "url": "broken-link-detection"
+    },
+    {
+      "title": "Google Analytics Implementation",
+      "description": "Integrate Google Analytics to track website performance, user behavior, and key metrics for data-driven insights.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Google Analytics",
+          "image": "/scope/google-analytics.png"
+        }
+      ],
+      "url": "google-analytics-implementation"
+    },
+    {
+      "title": "Google Search Console Configuration",
+      "description": "Set up Google Search Console to monitor website performance, track search visibility, and optimize SEO strategies.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Google Search Console",
+          "image": "/scope/google-search-console.png"
+        }
+      ],
+      "url": "google-search-console-configuration"
+    },
+    {
+      "title": "Google Tag Manager Implementation",
+      "description": "Integrate Google Tag Manager to streamline tracking and manage marketing tags without modifying the website code.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Google Tag Manager",
+          "image": "/scope/google-tag-manager.png"
+        }
+      ],
+      "url": "google-tag-manager-implementation"
+    },
+    {
+      "title": "Sales Funnel Analytics",
+      "description": "Implement sales funnel analytics to track user progression, identify drop-off points, and optimize conversion rates.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Google Analytics",
+          "image": "/scope/google-analytics.png"
+        }
+      ],
+      "url": "sales-funnel-analytics"
+    },
+    {
+      "title": "Facebook Pixel Configuration",
+      "description": "Set up Facebook Pixel to track user interactions, optimize ad campaigns, and measure conversions for better marketing insights.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Meta",
+          "image": "/scope/meta.png"
+        },
+        {
+          "name": "Google Tag Manager",
+          "image": "/scope/google-tag-manager.png"
+        }
+      ],
+      "url": "facebook-pixel-configuration"
+    },
+    {
+      "title": "Payment Gateway Setup",
+      "description": "Integrate a secure payment gateway to enable seamless transactions and ensure smooth payment processing on the website.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Stripe",
+          "image": "/scope/stripe.png"
+        },
+        {
+          "name": "Paypal",
+          "image": "/scope/paypal.png"
+        },
+        {
+          "name": "Samcart",
+          "image": "/scope/samcart.png"
+        }
+      ],
+      "url": "payment-gateway-setup"
+    },
+    {
+      "title": "Cookie Consent Integration",
+      "description": "Integrate cookie consent banners to ensure compliance with data protection laws and enhance user trust through transparent consent management.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        }
+      ],
+      "url": "cookie-consent-integration"
+    },
+    {
+      "title": "Server Management",
+      "description": "Ensure optimal server performance with regular monitoring, updates, and proactive maintenance to prevent downtime and enhance reliability.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        }
+      ],
+      "url": "server-management"
+    }
+  ],
+  "SEO": [
+    {
+      "title": "SEO Metadata & Title Tag Update",
+      "description": "Optimize SEO metadata and title tags to boost search rankings, improve visibility, and drive more relevant traffic to your website.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        }
+      ],
+      "url": "seo-metadata---title-tag-update"
+    },
+    {
+      "title": "Alt Tag Refinement",
+      "description": "Refine image alt tags to enhance accessibility, improve SEO performance, and provide better context for search engines and users with visual impairments.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        }
+      ],
+      "url": "alt-tag-refinement"
+    },
+    {
+      "title": "SEO Technical Enhancements",
+      "description": "Implement technical SEO improvements to address site issues, optimize crawling and indexing, and enhance overall website performance for better search engine rankings.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        }
+      ],
+      "url": "seo-technical-enhancements"
+    }
+  ],
+  "Hosting": [
+    {
+      "title": "Hosting Troubleshooting",
+      "description": "Identify and resolve hosting-related issues to ensure optimal website performance, uptime, and reliability, improving user experience and site accessibility.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        }
+      ],
+      "url": "hosting-troubleshooting"
+    },
+    {
+      "title": "Site Relocation",
+      "description": "Seamlessly transfer your website to a new hosting environment, ensuring minimal downtime and maintaining functionality throughout the process.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        }
+      ],
+      "url": "site-relocation"
+    },
+    {
+      "title": "DNS Configuration",
+      "description": "Configure domain name system (DNS) settings to ensure seamless website access, fast loading times, and proper routing of traffic to your site.",
+      "averageTurnaround": "2-3 Days Estimated Turnaround",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        }
+      ],
+      "url": "dns-configuration"
+    }
+  ],
+  "Website": [
+    {
+      "title": "Template-Driven Business Website",
+      "description": "Create a professional business website using pre-designed templates that can be customized to suit brand identity and specific business needs.",
+      "averageTurnaround": "Template Design",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        }
+      ],
+      "url": "template-driven-business-website"
+    },
+    {
+      "title": "Custom-Built Business Website",
+      "description": "Develop a fully customized business website tailored to meet specific brand needs, functionality, and user experience goals, ensuring a unique and professional online presence.",
+      "averageTurnaround": "CUSTOM DESIGN",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "custom-built-business-website"
+    },
+    {
+      "title": "Template-Driven E-commerce Website",
+      "description": "Build a cost-effective e-commerce site using a pre-designed template with essential features like product listings and secure checkout.",
+      "averageTurnaround": "Template Design",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "template-driven-e-commerce-website"
+    },
+    {
+      "title": "Custom-Built E-commerce Platform",
+      "description": "Develop a fully customized e-commerce platform tailored to business needs, offering unique features, seamless user experience, and scalable solutions for growth.",
+      "averageTurnaround": "CUSTOM DESIGN",
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Shopify",
+          "image": "/scope/shopify.png"
+        },
+        {
+          "name": "Hubspot CMS",
+          "image": "/scope/hubspot-cms.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "custom-built-e-commerce-platform"
+    }
+  ],
+  "Funnels": [
+    {
+      "title": "Template-Driven Sales Funnel",
+      "description": "Leverage pre-designed templates to build an efficient sales funnel, streamlining user flow and enhancing conversion rates at each stage.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Unbounce",
+          "image": "/scope/unbounce.png"
+        },
+        {
+          "name": "ClickFunnels",
+          "image": "/scope/clickfunnels.png"
+        }
+      ],
+      "url": "template-driven-sales-funnel"
+    },
+    {
+      "title": "Custom Sales Funnel",
+      "description": "Create a personalized sales funnel designed to match unique business goals, ensuring smooth customer journeys and optimized conversions at every stage.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "SwipePages",
+          "image": "/scope/swipepages.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Unbounce",
+          "image": "/scope/unbounce.png"
+        },
+        {
+          "name": "ClickFunnels",
+          "image": "/scope/clickfunnels.png"
+        }
+      ],
+      "url": "custom-sales-funnel"
+    }
+  ],
+  "Marketplace": [
+    {
+      "title": "Template-Driven Marketplace Platform",
+      "description": "Create a ready-to-launch marketplace platform using pre-designed templates, ensuring quick setup and seamless user experience while offering essential features for buyers and sellers.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "WooCommerce",
+          "image": "/scope/woocommerce.png"
+        }
+      ],
+      "url": "template-driven-marketplace-platform"
+    },
+    {
+      "title": "Custom Marketplace Platform",
+      "description": "Create a unique marketplace platform tailored to specific business needs, offering seamless user experiences, personalized features, and custom functionality that aligns with your brand and customer expectations.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "WooCommerce",
+          "image": "/scope/woocommerce.png"
+        }
+      ],
+      "url": "custom-marketplace-platform"
+    }
+  ],
+  "Portal": [
+    {
+      "title": "Template-Driven Membership Portal",
+      "description": "Create a streamlined membership portal using pre-designed templates, offering easy access to exclusive content, resources, and member benefits.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Memberpress",
+          "image": "/scope/memberpress.png"
+        },
+        {
+          "name": "Memberful",
+          "image": "/scope/memberful.png"
+        },
+        {
+          "name": "Memberstack",
+          "image": "/scope/memberstack.png"
+        }
+      ],
+      "url": "template-driven-membership-portal"
+    },
+    {
+      "title": "Custom Membership Platform",
+      "description": "Create a personalized membership platform that offers seamless access, exclusive content, and user-friendly management features, tailored to enhance member engagement and retention.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Memberpress",
+          "image": "/scope/memberpress.png"
+        },
+        {
+          "name": "Memberful",
+          "image": "/scope/memberful.png"
+        },
+        {
+          "name": "Memberstack",
+          "image": "/scope/memberstack.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        }
+      ],
+      "url": "custom-membership-platform"
+    },
+    {
+      "title": "Template-Driven Client Portal",
+      "description": "Design an intuitive client portal using customizable templates that ensure smooth navigation and enhance user experience.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Memberpress",
+          "image": "/scope/memberpress.png"
+        },
+        {
+          "name": "Memberful",
+          "image": "/scope/memberful.png"
+        },
+        {
+          "name": "Memberstack",
+          "image": "/scope/memberstack.png"
+        }
+      ],
+      "url": "template-driven-client-portal"
+    },
+    {
+      "title": "Custom Client Portal",
+      "description": "Create a secure, tailored client portal for easy access, communication, and collaboration, designed to meet specific needs.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Memberpress",
+          "image": "/scope/memberpress.png"
+        },
+        {
+          "name": "Memberful",
+          "image": "/scope/memberful.png"
+        },
+        {
+          "name": "Memberstack",
+          "image": "/scope/memberstack.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        }
+      ],
+      "url": "custom-client-portal"
+    }
+  ],
+  "Directory Site": [
+    {
+      "title": "Template-Driven Directory Platform",
+      "description": "Leverage customizable templates to create an organized, user-friendly directory platform, enhancing navigation and accessibility for users.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        }
+      ],
+      "url": "template-driven-directory-platform"
+    },
+    {
+      "title": "Custom Directory Platform",
+      "description": "Create a fully personalized directory platform that meets specific business needs, offering an intuitive interface and seamless navigation for users to easily search and access information.",
+      "averageTurnaround": null,
+      "platforms": [
+        {
+          "name": "Wordpress",
+          "image": "/scope/wordpress.png"
+        },
+        {
+          "name": "Webflow",
+          "image": "/scope/webflow.png"
+        },
+        {
+          "name": "Elementor",
+          "image": "/scope/elementor.png"
+        },
+        {
+          "name": "Figma",
+          "image": "/scope/figma.png"
+        },
+        {
+          "name": "Adobe XD",
+          "image": "/scope/adobexd.png"
+        }
+      ],
+      "url": "custom-directory-platform"
+    }
+  ]
+}

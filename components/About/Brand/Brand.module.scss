@@ -1,0 +1,118 @@
+.maincon {
+  margin-top: 0px;
+  padding-bottom: 100px;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.mobilemaindivs {
+  display: flex;
+  flex-direction: column;
+  gap: 90px;
+}
+
+.mobilelogoGrid {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+}
+.mobileoverlayContainer {
+  position: relative;
+  overflow: hidden;
+  margin-right: 98px;
+  max-width: 310px;
+}
+
+.mobilelogo {
+  display: block;
+  width: 100%;
+  max-height: 61px;
+  z-index: 2;
+  position: relative;
+  cursor: pointer;
+}
+
+@media only screen and (max-width: 1600px) {
+  .maincon {
+    padding-bottom: 100px;
+  }
+
+  .mobilemaindivs {
+    gap: 90px;
+  }
+
+  .mobileoverlayContainer {
+    margin-right: 90px;
+    max-width: 280px;
+  }
+}
+
+@media only screen and (max-width: 1330px) {
+  .maincon {
+    padding-bottom: 100px;
+  }
+
+  .mobilemaindivs {
+    gap: 90px;
+  }
+
+  .mobileoverlayContainer {
+    margin-right: 80px;
+    max-width: 250px;
+  }
+}
+
+@media only screen and (max-width: 1330px) {
+  .maincon {
+    padding-bottom: 80px;
+  }
+
+  .mobilemaindivs {
+    gap: 80px;
+  }
+
+  .mobileoverlayContainer {
+    margin-right: 70px;
+    max-width: 230px;
+  }
+}
+
+@media only screen and (max-width: 1000px) {
+  .maincon {
+    padding-bottom: 80px;
+  }
+
+  .mobilemaindivs {
+    gap: 70px;
+  }
+
+  .mobileoverlayContainer {
+    margin-right: 60px;
+    max-width: 200px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .maincon {
+    padding-bottom: 80px;
+  }
+
+  .mobilemaindivs {
+    gap: 60px;
+  }
+
+  .mobileoverlayContainer {
+    margin-right: 50px;
+    max-width: 180px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .mobilemaindivs {
+    gap: 50px;
+  }
+
+  .mobileoverlayContainer {
+    margin-right: 40px;
+    max-width: 160px;
+  }
+}

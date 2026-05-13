@@ -1,0 +1,454 @@
+.celebrationsAndPerks {
+  width: 100%;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1600px;
+  margin: 0 auto;
+  width: 85%;
+}
+
+.sectionHeader {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.sectionTitle {
+  color: #0a0a0a;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.sectionSubtitle {
+  color: #616161c4;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  margin: 0 auto;
+  max-width: 1200px;
+  line-height: 1.6;
+}
+
+.filterTabs {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 50px;
+  flex-wrap: wrap;
+}
+
+.filterBtn {
+  padding: 12px 24px;
+  border: 2px solid #e2e8f0;
+  background: white;
+  color: #4a5568;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.filterBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-color: #667eea;
+}
+
+.filterBtn.active {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-color: transparent;
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+}
+
+.photoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.photoCard {
+  cursor: pointer;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.photoCard:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.photoWrapper {
+  position: relative;
+  aspect-ratio: 4/3;
+  overflow: hidden;
+}
+
+.photoWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.photoCard:hover .photoWrapper img {
+  transform: scale(1.1);
+}
+
+.photoOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.8) 0%,
+    rgba(0, 0, 0, 0.4) 60%,
+    transparent 100%
+  );
+  padding: 30px 25px 25px;
+  transform: translateY(20px);
+  opacity: 0;
+  transition: all 0.4s ease;
+}
+
+.photoCard:hover .photoOverlay {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.photoContent h3 {
+  color: white;
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.photoContent p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 12px;
+}
+
+.categoryTag {
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  backdrop-filter: blur(10px);
+}
+
+.categoryTag.celebration {
+  background: rgba(255, 107, 107, 0.2);
+  color: #ff6b6b;
+  border: 1px solid rgba(255, 107, 107, 0.3);
+}
+
+.categoryTag.perk {
+  background: rgba(74, 222, 128, 0.2);
+  color: #4ade80;
+  border: 1px solid rgba(74, 222, 128, 0.3);
+}
+
+/* Modal Styles */
+.photoModal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  padding: 20px;
+  backdrop-filter: blur(5px);
+}
+
+.modalContent {
+  background: white;
+  border-radius: 20px;
+  max-width: 800px;
+  max-height: 90vh;
+  overflow: auto;
+  position: relative;
+  animation: modalSlideIn 0.3s ease;
+}
+
+@keyframes modalSlideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.modalClose {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  font-size: 1.5rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1001;
+  transition: all 0.3s ease;
+}
+
+.modalClose:hover {
+  background: rgba(0, 0, 0, 0.8);
+  transform: scale(1.1);
+}
+
+.modalContent img {
+  width: 100%;
+  height: auto;
+  border-radius: 20px 20px 0 0;
+}
+
+.modalInfo {
+  padding: 30px;
+}
+
+.modalInfo h3 {
+  font-size: 1.8rem;
+  color: #2d3748;
+  margin-bottom: 12px;
+  font-weight: 700;
+}
+
+.modalInfo p {
+  font-size: 1.1rem;
+  color: #4a5568;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+// Responsive design
+@media screen and (max-width: 1600px) {
+  .container {
+    width: 88%;
+  }
+
+  .sectionTitle {
+    font-size: 40px;
+  }
+
+  .sectionSubtitle {
+    font-size: 18px;
+  }
+
+  .photoCard:hover .photoWrapper img {
+    transform: scale(1.08);
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .celebrationsAndPerks {
+    padding: 60px 0;
+  }
+
+  .sectionTitle {
+    font-size: 36px;
+  }
+
+  .sectionSubtitle {
+    font-size: 16px;
+  }
+
+  .sectionHeader {
+    margin-bottom: 50px;
+  }
+
+  .photoGrid {
+    gap: 20px;
+  }
+
+  .filterBtn {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+  }
+
+  .photoContent h3 {
+    font-size: 1.2rem;
+  }
+
+  .photoContent p {
+    font-size: 0.9rem;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .sectionTitle {
+    font-size: 32px;
+  }
+
+  .sectionSubtitle {
+    font-size: 15px;
+  }
+
+  .photoGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+  }
+
+  .filterTabs {
+    gap: 8px;
+    margin-bottom: 40px;
+  }
+
+  .photoContent h3 {
+    font-size: 1.1rem;
+  }
+
+  .photoContent p {
+    font-size: 0.85rem;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .celebrationsAndPerks {
+    padding: 50px 0;
+  }
+
+  .sectionTitle {
+    font-size: 28px;
+  }
+
+  .sectionSubtitle {
+    font-size: 14px;
+  }
+
+  .sectionHeader {
+    margin-bottom: 40px;
+  }
+
+  .photoGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .filterTabs {
+    gap: 8px;
+  }
+
+  .filterBtn {
+    padding: 10px 18px;
+    font-size: 0.9rem;
+  }
+
+  .photoOverlay {
+    opacity: 1;
+    transform: translateY(0);
+    background: linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.9) 0%,
+      rgba(0, 0, 0, 0.6) 70%,
+      transparent 100%
+    );
+  }
+
+  .modalContent {
+    margin: 10px;
+    max-height: 95vh;
+  }
+
+  .modalInfo {
+    padding: 20px;
+  }
+
+  .modalInfo h3 {
+    font-size: 1.5rem;
+  }
+
+  .modalInfo p {
+    font-size: 1rem;
+  }
+}
+
+@media screen and (max-width: 490px) {
+  .celebrationsAndPerks {
+    padding: 40px 0;
+  }
+
+  .sectionTitle {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+  }
+
+  .sectionSubtitle {
+    font-size: 14px;
+  }
+
+  .sectionHeader {
+    margin-bottom: 30px;
+  }
+
+  .photoGrid {
+    gap: 14px;
+  }
+
+  .filterTabs {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .filterBtn {
+    min-width: 120px;
+    padding: 8px 16px;
+    font-size: 0.85rem;
+  }
+
+  .photoContent h3 {
+    font-size: 1rem;
+  }
+
+  .photoContent p {
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+
+  .categoryTag {
+    font-size: 0.7rem;
+    padding: 4px 8px;
+  }
+
+  .modalInfo {
+    padding: 18px;
+  }
+
+  .modalInfo h3 {
+    font-size: 1.3rem;
+  }
+
+  .modalInfo p {
+    font-size: 0.9rem;
+  }
+}

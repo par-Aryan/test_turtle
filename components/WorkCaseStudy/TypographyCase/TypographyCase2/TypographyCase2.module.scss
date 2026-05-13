@@ -1,0 +1,255 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding-bottom: 70px;
+  font-family: "Euclid Circular A";
+}
+
+.typography2SubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.typography2Head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.typography2HeadText {
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.typography2Num {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px; /* 144.444% */
+  text-transform: capitalize;
+}
+
+.typography2Heading {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 1.04px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.typography2Text {
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 36px;
+}
+
+.typography2HeadBtns {
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 20px;
+}
+
+.typography2Btn {
+  width: fit-content;
+  padding: 8px 20px;
+  border-radius: 10px;
+  background: #f5f5f5;
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 28px; /* 180% */
+  text-transform: capitalize;
+  border: none;
+}
+
+.typography2BtmTwoImgDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 38px;
+}
+
+.imgRow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 50% 1fr;
+  gap: 38px;
+}
+
+// .img{
+//   width: 100%;
+//   height: auto;
+
+//   img{
+//     width: 100%;
+//     height: 100%;
+
+//   }
+// }
+
+.typography2BtmImgDiv {
+  width: 100%;
+  height: auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .typography2SubDiv {
+    gap: 45px;
+  }
+
+  .typography2Heading {
+    font-size: 48px;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .typography2Heading {
+    font-size: 40px;
+  }
+
+  .typography2Text {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .typography2SubDiv {
+    gap: 35px;
+  }
+
+  .typography2Heading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .typography2Btn {
+    padding: 10px 24px;
+    font-size: 18px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .typography2Heading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .typography2Text {
+    font-size: 18px;
+  }
+
+  .typography2SubDiv {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .typography2Head {
+    flex-direction: column;
+    gap: 12px;
+    align-items: flex-start;
+  }
+
+  .typography2HeadText,
+  .typography2HeadBtns {
+    width: 100%;
+  }
+
+  .typography2Heading {
+    font-size: 36px;
+  }
+
+  .typography2Btn {
+    padding: 8px 24px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .typography2HeadBtns {
+    justify-content: flex-start;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .typography2Heading {
+    font-size: 30px;
+  }
+
+  .typography2Text {
+    font-size: 18px;
+  }
+
+  .typography2BtmDiv {
+    gap: 14px;
+  }
+
+  .imgRow {
+    display: flex;
+    flex-direction: column;
+  }
+  .typography2BtmImgDiv {
+    img {
+      border-radius: 20px;
+    }
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .typography2Heading {
+    font-size: 24px;
+  }
+
+  .typography2Text {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .typography2Btn {
+    padding: 8px 22px;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  .typography2BtmImgDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+}

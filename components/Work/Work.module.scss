@@ -1,0 +1,1047 @@
+.workMain {
+  width: 100%;
+  height: 100%;
+  background: #fbfbfb;
+}
+
+.workBanner {
+  width: 100%;
+
+  .bannerVideo {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.mainVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  // background-image: url("/videothumb.webp");
+}
+
+.workContainer {
+  width: 85%;
+  max-width: 1600px;
+  // padding: 54px 10px 100px 10px;
+  padding: 54px 0px 100px 0px;
+  margin: 0 auto;
+  // padding-bottom: 100px;
+}
+
+.workSub {
+  width: 100%;
+  margin: 0 auto;
+}
+
+.workHeader {
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 20px;
+  // position: sticky;
+  // top: -1px;
+  background-color: #fbfbfb;
+  z-index: 5;
+}
+
+.noData {
+  color: #191919;
+  font-family: "Euclid Circular A";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.28px;
+  text-transform: uppercase;
+}
+
+.workHeading {
+  width: 33%;
+
+  h1 {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.56px;
+    text-transform: uppercase;
+  }
+}
+.des {
+  color: #191919;
+  font-family: "Euclid Circular A";
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.28px;
+  text-transform: uppercase;
+  word-break: break-word;
+}
+
+.workCategory {
+  width: 67%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.workingCategory {
+  display: flex;
+  gap: 44px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.scrollContainer {
+  cursor: grab;
+}
+
+.categoryItem {
+  color: #757575;
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.4px;
+  padding: 24px 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.categoryItem:hover {
+  color: #000;
+}
+
+.selectedItem {
+  border-bottom: 2px solid #000;
+  color: #000 !important;
+  font-weight: 600;
+}
+
+.selectedCategory {
+  margin-top: 58px;
+
+  h3 {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.52px;
+    text-transform: uppercase;
+  }
+}
+
+.projectsDiv {
+  margin-top: 20px;
+  display: grid;
+  gap: 20px;
+  row-gap: 40px;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.heightDiv {
+  height: 330px;
+  // max-height: 330px;
+}
+
+.project {
+  cursor: pointer;
+
+  img {
+    // max-height: 320px;
+    height: 100%;
+    width: 100%;
+    // object-fit: cover;
+    cursor: pointer;
+    border-radius: 10px;
+  }
+
+  h3 {
+    color: #4355a4;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 28px; /* 133.333% */
+    letter-spacing: 0.48px;
+    margin-top: 8px;
+  }
+}
+
+.filterContainer {
+  width: 100%;
+  padding-top: 68px;
+  display: flex;
+  justify-content: center;
+}
+
+.filterContent {
+  max-width: 1382px;
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.filterItem {
+  border-radius: 8px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 12px 14px;
+  cursor: pointer;
+
+  h5 {
+    color: var(--Gray-06, #757575);
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: -0.4px;
+  }
+
+  &:hover {
+    background: #010101;
+  }
+
+  &:hover h5 {
+    color: #fff;
+  }
+}
+
+.activeFilterItem {
+  padding: 12px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  border: 1px solid #000;
+
+  h5 {
+    color: #000;
+    font-weight: 500;
+    font-family: "Euclid Circular A";
+    font-size: 16px;
+    font-style: normal;
+    line-height: normal;
+    letter-spacing: -0.4px;
+  }
+
+  // &:hover{
+  //   background: #010101;
+  // }
+
+  // &:hover h5{
+  //   color: #fff;
+  // }
+}
+
+.exploreProjectsDiv {
+  margin-top: 34px;
+  text-align: center;
+}
+
+.exploreBtn {
+  color: rgba(25, 25, 25, 0.6);
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.4px;
+  border: none;
+  background: none;
+  outline: none;
+  cursor: pointer;
+  transition: all 0.5s ease;
+  padding: 0 0 10px 0;
+  border-bottom: 1px solid transparent;
+  position: relative;
+}
+
+.exploreProjectsDiv {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+
+  .exploreBtn {
+    border-radius: 10px;
+    background: #191919;
+    padding: 17px 30px;
+    color: #fff;
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.36px;
+    cursor: pointer;
+
+    &:hover {
+      scale: (1.05);
+    }
+  }
+}
+
+.heightDiv {
+  position: relative;
+  overflow: hidden;
+}
+
+.videoControls {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  z-index: 5;
+  width: calc(100% - 20px);
+}
+
+.controlButton {
+  background: rgba(0, 0, 0, 0.6);
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  position: relative;
+  z-index: 1; // Ensure button is above progress ring
+
+  &:hover {
+    background: rgba(0, 0, 0, 0.8);
+  }
+
+  // &:focus {
+  //   outline: none;
+  //   box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.5);
+  // }
+}
+
+.controlIcon {
+  width: 24px;
+  height: 24px;
+  color: white;
+}
+.latestProject {
+  margin-top: 10px;
+  margin-bottom: 30px;
+  font-size: 20px;
+  color: #636363;
+}
+
+/* Optional: Add animation for smoother state transitions */
+.mainVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Ensure proper positioning in the project grid */
+.project {
+  position: relative;
+
+  /* Add any existing project styles you have */
+}
+
+// WorkShowcase.module.scss
+.container {
+  max-width: 800px;
+  width: 72%;
+  margin: 0 auto;
+  padding: 0px 20px;
+  padding-top: 0px;
+  display: none;
+}
+
+.title {
+  color: #000;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 42px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 79px; /* 127.419% */
+  text-transform: uppercase;
+  // margin-bottom: 16px;
+}
+
+.subtitle {
+  color: #616161;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 27px; /* 150% */
+  margin-bottom: 42px;
+  max-width: 800px;
+}
+
+.searchContainer {
+  display: flex;
+  margin-bottom: 24px;
+  align-items: center;
+  gap: 8px;
+}
+
+.searchBar {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  padding: 0 16px;
+  height: 48px;
+}
+
+.searchIcon {
+  color: #666;
+  margin-right: 8px;
+}
+.searchIcon1 {
+  color: #666;
+  transition: transform 0.2s ease-in-out;
+
+  &:hover {
+    transform: scale(1.4);
+
+    cursor: pointer;
+  }
+}
+.controlIcon1 {
+  height: 1rem;
+  width: 1rem;
+  color: #eee;
+}
+
+.searchInput {
+  width: 100%;
+  border: none;
+  background: transparent;
+  outline: none;
+  font-size: 14px;
+
+  &::placeholder {
+    color: #999;
+  }
+}
+
+.filterContainer1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f5f5f5;
+  height: 48px;
+  width: 48px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.searchButton {
+  height: 48px;
+  padding: 0 24px;
+  background-color: #000;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+
+  &:hover {
+    background-color: #333;
+  }
+}
+
+.trendingSearches {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 32px;
+  p {
+    color: #666;
+    font-size: 14px;
+  }
+}
+
+.trendingItem {
+  padding: 8px 16px;
+  background-color: transparent;
+  border: 1px solid #ddd;
+  border-radius: 100px;
+  font-size: 12px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s;
+
+  &:hover {
+    background-color: #f5f5f5;
+  }
+}
+
+.filtersContainer {
+  width: 70%;
+  margin: 0 auto;
+  display: flex;
+  gap: 16px;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.6s ease-out forwards;
+  display: none;
+
+  @keyframes fadeInUp {
+    from {
+      opacity: 0;
+      transform: translateY(20px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  .filterGroup {
+    &:nth-child(1) {
+      animation-delay: 0.1s;
+    }
+
+    &:nth-child(2) {
+      animation-delay: 0.2s;
+    }
+
+    &:nth-child(3) {
+      animation-delay: 0.3s;
+    }
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.filterGroup {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.filterLabel {
+  font-size: 14px;
+  font-weight: 500;
+  color: #333;
+}
+
+.filterSelect {
+  width: 100%;
+  height: 48px;
+  padding: 0 16px;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  // background-color: #fff;
+  outline: none;
+  font-size: 14px;
+  color: #868a8b;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='%23333' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: calc(100% - 16px) center;
+  cursor: pointer;
+
+  &:focus {
+    border-color: #999;
+  }
+}
+
+.playButtonContainer {
+  position: relative;
+  width: 2rem;
+  height: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progressRing {
+  position: absolute;
+  width: 2.2rem; // 40px
+  height: 2.2rem; // 40px
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  pointer-events: none; // Don't interfere with button clicks
+}
+
+@media only screen and (max-width: 1600px) {
+  .workContainer {
+    width: 90%;
+  }
+
+  .workHeading {
+    h1 {
+      font-size: 42px;
+    }
+  }
+
+  .workingCategory {
+    gap: 38px;
+  }
+
+  .categoryItem {
+    font-size: 18px;
+    padding: 22px 6px;
+  }
+
+  .selectedCategory {
+    margin-top: 50px;
+
+    h3 {
+      font-size: 24px;
+    }
+  }
+
+  .project {
+    h3 {
+      font-size: 18px;
+    }
+  }
+  .heightDiv {
+    height: 258px;
+  }
+
+  .filterContainer {
+    padding-top: 60px;
+  }
+
+  .filterContent {
+    max-width: 1182px;
+    gap: 14px;
+  }
+
+  .filterItem {
+    padding: 10px 14px;
+
+    h5 {
+      font-size: 14px;
+    }
+  }
+
+  .activeFilterItem {
+    padding: 10px 14px;
+
+    h5 {
+      font-size: 14px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1366px) {
+  .workSub {
+    width: 100%;
+  }
+
+  .workHeading {
+    width: 30%;
+
+    h1 {
+      font-size: 36px;
+    }
+  }
+
+  .workCategory {
+    width: 70%;
+  }
+
+  .workingCategory {
+    gap: 34px;
+  }
+
+  .heightDiv {
+    height: 240px;
+  }
+
+  .filterContainer {
+    padding-top: 50px;
+  }
+
+  .filterContent {
+    max-width: 1000px;
+    gap: 12px;
+  }
+
+  .filterItem {
+    padding: 10px 12px;
+
+    h5 {
+      font-size: 14px;
+    }
+  }
+
+  .activeFilterItem {
+    padding: 10px 12px;
+
+    h5 {
+      font-size: 14px;
+    }
+  }
+
+  .exploreProjectsDiv {
+    .exploreBtn {
+      padding: 15px 26px;
+      font-size: 16px;
+    }
+  }
+  .container {
+    width: 80%;
+  }
+  .title {
+    font-size: 36px;
+  }
+  .subtitle {
+    font-size: 16px;
+  }
+}
+
+@media only screen and (max-width: 1199px) {
+  .workHeading {
+    h1 {
+      font-size: 32px;
+    }
+  }
+
+  .workingCategory {
+    gap: 30px;
+  }
+
+  .categoryItem {
+    font-size: 16px;
+    padding: 24px 6px;
+  }
+
+  .projectsDiv {
+    gap: 15px;
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .selectedCategory {
+    margin-top: 46px;
+
+    h3 {
+      font-size: 22px;
+    }
+  }
+
+  .project {
+    h3 {
+      font-size: 16px;
+    }
+  }
+  .heightDiv {
+    height: 200px;
+  }
+
+  .filterContainer {
+    padding-top: 45px;
+  }
+
+  .filterContent {
+    max-width: 900px;
+    gap: 10px;
+  }
+
+  .filterItem {
+    padding: 10px 14px;
+
+    h5 {
+      font-size: 14px;
+    }
+  }
+
+  .activeFilterItem {
+    padding: 10px 14px;
+
+    h5 {
+      font-size: 14px;
+    }
+  }
+
+  .exploreProjectsDiv {
+    .exploreBtn {
+      padding: 12px 18px;
+      font-size: 14px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1000px) {
+  .workContainer {
+    width: 94%;
+  }
+
+  .workHeader {
+    top: -1px;
+  }
+
+  .workSub {
+    width: 100%;
+  }
+
+  .workHeading {
+    h1 {
+      font-size: 28px;
+      margin-top: 20px;
+    }
+  }
+
+  .workingCategory {
+    gap: 26px;
+  }
+  .heightDiv {
+    height: 180px;
+  }
+
+  .filterContainer {
+    padding-top: 35px;
+  }
+
+  .filterContent {
+    max-width: 900px;
+    gap: 6px;
+  }
+
+  .filterItem {
+    padding: 8px 10px;
+
+    h5 {
+      font-size: 14px;
+    }
+  }
+
+  .activeFilterItem {
+    padding: 8px 10px;
+
+    h5 {
+      font-size: 14px;
+    }
+  }
+
+  .exploreProjectsDiv {
+    .exploreBtn {
+      padding: 10px 14px;
+      font-size: 14px;
+    }
+  }
+  .container {
+    width: 85%;
+    display: block;
+  }
+  .title {
+    font-size: 32px;
+    line-height: 50px;
+  }
+  .subtitle {
+    font-size: 16px;
+  }
+  .filtersContainer {
+    display: flex;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .workHeading {
+    h1 {
+      font-size: 24px;
+    }
+  }
+
+  .workingCategory {
+    gap: 22px;
+  }
+
+  .categoryItem {
+    font-size: 15px;
+    padding: 15px 6px;
+  }
+
+  .projectsDiv {
+    gap: 35px;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .selectedCategory {
+    margin-top: 40px;
+
+    h3 {
+      font-size: 20px;
+    }
+  }
+
+  .des {
+    font-size: 13px;
+  }
+
+  .project {
+    h3 {
+      font-size: 16px;
+      margin-top: 5px;
+    }
+  }
+
+  .heightDiv {
+    height: 220px;
+  }
+
+  .filterContainer {
+    display: none;
+    padding-top: 30px;
+  }
+
+  .filterContent {
+    max-width: 100%;
+    gap: 6px;
+  }
+
+  .filterItem {
+    padding: 7px;
+
+    h5 {
+      font-size: 12px;
+    }
+  }
+
+  .activeFilterItem {
+    padding: 7px;
+
+    h5 {
+      font-size: 12px;
+    }
+  }
+  .workHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .workCategory {
+    width: 100%;
+  }
+
+  .exploreProjectsDiv {
+    .exploreBtn {
+      padding: 10px 16px;
+      font-size: 14px;
+    }
+  }
+  .container {
+    width: 100%;
+    padding: 0px;
+  }
+  .title {
+    font-size: 28px;
+  }
+  .subtitle {
+    font-size: 14px;
+    line-height: 20px;
+  }
+  .trendingSearches {
+    gap: 8px;
+    margin-bottom: 20px;
+    padding: 6px 12px;
+  }
+  .filterContainer1 {
+    height: 38px;
+    width: 38px;
+  }
+  .searchButton {
+    height: 38px;
+  }
+  .searchBar {
+    height: 38px;
+  }
+  .filterSelect {
+    height: 38px;
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .workContainer {
+    padding: 20px 10px 50px 10px;
+  }
+  .latestProject {
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 16px;
+  }
+
+  .workHeading {
+    h1 {
+      font-size: 23px;
+    }
+  }
+
+  .workingCategory {
+    gap: 18px;
+    // display: ruby-text;
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .scrollContainer {
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .workingCategory {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 18px;
+    padding: 0;
+    margin: 0;
+    width: max-content;
+  }
+
+  .categoryItem {
+    list-style-type: none;
+    white-space: nowrap;
+  }
+  .categoryItem {
+    padding: 19px 20px;
+  }
+
+  .projectsDiv {
+    gap: 35px;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .selectedCategory {
+    margin-top: 36px;
+
+    h3 {
+      font-size: 18px;
+    }
+  }
+
+  .filterContainer {
+    padding-top: 25px;
+  }
+  .trendingItem {
+    padding: 6px 12px;
+
+    font-size: 12px;
+  }
+}

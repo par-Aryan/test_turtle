@@ -1,0 +1,199 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  // padding-bottom: 70px;
+  font-family: "Euclid Circular A";
+}
+
+.uidesignSubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.uidesignHead {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0px;
+}
+
+.uidesignNum {
+  color: #3a3a3a;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: -0.36px;
+}
+
+.uidesignHeading {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 58px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.uidesignText {
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 36px;
+  // max-width: 1000px;
+}
+
+.uidesignBtmDiv {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 80px;
+}
+
+.uidesignImgLeftDiv {
+  width: 89%;
+  display: flex;
+  align-self: flex-start;
+
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.uidesignImgRightDiv {
+  width: 93%;
+  display: flex;
+  align-self: flex-end;
+
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .uidesignSubDiv {
+    gap: 45px;
+  }
+
+  .uidesignHeading {
+    font-size: 70px;
+  }
+
+  // .container {
+  //     padding-bottom: 50px;
+  // }
+}
+
+@media screen and (max-width: 1366px) {
+  .uidesignHeading {
+    font-size: 60px;
+  }
+
+  .uidesignText {
+    font-size: 22px;
+  }
+
+  // .container {
+  //     padding-bottom: 40px;
+  // }
+}
+
+@media screen and (max-width: 1199px) {
+  .uidesignSubDiv {
+    gap: 35px;
+  }
+
+  .uidesignHeading {
+    font-size: 50px;
+    margin-bottom: 10px;
+  }
+
+  // .container {
+  //     padding-bottom: 20px;
+  // }
+}
+
+@media screen and (max-width: 1024px) {
+  .uidesignHeading {
+    font-size: 42px;
+    margin-bottom: 10px;
+  }
+
+  .uidesignText {
+    font-size: 20px;
+  }
+
+  .uidesignSubDiv {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    // padding: 24px 10px;
+    margin-top: 0px;
+  }
+  .uidesignBtmDiv {
+    width: 94%;
+  }
+
+  .uidesignSubDiv {
+    padding: 24px 0px;
+    margin-top: 0px;
+  }
+
+  .uidesignHeading {
+    font-size: 36px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .uidesignHeading {
+    font-size: 30px;
+  }
+
+  .uidesignText {
+    font-size: 18px;
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .uidesignSubDiv {
+    padding: 16px 0px;
+  }
+
+  .uidesignHeading {
+    font-size: 24px;
+  }
+
+  .uidesignText {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  .overviewImageDiv {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .overviewLeftImgDiv,
+  .overviewRightImgDiv {
+    width: 100%;
+  }
+}

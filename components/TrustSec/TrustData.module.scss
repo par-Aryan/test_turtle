@@ -1,0 +1,198 @@
+.maindiv {
+  width: 100%;
+  height: auto;
+  margin-top: 50px;
+}
+
+.containerdiv {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.contentdiv {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  gap: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  padding: 20px;
+  background: #fff;
+}
+.active {
+  background: #191919;
+
+  .title {
+    color: #fff !important;
+  }
+}
+
+.title {
+  font-family: "Heuvel Grotesk DEMO";
+  color: #191919;
+  font-size: 22px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.22px;
+}
+
+.des2 {
+  color: var(--Gray-06, #757575);
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.36px;
+}
+
+.btn {
+  color: var(--Orange, #ef6122);
+  font-family: "Euclid Circular A";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.32px;
+  text-decoration-line: underline;
+  text-decoration-style: solid;
+  text-decoration-skip-ink: auto;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+  text-underline-position: from-font;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out;
+
+  &:hover {
+    transform: scale(1.03);
+  }
+}
+
+.certiDataCon {
+  margin-top: 50px;
+}
+.certiCon {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 100px;
+}
+
+.containerdiv1 {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 20px;
+}
+.mainTitle {
+  color: #000;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 34px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 50px;
+}
+
+.icon {
+}
+
+@media only screen and (max-width: 1600px) {
+  .containerdiv {
+    width: 90%;
+    gap: 15px;
+  }
+  .containerdiv1 {
+    gap: 15px;
+  }
+  .contentdiv {
+    padding: 20px;
+  }
+  .title {
+    font-size: 20px;
+  }
+  .des2 {
+    font-size: 16px;
+  }
+  .certiCon {
+    width: 90%;
+    margin-top: 80px;
+  }
+  .mainTitle {
+    font-size: 30px;
+  }
+}
+
+@media only screen and (max-width: 1300px) {
+  .containerdiv {
+    width: 90%;
+    gap: 12px;
+  }
+  .containerdiv1 {
+    gap: 12px;
+  }
+  .contentdiv {
+    padding: 15px;
+  }
+  .title {
+    font-size: 20px;
+  }
+  .des2 {
+    font-size: 16px;
+  }
+  .mainTitle {
+    font-size: 28px;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .containerdiv {
+    width: 90%;
+    grid-template-columns: 1fr 1fr;
+  }
+  .containerdiv1 {
+    grid-template-columns: 1fr 1fr;
+  }
+  .mainTitle {
+    font-size: 24px;
+  }
+  .certiCon {
+    margin-top: 60px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .containerdiv {
+    width: 90%;
+    grid-template-columns: 1fr;
+  }
+  .containerdiv1 {
+    grid-template-columns: 1fr;
+  }
+  .contentdiv {
+    padding: 15px;
+  }
+  .title {
+    font-size: 18px;
+  }
+  .des2 {
+    font-size: 14px;
+  }
+  .btn {
+    font-size: 14px;
+  }
+  .mainTitle {
+    font-size: 22px;
+    margin-bottom: 30px;
+  }
+  .certiCon {
+    margin-top: 40px;
+  }
+}

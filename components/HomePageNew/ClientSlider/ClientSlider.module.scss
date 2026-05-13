@@ -1,0 +1,358 @@
+/* ClientSlider.module.scss */
+.clientSectionDiv {
+  width: 85%;
+  max-width: 1600px;
+  margin: 100px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.clientHeadingDiv {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 40px;
+}
+
+.headingLeftDiv {
+  width: 60%;
+
+  span {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO", sans-serif;
+    font-size: 44px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 1.2;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+  }
+}
+
+.headingRightDiv {
+  width: 40%;
+
+  p {
+    color: rgba(0, 0, 0, 0.8);
+    font-family: "Euclid Circular A", sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+}
+
+.clientVideoDiv {
+  width: 70%;
+  position: relative;
+
+  /* Slick Slider Customizations */
+  .slick-list {
+    overflow: visible;
+  }
+
+  .slick-track {
+    display: flex;
+    gap: 20px;
+  }
+}
+
+.clientReviewCard {
+  position: relative;
+  transition: transform 0.3s ease;
+  padding: 10px;
+}
+
+.clientReviewCard:hover {
+  transform: scale(1.02);
+}
+
+.videoContainer {
+  width: 100%;
+  max-height: 460px;
+  aspect-ratio: 10/16;
+  overflow: hidden;
+  border-radius: 10px;
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.8) 100%
+  );
+}
+
+.videoContainer video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.clientInfoDiv {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: white;
+}
+
+.clientName {
+  span {
+    color: #fff;
+    font-family: "Euclid Circular A", sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+}
+
+.clientDesignation {
+  span {
+    color: rgba(255, 255, 255, 0.8);
+    font-family: "Euclid Circular A", sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.5;
+  }
+}
+
+.customArrow {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.9) !important;
+  border: 1px solid #e0e0e0;
+  border-radius: 50%;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: #f0f0f0 !important;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  }
+
+  svg {
+    color: #333;
+    font-size: 1.5rem;
+  }
+}
+
+.prevArrow {
+  left: -5px !important;
+
+  @media (max-width: 768px) {
+    left: -7px !important;
+  }
+}
+
+.nextArrow {
+  right: -5px !important;
+
+  @media (max-width: 768px) {
+    right: -7px !important;
+  }
+}
+
+// Slick Slider Overrides
+.slick-list {
+  margin: 0 -10px; // Compensate for slide padding
+}
+
+.nextArrow,
+.prevArrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #000000;
+  // margin-left: -25px;
+  border: none;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  transition: all 0.2s ease-in-out;
+
+  &:hover {
+    background: #ffffff;
+    // background: #1c4728;
+    color: #1c4728;
+  }
+}
+
+.clientSliderDiv {
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  align-items: center;
+}
+.clientSliderText {
+  width: 30%;
+}
+.text {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO", sans-serif;
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 1.1px;
+  span {
+    color: #4355a2;
+  }
+}
+
+/* Responsive Designs */
+@media only screen and (max-width: 1599px) {
+  .clientSectionDiv {
+    margin: 80px auto;
+    width: 90%;
+  }
+
+  .headingLeftDiv span {
+    font-size: 36px;
+  }
+  .text {
+    font-size: 36px;
+  }
+}
+
+@media only screen and (max-width: 1366px) {
+  .clientHeadingDiv {
+    gap: 30px;
+  }
+
+  .headingLeftDiv {
+    width: 55%;
+    span {
+      font-size: 34px;
+    }
+  }
+
+  .headingRightDiv {
+    width: 45%;
+    p {
+      font-size: 18px;
+    }
+  }
+  .text {
+    font-size: 34px;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .clientSectionDiv {
+    margin: 60px auto;
+    width: 90%;
+  }
+
+  .clientHeadingDiv {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .headingLeftDiv,
+  .headingRightDiv {
+    width: 100%;
+  }
+
+  .headingLeftDiv span {
+    font-size: 30px;
+  }
+
+  .headingRightDiv p {
+    font-size: 16px;
+  }
+  .customArrow {
+    width: 40px !important;
+    height: 40px !important;
+  }
+
+  // .prevArrow,
+  // .nextArrow {
+  //   display: none !important;
+  // }
+}
+
+@media only screen and (max-width: 767px) {
+  .clientSectionDiv {
+    margin: 40px auto;
+    width: 90%;
+  }
+
+  .headingLeftDiv span {
+    font-size: 26px;
+  }
+
+  .headingRightDiv p {
+    font-size: 14px;
+  }
+
+  .clientInfoDiv {
+    bottom: 15px;
+    left: 15px;
+    gap: 0px;
+  }
+
+  .clientName span {
+    font-size: 16px;
+  }
+
+  .clientDesignation span {
+    font-size: 12px;
+  }
+  .clientVideoDiv {
+    width: 100%;
+  }
+  .clientSliderDiv {
+    flex-direction: column;
+    gap: 20px;
+  }
+  .clientSliderText {
+    width: 100%;
+  }
+  .text {
+    font-size: 24px;
+
+    br {
+      display: none;
+    }
+  }
+  .customArrow {
+    width: 35px !important;
+    height: 35px !important;
+  }
+  .clientReviewCard {
+    padding: 5px;
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .clientSectionDiv {
+    margin: 30px auto;
+    gap: 20px;
+  }
+
+  .headingLeftDiv span {
+    font-size: 22px;
+  }
+
+  .headingRightDiv p {
+    font-size: 12px;
+  }
+  .text {
+    font-size: 20px;
+  }
+}

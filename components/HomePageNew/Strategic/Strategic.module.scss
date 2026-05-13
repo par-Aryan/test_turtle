@@ -1,0 +1,99 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 50px auto;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(67, 85, 162, 0.1);
+}
+
+.title {
+  width: 70%;
+  margin: 0 auto;
+  color: #000;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 46px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 60px; /* 125% */
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+}
+
+.imgCon {
+  width: 70%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+  margin-top: 40px;
+  padding-right: 70px !important;
+
+  img {
+    height: 60px; /* Fixed height for all images */
+    width: auto; /* Maintain aspect ratio */
+    object-fit: contain; /* Ensure image fits within the height without distortion */
+    max-width: 200px; /* Optional: set max width to prevent overly wide images */
+  }
+}
+
+@media only screen and (max-width: 1599px) {
+  .container {
+    width: 90%;
+    padding: 30px;
+  }
+  .title {
+    font-size: 42px;
+    line-height: 48px; /* Adjusted for smaller screens */
+  }
+}
+
+@media only screen and (max-width: 1350px) {
+  .title {
+    font-size: 36px;
+    width: 80%;
+    line-height: 44px; /* Adjusted for smaller screens */
+  }
+  .imgCon {
+    img {
+      height: 60px; /* Adjusted height for smaller screens */
+      max-width: 150px; /* Adjusted max width for smaller screens */
+    }
+  }
+}
+
+@media only screen and (max-width: 1000px) {
+  .title {
+    font-size: 30px;
+    width: 90%;
+    line-height: 40px; /* Adjusted for smaller screens */
+  }
+  .imgCon {
+    img {
+      height: 50px; /* Adjusted height for smaller screens */
+      max-width: 130px; /* Adjusted max width for smaller screens */
+    }
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  .container {
+    padding: 20px 12px;
+  }
+  .title {
+    font-size: 22px;
+    width: 90%;
+    line-height: 38px; /* Adjusted for smaller screens */
+  }
+  .imgCon {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 30px;
+    img {
+      height: 40px; /* Adjusted height for smaller screens */
+      max-width: 100px; /* Adjusted max width for smaller screens */
+    }
+  }
+}

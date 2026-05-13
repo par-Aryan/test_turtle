@@ -1,0 +1,264 @@
+.priceMainDiv {
+  width: 100%;
+  height: auto;
+  background: #f4f4f4;
+}
+
+.priceContainer {
+  // max-width: 1500px;
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.priceSubDiv {
+  width: 100%;
+  height: auto;
+  padding: 180px 0 10px 0;
+}
+
+.priceHead {
+  width: 100%;
+  text-align: center;
+  padding: 0px 0px 40px 0px;
+
+  h1 {
+    color: #000;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+
+  p {
+    color: #616161;
+    text-align: center;
+    font-family: "Euclid Circular A";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 31px; /* 140.909% */
+  }
+}
+
+.heading {
+  border-radius: 20px;
+  background: #000;
+  padding: 60px 100px;
+  text-align: center;
+  margin-top: 70px;
+}
+
+.headMainTxt {
+  color: #fafafa;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 26px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px; /* 115.385% */
+  margin-bottom: 20px;
+}
+
+.headMainTtl {
+  color: #fff;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 50px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 60px; /* 131.25% */
+  letter-spacing: 0.96px;
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+}
+
+.headMainDes {
+  color: #bdbdbd;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 25px; /* 125% */
+  opacity: 0.7;
+  width: 75%;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+
+.headMainBtn {
+  color: #191919;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.36px;
+  border-radius: 10px;
+  background: #fff;
+  padding: 15px 30px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  margin-top: 30px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background: #000;
+    color: #fff;
+    border: 1px solid #fff;
+  }
+}
+
+@media only screen and (max-width: 1600px) {
+  .priceSubDiv {
+    padding: 179px 0 10px 0;
+  }
+
+  .priceContainer {
+    // max-width: 1320px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 0 10px;
+  }
+
+  .priceHead {
+    h1 {
+      font-size: 42px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .headMainTxt {
+    font-size: 24px;
+  }
+  .headMainTtl {
+    font-size: 46px;
+    line-height: 55px;
+    width: 90%;
+  }
+  .headMainDes {
+    font-size: 18px;
+    line-height: 23px;
+    width: 80%;
+  }
+  .headMainBtn {
+    font-size: 16px;
+    padding: 12px 25px;
+  }
+}
+
+@media only screen and (max-width: 1330px) {
+  .priceContainer {
+    max-width: 1150px;
+  }
+
+  .priceHead {
+    h1 {
+      font-size: 38px;
+    }
+
+    p {
+      font-size: 16px;
+    }
+  }
+  .headMainTtl {
+    font-size: 42px;
+    line-height: 55px;
+    width: 100%;
+  }
+  .headMainDes {
+    font-size: 16px;
+    line-height: 20px;
+    width: 90%;
+  }
+  .headMainBtn {
+    font-size: 16px;
+    padding: 12px 25px;
+  }
+}
+
+@media only screen and (max-width: 1199px) {
+  .priceContainer {
+    max-width: 1100px;
+  }
+
+  .priceHead {
+    h1 {
+      font-size: 34px;
+    }
+
+    p {
+      font-size: 15px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .priceContainer {
+    max-width: 100% !important;
+  }
+
+  .priceHead {
+    h1 {
+      font-size: 30px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .priceSubDiv {
+    padding: 100px 0 10px 0;
+  }
+  .priceHead {
+    padding-bottom: 10px;
+    h1 {
+      font-size: 26px;
+    }
+  }
+  .heading {
+    padding: 40px 50px;
+  }
+  .headMainTxt {
+    font-size: 20px;
+  }
+  .headMainTtl {
+    font-size: 36px;
+    line-height: 43px;
+    width: 100%;
+  }
+  .headMainDes {
+    font-size: 14px;
+    line-height: 18px;
+    width: 100%;
+  }
+  .headMainBtn {
+    font-size: 14px;
+    padding: 10px 22px;
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .priceHead {
+    h1 {
+      font-size: 20px;
+    }
+  }
+  .heading {
+    padding: 30px 20px;
+  }
+  .headMainTxt {
+    font-size: 18px;
+  }
+  .headMainTtl {
+    font-size: 24px;
+    line-height: 30px;
+  }
+}

@@ -1,0 +1,332 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding-bottom: 50px;
+  font-family: "Euclid Circular A";
+}
+
+.proSolSubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 140px;
+}
+.mainVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 30px;
+}
+
+.proSolUpDiv {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 50px;
+}
+
+.proSolUpLeftDiv {
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  align-self: stretch;
+  gap: 22px;
+}
+
+.proSolUpRightDiv {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 63px;
+}
+
+.proSolRightDetailDiv {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0px;
+}
+
+.proSolDetail {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+
+  p {
+    color: #16071d;
+    font-family: "Euclid Circular A";
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 38px; /* 126.667% */
+    letter-spacing: -0.6px;
+  }
+
+  span {
+    color: var(--Gray-06, #757575);
+    font-family: "Euclid Circular A";
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 32px; /* 133.333% */
+    letter-spacing: -0.48px;
+    text-transform: capitalize;
+  }
+}
+
+.proSolNum {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 26px;
+  text-transform: capitalize;
+  // padding-bottom: 10px;
+}
+
+.proSolHeading {
+  color: #090909;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 58px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+  margin-top: 10px;
+}
+
+.proSolText {
+  color: rgba(66, 66, 66, 0.8);
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 30px;
+  max-width: 90%;
+}
+
+.proSolBtmImgDiv {
+  width: 100%;
+  height: auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 32px;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .proSolSubDiv {
+    gap: 80px;
+  }
+
+  .proSolHeading {
+    font-size: 48px;
+  }
+
+  .proSolText {
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .proSolSubDiv {
+    gap: 60px;
+  }
+
+  .proSolHeading {
+    font-size: 40px;
+  }
+
+  .proSolText {
+    font-size: 16px;
+  }
+
+  .proSolUpDiv {
+    gap: 40px;
+  }
+
+  .proSolDetail {
+    p {
+      font-size: 24px;
+    }
+    span {
+      font-size: 20px;
+    }
+  }
+  .proSolBtmImgDiv {
+    img {
+      border-radius: 20px;
+    }
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .proSolSubDiv {
+    gap: 35px;
+  }
+
+  .proSolUpRightDiv {
+    gap: 40px;
+  }
+
+  .proSolHeading {
+    font-size: 50px;
+    margin-bottom: 10px;
+  }
+
+  .proSolUpDiv {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .proSolHeading {
+    font-size: 42px;
+    margin-bottom: 10px;
+  }
+
+  .proSolText {
+    font-size: 16px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .proSolHeading {
+    font-size: 36px;
+  }
+
+  .proSolUpDiv {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .proSolUpLeftDiv {
+    width: 100%;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .proSolUpRightDiv {
+    width: 100%;
+    gap: 30px;
+  }
+
+  .proSolDetail {
+    p {
+      font-size: 24px;
+    }
+
+    span {
+      font-size: 20px;
+    }
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .proSolHeading {
+    font-size: 30px;
+    margin: 0px;
+  }
+
+  .proSolDetail {
+    p {
+      font-size: 22px;
+    }
+
+    span {
+      font-size: 18px;
+    }
+  }
+
+  .proSolUpLeftDiv {
+    flex-wrap: wrap;
+  }
+
+  .proSolText {
+    font-size: 16px;
+  }
+
+  .proSolUpRightDiv {
+    gap: 20px;
+  }
+
+  .mainVideo {
+    /* Prevent the video from entering fullscreen */
+    -webkit-touch-callout: none; /* Disable touch callout */
+    -webkit-user-select: none; /* Disable text selection */
+    user-select: none; /* Disable text selection */
+    touch-action: none; /* Prevent touch actions */
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .proSolHeading {
+    font-size: 24px;
+    margin-top: 0px;
+  }
+
+  .proSolText {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .proSolUpRightDiv {
+    gap: 16px;
+  }
+  .mainVideo {
+    border-radius: 10px;
+  }
+
+  .proSolDetail {
+    gap: 8px;
+
+    p {
+      font-size: 18px;
+    }
+
+    span {
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+  .proSolBtmImgDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+}
+
+@media only screen and (max-width: 376px) {
+  .proSolUpLeftDiv {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .proSolUpDiv {
+    gap: 20px;
+  }
+}

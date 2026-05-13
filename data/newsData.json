@@ -1,0 +1,174 @@
+{
+  "news": [
+    {
+      "_id": 1,
+      "imgSrc": "/monkey.png",
+      "id": "uioux9",
+      "desc": "Mastering UX Mockup: a Comprehensive Guide",
+      "date": "Dec 23, 2024 • 6 min read",
+      "alt": "news img",
+      "category": "All News",
+      "mainHeroImg": "/blogdetail/blogheroimage.png",
+      "subTitle": "Making videos is hard. It needs both technical skill and creativity. This process is evolving quickly with the help of the Imagine Al Video Generator. Making videos is now much quicker and easier with these tools! Let's examine how text-to-video Al technologies alter how we produce videos by tumin written ideas into captivating visual stories.",
+      "points": [
+        {
+          "title": "Overview of Image AI Video Generator",
+          "description": [
+            "Imagine AI Video Generator is a unique tool that creates videos using AI. It's similar to having a highly intelligent artist on your computer! Using this tool, you can transcribe written words into videos featuring images and audio.",
+
+            " Imagine AI Video Generator assists those who wish to make videos but might not be proficient in drawing or editing them. With AI Art you can achieve the perfect look in everything. To understand the meaning of the input text, the AI applies a variety of algorithms to analyze it."
+          ]
+        },
+        {
+          "title": "Transformation of Textual Concepts",
+          "description": [
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity.",
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity."
+          ]
+        },
+        {
+          "title": "Create Engaging Visual Narratives",
+          "description": [
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity.",
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity."
+          ]
+        },
+        {
+          "title": "Describe Your Idea",
+          "description": [
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity.",
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity."
+          ]
+        },
+        {
+          "title": "Write your about idea",
+          "description": [
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity.",
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity."
+          ]
+        },
+        {
+          "title": "Select or Upload Image",
+          "description": [
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity.",
+            "Convert your ideas into visually appealing content with customizable options. Create unique visuals for your brand identity."
+          ]
+        },
+        {
+          "title": "Customization",
+          "description": "Fine-tune every aspect of your generated images with our advanced editing tools."
+        },
+        {
+          "title": "Review and Export",
+          "description": "Preview your creations and download them in your preferred format."
+        },
+        {
+          "title": "Review and Export",
+          "description": "Preview your creations and download them in your preferred format."
+        },
+        {
+          "title": "Review and Export",
+          "description": "Preview your creations and download them in your preferred format."
+        }
+      ]
+    },
+    {
+      "_id": 2,
+      "imgSrc": "/coworking.png",
+      "id": "uioux8",
+      "desc": "Mastering UX Mockup: a Comprehensive Guide",
+      "date": "Dec 23, 2024 • 6 min read",
+      "alt": "news img",
+      "category": "Awards"
+    },
+    {
+      "_id": 3,
+      "imgSrc": "/fueling.png",
+      "id": "uioux6",
+      "desc": "Mastering UX Mockup: a Comprehensive Guide",
+      "date": "Dec 23, 2024 • 6 min read",
+      "alt": "news img",
+      "category": "News"
+    },
+    {
+      "_id": 4,
+      "imgSrc": "/monkey.png",
+      "id": "uioux7",
+      "desc": "Mastering UX Mockup: a Comprehensive Guide",
+      "date": "Dec 23, 2024 • 6 min read",
+      "alt": "news img",
+      "category": "Perspectives"
+    },
+    {
+      "_id": 5,
+      "imgSrc": "/coworking.png",
+      "id": "uioux4",
+      "desc": "Mastering UX Mockup: a Comprehensive Guide",
+      "date": "Dec 23, 2024 • 6 min read",
+      "alt": "news img",
+      "category": "Insights"
+    },
+    {
+      "_id": 6,
+      "imgSrc": "/fueling.png",
+      "id": "uioux2",
+      "desc": "Mastering UX Mockup: a Comprehensive Guide",
+      "date": "Dec 23, 2024 • 6 min read",
+      "alt": "news img",
+      "category": "Perspectives"
+    },
+    {
+      "_id": 7,
+      "imgSrc": "/monkey.png",
+      "id": "uioux1",
+      "desc": "Mastering UX Mockup: a Comprehensive Guide",
+      "date": "Dec 23, 2024 • 6 min read",
+      "alt": "news img",
+      "category": "Awards"
+    },
+    {
+      "_id": 8,
+      "imgSrc": "/coworking.png",
+      "id": "uioux3",
+      "desc": "Mastering UX Mockup: a Comprehensive Guide",
+      "date": "Dec 23, 2024 • 6 min read",
+      "alt": "news img",
+      "category": "Insights"
+    },
+    {
+      "_id": 9,
+      "imgSrc": "/fueling.png",
+      "id": "uioux5",
+      "desc": "Mastering UX Mockup: a Comprehensive Guide",
+      "date": "Dec 23, 2024 • 6 min read",
+      "alt": "news img",
+      "category": "News"
+    }
+  ],
+  "latestProjects": [
+    {
+      "_id": 1,
+      "imgSrc": "/monkey.png",
+      "title": "Wibes",
+      "id": "uioux",
+      "alt": "latestprojects img",
+      "category": "News"
+    },
+    {
+      "_id": 2,
+      "imgSrc": "/fueling.png",
+      "title": "Wibes",
+      "id": "uioux",
+      "alt": "latestprojects img",
+      "category": "News"
+    },
+    {
+      "_id": 3,
+      "imgSrc": "/monkey.png",
+      "title": "Wibes",
+      "id": "uioux",
+      "alt": "latestprojects img",
+      "category": "News"
+    }
+  ]
+}

@@ -1,0 +1,252 @@
+// styles/Services.module.scss
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 4rem 0rem;
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(8, 1fr);
+  gap: 15px;
+}
+
+.title {
+  color: #000;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 46px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 60px; /* 125% */
+  letter-spacing: 0.96px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.serviceCard {
+  text-decoration: none;
+  color: inherit;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    .serviceCardInner {
+      // transform: translateY(-6px);
+      // box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+      // background: radial-gradient(
+      //   circle at center,
+      //   rgb(82, 192, 187, 0.3) 0%,
+      //   rgba(82, 192, 187, 0.2) 20%,
+      //   rgba(82, 192, 187, 0.1) 40%,
+      //   rgba(82, 192, 187, 0.05) 60%,
+      //   rgba(82, 192, 187, 0) 100%
+      // );
+      background-color: rgba(70, 181, 171, 0.2);
+      border: 1px solid #52c0bb;
+    }
+
+    .serviceLink {
+      color: #6c5ce7; // Purple accent
+    }
+  }
+}
+
+.serviceCardInner {
+  padding: 14px;
+  text-align: left;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  background: #fff;
+  transition: all 0.3s ease;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  //   justify-content: space-between;
+}
+
+.serviceIcon {
+  margin-bottom: 1rem;
+  color: #6c5ce7; // Purple accent
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  img {
+    width: 40px;
+    height: 40px;
+  }
+}
+.serviceText {
+  max-width: 70%;
+}
+
+.serviceTitle {
+  color: #222222;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: 0.22px;
+  // margin-bottom: 1rem;
+}
+
+.serviceDescription {
+  color: #757575;
+  font-family: "Euclid Circular A";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.36px;
+  flex-grow: 1;
+
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.serviceLink {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+
+  img {
+    width: 100%;
+    height: 100%;
+    transition: all 0.3s ease;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
+}
+
+.serviceContent {
+  display: flex;
+  gap: 10px;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.allinOne {
+  width: 100%;
+  border-radius: 20px;
+  padding: 30px 40px;
+  background: rgba(70, 181, 171, 0.2);
+  text-align: center;
+  margin-top: 4rem;
+}
+.allinOneText {
+  color: #191919d2;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 800;
+  line-height: 65px;
+  letter-spacing: 0.8px;
+
+  span {
+    color: black;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .container {
+    width: 90%;
+  }
+  .serviceTitle {
+    font-size: 14px;
+  }
+  .allinOneText {
+    font-size: 36px;
+    line-height: 50px;
+  }
+  .title {
+    font-size: 42px;
+    line-height: 48px; /* Adjusted for smaller screens */
+  }
+}
+
+@media screen and (max-width: 1350px) {
+  .servicesGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .allinOneText {
+    font-size: 32px;
+    line-height: 45px;
+  }
+  .title {
+    font-size: 36px;
+    width: 80%;
+    line-height: 44px; /* Adjusted for smaller screens */
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .servicesGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .allinOneText {
+    font-size: 30px;
+    line-height: 45px;
+  }
+  .title {
+    font-size: 30px;
+    width: 90%;
+    line-height: 40px; /* Adjusted for smaller screens */
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .servicesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .serviceIcon {
+    margin-bottom: 0.5rem;
+
+    img {
+      width: 40px;
+      height: 40px;
+    }
+  }
+  .title {
+    font-size: 22px;
+    width: 90%;
+    line-height: 34px; /* Adjusted for smaller screens */
+  }
+  .serviceTitle {
+    font-size: 14px;
+  }
+  .serviceLink {
+    width: 35px;
+    height: 35px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+  .container {
+    padding: 2rem 0rem;
+  }
+  .allinOne {
+    padding: 20px 30px;
+    margin-top: 2rem;
+  }
+  .allinOneText {
+    font-size: 24px;
+    line-height: 35px;
+  }
+  .serviceText {
+    max-width: 60%;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+}

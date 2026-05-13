@@ -1,0 +1,611 @@
+// faq div
+
+.faqSubDiv {
+  width: 100%;
+  // max-width: 1200px;
+  // margin: 0 auto;
+  display: flex;
+  // align-items: flex-start;
+  gap: 40px;
+  // padding: 50px 0px;
+  // justify-content: space-between;
+}
+
+// left div
+
+.faqMain {
+  width: 100%;
+  margin: auto;
+}
+
+.faqMainDiv {
+  width: 100%;
+  // padding: 0 41px;
+
+  h2 {
+    color: #090909;
+    font-size: 28px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    letter-spacing: 0.56px;
+  }
+}
+
+.faqSubDiv {
+  width: 100%;
+  height: auto;
+}
+
+.faqHeader {
+  text-align: center;
+
+  h2 {
+    color: #212121;
+    text-align: center;
+    font-size: 38px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+  }
+}
+
+.faqscategorriesMain {
+  width: 100%;
+  // margin: 0 auto;
+  // position: relative;
+}
+
+.backgradientDivLeft {
+  position: absolute;
+  top: 150px;
+  left: -100px;
+  width: 263px;
+  height: 263px;
+  flex-shrink: 0;
+  z-index: 1;
+  border-radius: 263px;
+  background: rgba(70, 108, 243, 0.2);
+  filter: blur(100px);
+}
+
+.backgradientDivRight {
+  position: absolute;
+  top: 0px;
+  right: 50px;
+  width: 409px;
+  height: 409px;
+  flex-shrink: 0;
+  z-index: 1;
+  border-radius: 409px;
+  background: rgba(245, 189, 80, 0.17);
+  filter: blur(100px);
+}
+
+.faqscategorries {
+  width: 100%;
+  margin: 0 auto;
+  margin-top: 30px;
+  position: relative;
+  z-index: 3;
+  padding-bottom: 0px;
+}
+
+.faqsQuesMainDiv {
+  padding: 20px 30px;
+  margin-bottom: 16px;
+  border-radius: 10px;
+  border: 1px solid #e8e8e8;
+  background: #fff;
+}
+
+.faqsQuestionAndSymbolDiv {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.inactiveQuestion {
+  color: #212121;
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+.faqsAnswer {
+  // padding-left: 20px;
+  padding-bottom: 5px;
+  color: var(--Gray-06, #757575);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 29px; /* 145% */
+}
+
+.faqsAnswerDiv {
+  width: 78%;
+  padding: 0px;
+  max-height: 0;
+  min-height: 0;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  visibility: hidden;
+}
+
+.faqsAnswerDivOpen {
+  // min-height: 100px;
+  max-height: fit-content;
+  transition: all 0.3s ease;
+  padding-top: 10px;
+  visibility: visible;
+}
+
+.arrowImgDiv {
+  width: 20px;
+  height: 20px;
+  transition: transform 0.3s ease;
+}
+
+.arrowImgDivRotate {
+  transform: rotate(-90deg);
+}
+
+.faqSymbolsDiv {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #212121;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  .arrowImgDiv {
+    width: 35px;
+    height: 35px;
+  }
+}
+
+.sellButtonDiv {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+
+  button {
+    border-radius: 10px;
+    background: #191919;
+    padding: 17px 30px;
+    color: #fff;
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.36px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+
+    &:hover {
+      scale: (1.05);
+    }
+  }
+}
+
+@media only screen and (max-width: 1366px) {
+  .faqHeader {
+    h2 {
+      font-size: 30px;
+    }
+  }
+
+  .faqscategorriesMain {
+    width: 100%;
+  }
+
+  .backgradientDivLeft {
+    top: 180px;
+    left: -80px;
+    width: 200px;
+    height: 200px;
+    border-radius: 200px;
+    filter: blur(100px);
+  }
+
+  .backgradientDivRight {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    width: 300px;
+    height: 300px;
+    border-radius: 300px;
+    filter: blur(100px);
+  }
+
+  .faqscategorries {
+    margin: 0 auto;
+    margin-top: 20px;
+    padding-bottom: 10px;
+  }
+
+  .faqsQuesMainDiv {
+    padding: 20px 30px;
+    margin-bottom: 10px;
+  }
+
+  .inactiveQuestion {
+    font-size: 18px;
+  }
+
+  .faqsAnswer {
+    font-size: 16px;
+    line-height: 20px;
+    // padding-left: 20px;
+  }
+
+  .faqsAnswerDiv {
+    width: 80%;
+  }
+
+  .faqsAnswerDivOpen {
+    // min-height: 100px;
+    max-height: fit-content;
+  }
+
+  .faqSymbolsDiv {
+    width: 37px;
+    height: 37px;
+    border-radius: 50%;
+    .arrowImgDiv {
+      width: 28px;
+      height: 28px;
+    }
+  }
+
+  .sellButtonDiv {
+    margin-top: 40px;
+  }
+  .faqMainDiv {
+    h2 {
+      font-size: 24px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1199px) {
+  .faqHeader {
+    h2 {
+      font-size: 28px;
+    }
+  }
+
+  .faqscategorriesMain {
+    width: 100%;
+  }
+
+  .backgradientDivLeft {
+    top: 180px;
+    left: -60px;
+    width: 170px;
+    height: 170px;
+    border-radius: 170px;
+    filter: blur(100px);
+  }
+
+  .backgradientDivRight {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    width: 260px;
+    height: 260px;
+    border-radius: 260px;
+    filter: blur(100px);
+  }
+
+  .faqscategorries {
+    margin: 0 auto;
+    margin-top: 45px;
+  }
+
+  .faqsQuesMainDiv {
+    padding: 20px 28px;
+    margin-bottom: 10px;
+  }
+
+  .inactiveQuestion {
+    font-size: 18px;
+  }
+
+  .faqsAnswer {
+    font-size: 16px;
+    padding-left: 20px;
+  }
+
+  .faqsAnswerDiv {
+    width: 85%;
+  }
+
+  .faqsAnswerDivOpen {
+    // min-height: 100px;
+    max-height: fit-content;
+  }
+
+  .faqSymbolsDiv {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    .arrowImgDiv {
+      width: 26px;
+      height: 26px;
+    }
+  }
+
+  .sellButtonDiv {
+    margin-top: 30px;
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .faqSubDiv {
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+  }
+
+  // .faqContainer {
+  //   padding: 0 30px;
+  // }
+
+  .faqHeader {
+    h2 {
+      font-size: 24px;
+    }
+  }
+
+  .faqscategorriesMain {
+    width: 100%;
+  }
+
+  .backgradientDivLeft {
+    top: 180px;
+    left: -50px;
+    width: 140px;
+    height: 140px;
+    border-radius: 140px;
+    filter: blur(100px);
+  }
+
+  .backgradientDivRight {
+    position: absolute;
+    top: 20px;
+    right: 50px;
+    width: 230px;
+    height: 230px;
+    border-radius: 230px;
+    filter: blur(100px);
+  }
+
+  .faqscategorries {
+    margin: 0 auto;
+    margin-top: 45px;
+  }
+
+  .faqsQuesMainDiv {
+    padding: 18px 24px;
+    margin-bottom: 10px;
+  }
+
+  .inactiveQuestion {
+    font-size: 16px;
+  }
+
+  .faqsAnswer {
+    font-size: 15px;
+    // padding-left: 15px;
+    line-height: 20px;
+  }
+
+  .faqsAnswerDiv {
+    width: 90%;
+  }
+
+  .faqsAnswerDivOpen {
+    // min-height: 100px;
+    max-height: fit-content;
+  }
+
+  .faqSymbolsDiv {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    .arrowImgDiv {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  .sellButtonDiv {
+    margin-top: 20px;
+
+    button {
+      font-size: 16px;
+    }
+  }
+}
+
+@media only screen and (max-width: 767px) {
+  // .faqContainer {
+  //   padding: 0 30px;
+  // }
+
+  .faqHeader {
+    h2 {
+      font-size: 20px;
+    }
+  }
+
+  .faqscategorriesMain {
+    width: 100%;
+  }
+
+  .backgradientDivLeft {
+    top: 180px;
+    left: -30px;
+    width: 110px;
+    height: 110px;
+    border-radius: 110px;
+    filter: blur(100px);
+  }
+
+  .backgradientDivRight {
+    position: absolute;
+    top: 20px;
+    right: 40px;
+    width: 190px;
+    height: 190px;
+    border-radius: 190px;
+    filter: blur(100px);
+  }
+
+  .faqscategorries {
+    margin: 0 auto;
+    margin-top: 45px;
+    padding-bottom: 10px;
+    margin-top: 25px;
+  }
+
+  .faqsQuesMainDiv {
+    padding: 16px 15px;
+    margin-bottom: 10px;
+  }
+
+  .inactiveQuestion {
+    font-size: 15px;
+  }
+
+  .faqsAnswer {
+    font-size: 14px;
+    // padding-left: 15px;
+    line-height: 19px;
+  }
+
+  .faqsAnswerDiv {
+    width: 92%;
+  }
+
+  .faqsAnswerDivOpen {
+    // min-height: 100px;
+    max-height: fit-content;
+  }
+
+  .faqSymbolsDiv {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    .arrowImgDiv {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  .sellButtonDiv {
+    margin-top: 15px;
+
+    button {
+      font-size: 14px;
+    }
+  }
+}
+
+@media only screen and (max-width: 479px) {
+  .faqContainer {
+    padding: 0px;
+  }
+  .faqMainDiv {
+    h2 {
+      font-size: 20px;
+    }
+  }
+
+  .faqHeader {
+    h2 {
+      font-size: 18px;
+      max-width: 85%;
+      margin: 0 auto;
+    }
+  }
+
+  .faqscategorriesMain {
+    width: 100%;
+  }
+
+  .backgradientDivLeft {
+    top: 180px;
+    left: -20px;
+    width: 90px;
+    height: 90px;
+    border-radius: 90px;
+    filter: blur(100px);
+  }
+
+  .backgradientDivRight {
+    position: absolute;
+    top: 40px;
+    right: 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 150px;
+    filter: blur(100px);
+  }
+
+  .faqscategorries {
+    margin: 0 auto;
+    padding-bottom: 10px;
+    margin-top: 20px;
+  }
+
+  .faqsQuesMainDiv {
+    padding: 16px 15px;
+    margin-bottom: 10px;
+  }
+
+  .inactiveQuestion {
+    font-size: 14px;
+  }
+
+  .faqsAnswer {
+    font-size: 14px;
+    padding-left: 0px;
+    line-height: 20px;
+  }
+
+  .faqsAnswerDiv {
+    width: 100%;
+  }
+
+  .faqsAnswerDivOpen {
+    // min-height: 100px;
+    max-height: fit-content;
+    padding-top: 15px;
+  }
+
+  .faqSymbolsDiv {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    .arrowImgDiv {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  .sellButtonDiv {
+    margin-top: 10px;
+
+    button {
+      font-size: 12px;
+    }
+  }
+}

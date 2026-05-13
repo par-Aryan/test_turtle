@@ -1,0 +1,123 @@
+.galleryMainDiv {
+  background-color: #f4f4f4;
+}
+
+.galleryContainerDiv {
+  //   max-width: 1520px;
+  width: 93%;
+  margin: 0 auto;
+  padding: 60px 10px;
+}
+
+.gallerySubDiv {
+  width: 100%;
+  //   padding: 20px;
+}
+
+.imageContainer {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  // border-radius: 8px;
+  // box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+
+  &:hover {
+    // transform: scale(1.05);
+
+    .overlay {
+      opacity: 1;
+    }
+  }
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.hovered {
+  width: 100%;
+  height: inherit;
+  object-fit: contain;
+  // display: block;
+  transition: transform 0.3s ease;
+}
+
+.description {
+  width: 100%;
+  padding-top: 17px;
+
+  h4 {
+    color: #1e1e1e;
+    font-family: "Euclid Circular A";
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    letter-spacing: -0.48px;
+    // padding-bottom: 10px;
+  }
+}
+
+.overlay {
+  // position: absolute;
+  // bottom: 0;
+  // left: 0;
+  // right: 0;
+  // background: rgba(0, 0, 0, 0.5);
+  // padding: 0.5rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.imageName {
+  color: rgba(0, 0, 0, 0.8);
+  font-family: Satoshi;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  margin-top: 5px;
+}
+
+@media screen and (max-width: 1150px) {
+  .description {
+    padding-top: 15px;
+
+    h4 {
+      font-size: 20px;
+    }
+  }
+}
+
+@media screen and (max-width: 750px) {
+  .galleryMainDiv {
+    padding: 20px;
+  }
+
+  .imageName {
+    font-size: 16px;
+  }
+
+  .description {
+    padding-top: 15px;
+
+    h4 {
+      font-size: 20px;
+    }
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .description {
+    padding-top: 14px;
+
+    h4 {
+      font-size: 20px;
+    }
+  }
+}

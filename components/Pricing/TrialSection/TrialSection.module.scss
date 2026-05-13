@@ -1,0 +1,191 @@
+.trialSection {
+  background-color: #000;
+  color: #fff;
+  padding: 40px;
+  border-radius: 1.5rem;
+  margin-top: 80px;
+}
+
+.container {
+  //   max-width: 1200px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  gap: 2rem;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+.title {
+  color: #fff;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -1.04px;
+  margin: 0;
+}
+
+.startButton {
+  background-color: #fff;
+  padding: 18px 52px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  white-space: nowrap;
+  color: #000;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: -0.36px;
+  border-radius: 10px;
+
+  &:hover {
+    background-color: #f3f3f3;
+  }
+}
+
+.projectsCard {
+  background-color: #18181b;
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.pricing {
+  color: #fff;
+  font-family: "Euclid Circular A";
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  letter-spacing: -0.66px;
+  margin-bottom: 1.5rem;
+
+  span {
+    font-weight: 600;
+  }
+}
+
+.projectsList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: space-between;
+
+  @media (max-width: 1024px) {
+    gap: 1rem;
+  }
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
+
+.projectItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+
+  &:hover {
+    .projectTitle {
+      color: #fff;
+    }
+  }
+}
+
+.icon {
+  font-size: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.projectInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.projectTitle {
+  color: #f5f5f5;
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  transition: color 0.2s ease;
+}
+
+.projectDescription {
+  font-size: 0.875rem;
+  color: #a1a1aa;
+  font-family: "Euclid Circular A";
+}
+
+@media only screen and (max-width: 1600px) {
+  .trialSection {
+    padding: 30px;
+  }
+  .title {
+    font-size: 42px;
+  }
+  .startButton {
+    padding: 16px 48px;
+  }
+  .pricing {
+    font-size: 30px;
+  }
+  .projectTitle {
+    font-size: 18px;
+  }
+}
+
+@media only screen and (max-width: 1300px) {
+  .trialSection {
+    padding: 24px;
+  }
+  .title {
+    font-size: 38px;
+  }
+  .startButton {
+    padding: 12px 44px;
+    font-size: 16px;
+  }
+  .pricing {
+    font-size: 28px;
+  }
+  .projectTitle {
+    font-size: 16px;
+  }
+}
+
+@media only screen and (max-width: 1300px) {
+  .trialSection {
+    padding: 18px;
+    margin-top: 40px;
+  }
+  .title {
+    font-size: 24px;
+  }
+  .startButton {
+    padding: 8px 28px;
+    font-size: 14px;
+  }
+  .pricing {
+    font-size: 22px;
+  }
+  .projectTitle {
+    font-size: 14px;
+  }
+}

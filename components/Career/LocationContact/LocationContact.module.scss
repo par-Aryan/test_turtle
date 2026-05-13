@@ -1,0 +1,469 @@
+.locationSection {
+  width: 100%;
+  background: rgba(82, 192, 187, 0.05);
+  padding: 80px 0;
+  overflow: hidden;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 85%;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.mainTitle {
+  color: #0a0a0a;
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.subtitle {
+  color: #616161c4;
+  text-align: center;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.contactGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  margin-bottom: 60px;
+}
+
+.contactCard {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 36px 32px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  transition: all 0.3s ease;
+
+  &:hover {
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    transform: translateY(-4px);
+  }
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.iconWrapper {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.icon {
+  width: 26px;
+  height: 26px;
+  stroke: #ffffff;
+}
+
+.cardTitle {
+  color: #191919;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+
+// .cardContent {
+//   padding-left: 68px;
+// }
+
+.companyName {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 12px 0;
+}
+
+.addressText {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.contactItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.contactIcon {
+  width: 24px;
+  height: 24px;
+  stroke: #57595f;
+  flex-shrink: 0;
+}
+
+.contactLink {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #1a1a1a;
+  text-decoration: none;
+  transition: color 0.3s ease;
+
+  &:hover {
+    color: #4c5fd5;
+  }
+}
+
+.socialSection {
+  text-align: center;
+}
+
+.socialTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin: 0 0 24px 0;
+  letter-spacing: 0.3px;
+}
+
+.socialLinks {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.socialLink {
+  width: 52px;
+  height: 52px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+
+  svg {
+    width: 24px;
+    height: 24px;
+    // fill: #1a1a1a;
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+  }
+}
+
+// Responsive design
+@media screen and (max-width: 1600px) {
+  .container {
+    padding: 0 50px;
+  }
+
+  .mainTitle {
+    font-size: 40px;
+  }
+
+  .contactLink {
+    font-size: 16px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .cardTitle {
+    font-size: 22px;
+  }
+
+  .addressText {
+    font-size: 16px;
+  }
+
+  .contactGrid {
+    gap: 28px;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .container {
+    padding: 0 40px;
+  }
+
+  .mainTitle {
+    font-size: 36px;
+  }
+
+  .subtitle {
+    font-size: 16px;
+  }
+
+  .contactGrid {
+    gap: 24px;
+  }
+
+  .contactCard {
+    padding: 32px 28px;
+  }
+
+  .cardTitle {
+    font-size: 20px;
+  }
+
+  .addressText {
+    font-size: 14px;
+  }
+
+  .contactLink {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .locationSection {
+    padding: 60px 0;
+  }
+
+  .container {
+    padding: 0 30px;
+  }
+
+  .header {
+    margin-bottom: 50px;
+  }
+
+  .mainTitle {
+    font-size: 32px;
+    letter-spacing: 1px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .contactGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-bottom: 50px;
+  }
+
+  .contactCard {
+    padding: 28px 24px;
+  }
+
+  .cardContent {
+    padding-left: 0;
+    margin-top: 20px;
+  }
+
+  .socialTitle {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .socialLinks {
+    gap: 16px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .locationSection {
+    padding: 50px 0;
+  }
+
+  .container {
+    padding: 0 24px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .mainTitle {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .contactCard {
+    padding: 24px 20px;
+  }
+
+  .cardHeader {
+    gap: 14px;
+    margin-bottom: 20px;
+  }
+
+  .iconWrapper {
+    width: 48px;
+    height: 48px;
+  }
+
+  .icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  .cardTitle {
+    font-size: 18px;
+  }
+
+  .companyName {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  .addressText {
+    font-size: 13px;
+  }
+
+  .contactItem {
+    margin-bottom: 14px;
+  }
+
+  .contactIcon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .contactLink {
+    font-size: 13px;
+  }
+
+  .socialTitle {
+    font-size: 17px;
+    margin-bottom: 18px;
+  }
+
+  .socialLink {
+    width: 48px;
+    height: 48px;
+
+    svg {
+      width: 22px;
+      height: 22px;
+    }
+  }
+}
+
+@media screen and (max-width: 490px) {
+  .locationSection {
+    padding: 40px 0;
+  }
+
+  .container {
+    padding: 0;
+  }
+
+  .header {
+    margin-bottom: 32px;
+  }
+
+  .mainTitle {
+    font-size: 24px;
+    line-height: 1.3;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .contactGrid {
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .contactCard {
+    padding: 20px 18px;
+  }
+
+  .cardHeader {
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .iconWrapper {
+    width: 44px;
+    height: 44px;
+  }
+
+  .icon {
+    width: 22px;
+    height: 22px;
+  }
+
+  .cardTitle {
+    font-size: 17px;
+  }
+
+  .companyName {
+    font-size: 14px;
+  }
+
+  .addressText {
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .contactItem {
+    margin-bottom: 12px;
+  }
+
+  .contactIcon {
+    width: 16px;
+    height: 16px;
+  }
+
+  .contactLink {
+    font-size: 13px;
+  }
+
+  .socialTitle {
+    font-size: 16px;
+    margin-bottom: 16px;
+  }
+
+  .socialLinks {
+    gap: 14px;
+  }
+
+  .socialLink {
+    width: 44px;
+    height: 44px;
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}

@@ -1,0 +1,304 @@
+.main {
+  width: 100%;
+  height: auto;
+  margin: 30px 0px;
+}
+
+.heading {
+  width: 100%;
+
+  h2 {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 28px;
+    font-weight: 600;
+    letter-spacing: 0.56px;
+    // text-transform: uppercase;
+  }
+}
+.mainCon {
+  margin-top: 40px;
+}
+
+.cards_container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  // display: flex;
+  // justify-content: space-between;
+  gap: 30px;
+  margin-top: 14px;
+  // flex-wrap: wrap;
+}
+
+.card {
+  width: 100%;
+  box-sizing: border-box;
+  height: auto;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+  border-radius: 10px;
+  border: 1px solid transparent;
+  background: #fff;
+  cursor: pointer;
+  transition: outline 0.3s ease;
+
+  &:hover {
+    box-shadow: 0px 4px 32px 0px rgba(0, 0, 0, 0.04);
+  }
+}
+
+.cardHead {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.head {
+  width: 100%;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+  border-radius: 6px;
+
+  p {
+    color: #201915;
+    text-align: center;
+    border-radius: 6px;
+    padding: 7px 8px;
+    font-family: "Euclid Circular A";
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: -0.26px;
+    text-transform: uppercase;
+    background: #fafafa;
+  }
+}
+
+.body {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+
+  h3 {
+    color: #000;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 26px;
+    font-weight: 600;
+  }
+
+  span {
+    color: #757575;
+    font-family: "Euclid Circular A";
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    letter-spacing: -0.36px;
+  }
+}
+
+.footer {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding-top: 50px;
+}
+
+.foot_heading {
+  p {
+    color: #090909;
+    font-family: "Heuvel Grotesk DEMO";
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.36px;
+  }
+}
+
+.platform_content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+.platform {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+  text-align: start;
+  background: #fafafa;
+  padding: 7px 8px;
+  border-radius: 6px;
+
+  p {
+    color: #212121;
+    font-family: "Euclid Circular A";
+    font-size: 14px;
+    font-weight: 400;
+    letter-spacing: -0.28px;
+  }
+}
+
+.platform img {
+  width: 17px;
+  height: 20px;
+}
+
+.flex {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+  height: 100%;
+}
+
+@media only screen and (max-width: 1599px) {
+  .inner-contener > .elementor-container,
+  .elementor
+    > .elementor-section.elementor-section-boxed
+    > .elementor-container {
+    max-width: 1280px !important;
+  }
+
+  /* Check 1367px and add css here */
+}
+
+@media only screen and (max-width: 1366px) {
+  .inner-contener > .elementor-container,
+  .elementor
+    > .elementor-section.elementor-section-boxed
+    > .elementor-container {
+    max-width: 1121px !important;
+  }
+  /* Check 1200px and add css here */
+}
+
+@media only screen and (max-width: 1199px) {
+  .inner-contener > .elementor-container,
+  .elementor
+    > .elementor-section.elementor-section-boxed
+    > .elementor-container {
+    max-width: 940px !important;
+  }
+  /* Check 1025px and add css here */
+  // .card {
+  //   width: 48%;
+  // }
+
+  .heading {
+    h2 {
+      font-size: 24px;
+    }
+  }
+
+  .head {
+    padding: 5px 3px;
+    p {
+      font-size: 12px;
+    }
+  }
+
+  .body {
+    h3 {
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    span {
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+
+  .footer {
+    padding-top: 35px;
+  }
+
+  .foot_heading {
+    p {
+      font-size: 16px;
+    }
+  }
+
+  .platform {
+    p {
+      font-size: 12px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1024px) {
+  .inner-contener > .elementor-container,
+  .elementor
+    > .elementor-section.elementor-section-boxed
+    > .elementor-container {
+    max-width: 100% !important;
+    padding: 0 30px;
+  }
+
+  /* Check 768px and add css here */
+}
+
+@media only screen and (max-width: 767px) {
+  .inner-contener > .elementor-container,
+  .elementor
+    > .elementor-section.elementor-section-boxed
+    > .elementor-container {
+    padding: 0 20px;
+  }
+  /* Check 480px and add css here */
+
+  .heading {
+    h2 {
+      font-size: 20px;
+    }
+  }
+  .cards_container {
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .cards_container .card {
+    width: 100%;
+  }
+
+  .head {
+    padding: 3px 2px;
+    p {
+      font-size: 12px;
+    }
+  }
+
+  .body {
+    h3 {
+      font-size: 20px;
+    }
+
+    span {
+      font-size: 14px;
+      line-height: 18px;
+    }
+  }
+
+  .footer {
+    padding-top: 20px;
+  }
+
+  .foot_heading {
+    p {
+      font-size: 14px;
+    }
+  }
+
+  .platform {
+    p {
+      font-size: 12px;
+    }
+  }
+}

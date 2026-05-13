@@ -1,0 +1,200 @@
+.container {
+  width: 85%;
+  max-width: 1600px;
+  margin: 0 auto;
+  margin-top: 50px;
+  padding-bottom: 50px;
+  font-family: "Euclid Circular A";
+}
+
+.wireframeSubDiv {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 50px;
+}
+
+.wireframeHead {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0px;
+}
+.mainVideo {
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+  object-fit: cover;
+}
+
+.wireframeNum {
+  color: #3a3a3a;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 26px;
+  letter-spacing: -0.36px;
+}
+
+.wireframeHeading {
+  color: #090909;
+  font-size: 52px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.wireframeText {
+  color: #616161;
+  font-size: 18px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 30px;
+  // max-width: 65%;
+}
+
+.wireframeHeadBtns {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.wireframeBtn {
+  width: fit-content;
+  padding: 12px 32px;
+  border-radius: 110px;
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--Primary-Black, #16071d);
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 34px;
+  text-transform: capitalize;
+}
+
+.wireframeBtmDiv {
+  width: 100%;
+  height: auto;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border-radius: 30px;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .wireframeSubDiv {
+    gap: 45px;
+  }
+
+  .wireframeHeading {
+    font-size: 48px;
+  }
+
+  // .wireframeText {
+  //     max-width: 70%;
+  // }
+}
+
+@media screen and (max-width: 1366px) {
+  .wireframeHeading {
+    font-size: 40px;
+  }
+
+  .wireframeText {
+    font-size: 16px;
+    // max-width: 85%;max-width: 1600px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .wireframeSubDiv {
+    gap: 35px;
+  }
+
+  .wireframeHeading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .wireframeText {
+    max-width: 100%;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .wireframeHeading {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+
+  .wireframeText {
+    font-size: 18px;
+  }
+
+  .wireframeSubDiv {
+    gap: 30px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding: 24px 10px;
+    margin-top: 0px;
+  }
+
+  .wireframeHeading {
+    font-size: 36px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .wireframeHeading {
+    font-size: 30px;
+  }
+
+  .wireframeText {
+    font-size: 18px;
+  }
+
+  .mainVideo {
+    /* Prevent the video from entering fullscreen */
+    -webkit-touch-callout: none; /* Disable touch callout */
+    -webkit-user-select: none; /* Disable text selection */
+    user-select: none; /* Disable text selection */
+    touch-action: none; /* Prevent touch actions */
+  }
+  .wireframeBtmDiv {
+    img {
+      border-radius: 20px;
+    }
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding: 16px 10px;
+  }
+
+  .wireframeHeading {
+    font-size: 24px;
+  }
+
+  .wireframeText {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+  .wireframeBtmDiv {
+    img {
+      border-radius: 10px;
+    }
+  }
+}

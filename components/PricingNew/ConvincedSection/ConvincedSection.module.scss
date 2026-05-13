@@ -1,0 +1,189 @@
+// ConvincedSection.module.scss
+.convincedSection {
+  width: 100%;
+  padding: 40px 0;
+  background-color: white;
+  margin: 50px 0;
+  border-radius: 20px;
+}
+
+.container {
+  //   max-width: 1200px;
+  width: 90%;
+  margin: 0 auto;
+  //   padding: 0 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+
+  @media (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+.content {
+  width: 50%;
+
+  @media (max-width: 768px) {
+    width: 100%;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+}
+
+.title {
+  color: #212121;
+  font-family: "Euclid Circular A";
+  font-size: 60px;
+  font-style: normal;
+  font-weight: 400;
+  letter-spacing: -1.28px;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.description {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 20px;
+  font-style: normal;
+  font-weight: 400;
+  margin-bottom: 24px;
+  line-height: 1.4;
+}
+
+.buttons {
+  display: flex;
+  gap: 16px;
+
+  @media (max-width: 768px) {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+.btn {
+  padding: 12px 24px;
+  font-family: "Euclid Circular A";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  letter-spacing: -0.36px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    margin-left: 8px;
+  }
+}
+
+.btnOutline {
+  background-color: transparent;
+  border-radius: 10px;
+  border: 1px solid #000;
+  color: #212121;
+
+  &:hover {
+    background-color: #f5f5f5;
+  }
+}
+
+.btnPrimary {
+  background-color: #000;
+  border: 1px solid #000;
+  border-radius: 10px;
+  color: white;
+
+  &:hover {
+    background-color: #333;
+  }
+}
+
+.imageContainer {
+  width: 29%;
+
+  @media (max-width: 768px) {
+    width: 80%;
+    max-width: 400px;
+  }
+}
+
+.illustration {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+@media only screen and (max-width: 1600px) {
+  .title {
+    font-size: 54px;
+  }
+
+  .description {
+    font-size: 18px;
+  }
+
+  //   .btn {
+  //     padding: 10px 20px;
+  //     font-size: 14px;
+
+  //     svg {
+  //       margin-left: 6px;
+  //     }
+  //   }
+}
+
+@media only screen and (max-width: 1300px) {
+  .title {
+    font-size: 46px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+
+    svg {
+      margin-left: 6px;
+    }
+  }
+}
+
+@media only screen and (max-width: 1000px) {
+  .title {
+    font-size: 40px;
+  }
+
+  .description {
+    font-size: 16px;
+  }
+
+  .btn {
+    padding: 10px 20px;
+    font-size: 14px;
+
+    svg {
+      margin-left: 6px;
+    }
+  }
+  .content {
+    width: 60%;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .title {
+    font-size: 30px;
+  }
+  .content {
+    width: 100%;
+  }
+}

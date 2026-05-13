@@ -1,0 +1,288 @@
+.lest_ConnectMainDiv {
+  width: 100%;
+  display: flex;
+  align-self: flex-end;
+  justify-content: flex-end;
+  margin-top: 140px;
+  padding-top: 70px;
+  background: #fafafa;
+  padding-bottom: 100px;
+}
+
+.container {
+  width: 90%;
+  // margin: auto;
+  font-family: "Euclid Circular A";
+  // padding: 10px 60px 10px 0px;
+}
+
+.lets_ConnectSubDiv {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 58px;
+}
+
+.lets_ConnectHead {
+  width: 30%;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 42px;
+}
+
+.lets_ConnectDetails {
+  display: flex;
+  max-width: 430px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.lets_ConnectDiscuss {
+  color: #16071d;
+  font-size: 30px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-transform: capitalize;
+}
+
+.lets_ConnectHeading {
+  color: #090909;
+  font-size: 80px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-transform: uppercase;
+}
+
+.lets_ConnectText {
+  display: flex;
+  padding: 16px 32px;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  border-radius: 150px;
+  border: 1px solid #b6b6b6;
+  color: #616161;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 36px;
+  max-width: 1000px;
+  transition: all 0.3s ease-in-out;
+
+  img {
+    width: 46px;
+    height: 46px;
+  }
+
+  &:hover {
+    border: 1px solid #000;
+    background: #f5f5f5;
+    cursor: pointer;
+  }
+}
+
+.lets_Connect_ImgRightDiv {
+  width: 40%;
+  height: 100%;
+  // align-items: stretch;
+
+  img {
+    // position: relative;
+    // position: absolute;
+    // bottom: 0;
+    // right: 0;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+    margin: 0;
+  }
+}
+
+@media screen and (max-width: 1600px) {
+  .lets_ConnectSubDiv {
+    gap: 45px;
+  }
+
+  .lets_ConnectHeading {
+    font-size: 70px;
+  }
+
+  .lest_ConnectMainDiv {
+    margin-top: 0px;
+  }
+}
+
+@media screen and (max-width: 1366px) {
+  .lets_ConnectHeading {
+    font-size: 60px;
+  }
+
+  .lets_ConnectDiscuss {
+    font-size: 22px;
+  }
+
+  .lest_ConnectMainDiv {
+    padding-top: 50px;
+  }
+}
+
+@media screen and (max-width: 1199px) {
+  .lets_ConnectSubDiv {
+    gap: 35px;
+  }
+
+  .lets_ConnectHeading {
+    font-size: 50px;
+  }
+
+  .lets_ConnectDetails {
+    gap: 16px;
+  }
+
+  .lets_ConnectText {
+    font-size: 20px;
+    padding: 14px 28px;
+
+    img {
+      width: 36px;
+      height: 36px;
+    }
+  }
+
+  .lest_ConnectMainDiv {
+    padding-top: 20px;
+  }
+}
+
+@media screen and (max-width: 1024px) {
+  .lets_ConnectHeading {
+    font-size: 42px;
+  }
+
+  .lets_ConnectDiscuss {
+    font-size: 20px;
+  }
+
+  .lets_ConnectSubDiv {
+    gap: 30px;
+  }
+
+  .lets_ConnectText {
+    font-size: 18px;
+    padding: 14px 28px;
+
+    img {
+      width: 30px;
+      height: 30px;
+    }
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .container {
+    width: 94%;
+    padding-top: 24px;
+    margin-top: 0px;
+  }
+
+  .lest_ConnectMainDiv {
+    margin-top: 0px;
+  }
+
+  .lets_ConnectHeading {
+    font-size: 36px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .lets_ConnectHeading {
+    font-size: 30px;
+  }
+
+  .lets_ConnectDiscuss {
+    font-size: 18px;
+  }
+
+  .lets_ConnectHead {
+    width: 100%;
+    gap: 20px;
+  }
+
+  .lets_Connect_ImgRightDiv {
+    width: 100%;
+  }
+
+  .lets_ConnectDetails {
+    gap: 10px;
+  }
+
+  .lets_ConnectDiscuss {
+    font-size: 18px;
+    line-height: 1.7;
+  }
+
+  .lets_ConnectSubDiv {
+    flex-direction: column;
+  }
+
+  .lets_ConnectText {
+    font-size: 18px;
+    padding: 12px 20px;
+
+    img {
+      width: 30px;
+      height: 30px;
+    }
+  }
+}
+
+@media only screen and (max-width: 525px) {
+  .container {
+    padding-top: 16px;
+  }
+
+  .lets_ConnectSubDiv {
+    align-items: flex-start;
+  }
+
+  .lets_ConnectHead {
+    width: 100%;
+    gap: 10px;
+  }
+
+  .lets_Connect_ImgRightDiv {
+    width: 100%;
+  }
+
+  .lets_ConnectHeading {
+    font-size: 24px;
+  }
+
+  // .lets_ConnectDetails {
+  //     gap: 10px;
+  // }
+
+  .lets_ConnectDiscuss {
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  // .lets_ConnectSubDiv {
+  //     flex-direction: column;
+  // }
+
+  .lets_ConnectText {
+    font-size: 18px;
+    padding: 12px 12px;
+
+    img {
+      width: 30px;
+      height: 30px;
+    }
+  }
+}

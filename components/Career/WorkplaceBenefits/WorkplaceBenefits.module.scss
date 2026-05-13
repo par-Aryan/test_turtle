@@ -1,0 +1,460 @@
+.uniqueBenefitsSection {
+  width: 100%;
+  background: rgba(168, 152, 227, 0.1);
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 60px;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.title {
+  color: #0a0a0a;
+
+  text-align: center;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #888;
+  font-weight: 400;
+  margin: 0;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-bottom: 60px;
+}
+
+.benefitCard {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 28px;
+  display: flex;
+  gap: 20px;
+  // box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-4px);
+    // box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.iconWrapper {
+  width: 56px;
+  height: 56px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  color: #fff;
+
+  svg {
+    width: 28px;
+    height: 28px;
+  }
+}
+
+.benefitContent {
+  flex: 1;
+}
+
+.benefitTitle {
+  color: #191919;
+  font-family: "Heuvel Grotesk DEMO";
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+  margin-bottom: 10px;
+}
+
+.benefitDescription {
+  color: #616161;
+  font-family: "Euclid Circular A";
+  font-size: 16px;
+  font-style: normal;
+  line-height: 1.5;
+  font-weight: 400;
+}
+
+.perksSection {
+  border-radius: 20px;
+  background: #4355a2;
+  padding: 48px 40px;
+  margin-bottom: 40px;
+}
+
+.perksTitle {
+  font-size: 32px;
+  font-weight: 600;
+  color: #fff;
+  text-align: center;
+  margin: 0 0 36px 0;
+}
+
+.perksGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.perkCard {
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+    transform: translateY(-2px);
+  }
+}
+
+.perkIcon {
+  width: 40px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  flex-shrink: 0;
+
+  svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.perkTitle {
+  font-size: 15px;
+  font-weight: 500;
+  color: #fff;
+}
+
+.cta {
+  text-align: center;
+}
+
+.ctaText {
+  font-size: 18px;
+  color: #333;
+  margin: 0 0 20px 0;
+  font-weight: 500;
+}
+
+.ctaButton {
+  background-color: #1a1a1a;
+  color: #fff;
+  border: none;
+  padding: 16px 36px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  &:hover {
+    background-color: #333;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  }
+
+  &:active {
+    transform: translateY(0);
+  }
+}
+
+// Responsive design
+@media screen and (max-width: 1600px) {
+  .container {
+    padding: 0 30px;
+  }
+
+  .title {
+    font-size: 38px;
+  }
+}
+
+@media screen and (max-width: 1300px) {
+  .uniqueBenefitsSection {
+    padding: 60px 0;
+  }
+
+  .title {
+    font-size: 36px;
+  }
+
+  .header {
+    margin-bottom: 50px;
+  }
+
+  .benefitsGrid {
+    gap: 18px;
+    margin-bottom: 50px;
+  }
+
+  .benefitCard {
+    padding: 24px;
+  }
+
+  .benefitTitle {
+    font-size: 17px;
+  }
+
+  .benefitDescription {
+    font-size: 13px;
+  }
+
+  .perksSection {
+    padding: 40px 32px;
+  }
+
+  .perksTitle {
+    font-size: 28px;
+  }
+}
+
+@media screen and (max-width: 1000px) {
+  .title {
+    font-size: 32px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+  }
+
+  .benefitsGrid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .benefitCard {
+    padding: 20px;
+  }
+
+  .iconWrapper {
+    width: 48px;
+    height: 48px;
+
+    svg {
+      width: 24px;
+      height: 24px;
+    }
+  }
+
+  .benefitTitle {
+    font-size: 16px;
+  }
+
+  .perksGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .perksTitle {
+    font-size: 26px;
+    margin-bottom: 28px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .uniqueBenefitsSection {
+    padding: 50px 0;
+  }
+
+  .container {
+    padding: 0 20px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  .subtitle {
+    font-size: 14px;
+  }
+
+  .header {
+    margin-bottom: 40px;
+  }
+
+  .benefitsGrid {
+    margin-bottom: 40px;
+  }
+
+  .benefitCard {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .iconWrapper {
+    width: 44px;
+    height: 44px;
+
+    svg {
+      width: 22px;
+      height: 22px;
+    }
+  }
+
+  .benefitTitle {
+    font-size: 16px;
+  }
+
+  .benefitDescription {
+    font-size: 13px;
+  }
+
+  .perksSection {
+    padding: 32px 24px;
+    margin-bottom: 32px;
+  }
+
+  .perksTitle {
+    font-size: 24px;
+    margin-bottom: 24px;
+  }
+
+  .perksGrid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .perkCard {
+    padding: 16px;
+  }
+
+  .perkIcon {
+    width: 36px;
+    height: 36px;
+
+    svg {
+      width: 18px;
+      height: 18px;
+    }
+  }
+
+  .perkTitle {
+    font-size: 14px;
+  }
+
+  .ctaText {
+    font-size: 16px;
+  }
+
+  .ctaButton {
+    padding: 14px 32px;
+    font-size: 15px;
+  }
+}
+
+@media screen and (max-width: 450px) {
+  .uniqueBenefitsSection {
+    padding: 40px 0;
+  }
+
+  .title {
+    font-size: 24px;
+    letter-spacing: 0.5px;
+  }
+
+  .subtitle {
+    font-size: 13px;
+  }
+
+  .header {
+    margin-bottom: 30px;
+  }
+
+  .benefitsGrid {
+    gap: 14px;
+    margin-bottom: 30px;
+  }
+
+  .benefitCard {
+    padding: 18px;
+  }
+
+  .iconWrapper {
+    width: 40px;
+    height: 40px;
+
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+
+  .benefitTitle {
+    font-size: 15px;
+  }
+
+  .benefitDescription {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .perksSection {
+    padding: 28px 20px;
+    border-radius: 16px;
+  }
+
+  .perksTitle {
+    font-size: 22px;
+    margin-bottom: 20px;
+  }
+
+  .perkCard {
+    padding: 14px;
+  }
+
+  .perkIcon {
+    width: 32px;
+    height: 32px;
+
+    svg {
+      width: 16px;
+      height: 16px;
+    }
+  }
+
+  .perkTitle {
+    font-size: 13px;
+  }
+
+  .ctaText {
+    font-size: 15px;
+    margin-bottom: 16px;
+  }
+
+  .ctaButton {
+    padding: 12px 28px;
+    font-size: 14px;
+    width: 100%;
+    max-width: 320px;
+  }
+}
